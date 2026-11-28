@@ -1,7 +1,7 @@
 {
  "slug": "brouwersdam",
  "voorbeeld": false,
- "bijgewerkt": "2026-11-28T19:58:25.011Z",
+ "bijgewerkt": "2026-11-28T20:54:57.219Z",
  "fouten": [
   "temperatuur: laatste meting is oud (2026-11-19T14:40:00.000Z)"
  ],
@@ -5061,15 +5061,15 @@
   "meetpunt": "brouwershavensche.gat.08",
   "meetpuntNaam": "Brouwershavensche Gat 08",
   "eenheid": "cm NAP",
-  "t": "2026-11-28T19:30:00.000Z",
-  "v": -57
+  "t": "2026-11-28T20:30:00.000Z",
+  "v": -119
  },
  "golf": {
   "meetpunt": "roggenplaat",
   "meetpuntNaam": "Roggenplaat",
   "km": 13.9,
-  "t": "2026-11-28T19:40:00.000Z",
-  "v": 31,
+  "t": "2026-11-28T20:40:00.000Z",
+  "v": 26,
   "min24": 17,
   "max24": 99999,
   "periode": 2.3
@@ -5078,8 +5078,8 @@
   "meetpunt": "zierikzee.zeelandbrug",
   "meetpuntNaam": "Zierikzee Zeelandbrug",
   "km": 15.2,
-  "t": "2026-11-28T19:40:00.000Z",
-  "snelheid": 9.8,
-  "richting": 136
+  "t": "2026-11-28T20:40:00.000Z",
+  "snelheid": 9.3,
+  "richting": 139
  }
 }

@@ -1,7 +1,7 @@
 {
  "slug": "dishoek",
  "voorbeeld": false,
- "bijgewerkt": "2026-11-28T19:58:20.792Z",
+ "bijgewerkt": "2026-11-28T20:54:52.291Z",
  "fouten": [],
  "getij": {
   "meetpunt": "vlissingen",
@@ -5048,23 +5048,23 @@
   "meetpunt": "vlissingen",
   "meetpuntNaam": "Vlissingen",
   "eenheid": "°C",
-  "t": "2026-11-28T19:30:00.000Z",
-  "v": 7.1
+  "t": "2026-11-28T20:30:00.000Z",
+  "v": 7
  },
  "waterstand": {
   "meetpunt": "vlissingen",
   "meetpuntNaam": "Vlissingen",
   "eenheid": "cm NAP",
-  "t": "2026-11-28T19:30:00.000Z",
-  "v": -72
+  "t": "2026-11-28T20:30:00.000Z",
+  "v": -157
  },
  "golf": {
   "meetpunt": "wielingen.noord",
   "meetpuntNaam": "Wielingen, noord",
   "km": 8.8,
-  "t": "2026-11-28T19:40:00.000Z",
-  "v": 24,
-  "min24": 10,
+  "t": "2026-11-28T20:40:00.000Z",
+  "v": 29,
+  "min24": 13,
   "max24": 45,
   "periode": 2.4
  },
@@ -5072,8 +5072,8 @@
   "meetpunt": "vlissingen",
   "meetpuntNaam": "Vlissingen",
   "km": 6.6,
-  "t": "2026-11-28T19:30:00.000Z",
-  "snelheid": 7.9,
-  "richting": 146
+  "t": "2026-11-28T20:30:00.000Z",
+  "snelheid": 8.6,
+  "richting": 149
  }
 }
