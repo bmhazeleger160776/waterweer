@@ -1,13 +1,13 @@
 {
  "slug": "zutphen",
  "voorbeeld": false,
- "bijgewerkt": "2026-11-28T21:52:15.284Z",
+ "bijgewerkt": "2026-11-28T22:49:45.711Z",
  "fouten": [],
  "waterstand": {
   "meetpunt": "zutphen.ijssel",
   "meetpuntNaam": "Zutphen, IJssel",
   "eenheid": "cm NAP",
-  "t": "2026-11-28T21:30:00.000Z",
+  "t": "2026-11-28T22:20:00.000Z",
   "v": 402,
   "reeks": [
    {
@@ -680,6 +680,10 @@
    },
    {
     "t": "2026-11-28T21:00:00.000Z",
+    "v": 402
+   },
+   {
+    "t": "2026-11-28T22:00:00.000Z",
     "v": 402
    }
   ],

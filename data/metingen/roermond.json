@@ -1,14 +1,14 @@
 {
  "slug": "roermond",
  "voorbeeld": false,
- "bijgewerkt": "2026-11-28T21:52:20.334Z",
+ "bijgewerkt": "2026-11-28T22:49:49.134Z",
  "fouten": [],
  "waterstand": {
   "meetpunt": "roermond.boven",
   "meetpuntNaam": "Roermond, boven",
   "eenheid": "cm NAP",
-  "t": "2026-11-28T21:30:00.000Z",
-  "v": 1686,
+  "t": "2026-11-28T22:20:00.000Z",
+  "v": 1685,
   "reeks": [
    {
     "t": "2026-11-21T22:00:00.000Z",
@@ -681,6 +681,10 @@
    {
     "t": "2026-11-28T21:00:00.000Z",
     "v": 1686
+   },
+   {
+    "t": "2026-11-28T22:00:00.000Z",
+    "v": 1685
    }
   ],
   "verwachting": [
