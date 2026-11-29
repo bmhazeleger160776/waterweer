@@ -1,7 +1,7 @@
 {
  "slug": "julianadorp",
  "voorbeeld": false,
- "bijgewerkt": "2026-11-29T13:04:30.183Z",
+ "bijgewerkt": "2026-11-29T14:13:13.347Z",
  "fouten": [],
  "getij": {
   "meetpunt": "denhelder.marsdiep",
@@ -5024,32 +5024,32 @@
   "meetpunt": "denhelder.marsdiep",
   "meetpuntNaam": "Den Helder, Marsdiep",
   "eenheid": "°C",
-  "t": "2026-11-29T12:40:00.000Z",
-  "v": 6.6
+  "t": "2026-11-29T13:50:00.000Z",
+  "v": 6.7
  },
  "waterstand": {
   "meetpunt": "denhelder.marsdiep",
   "meetpuntNaam": "Den Helder, Marsdiep",
   "eenheid": "cm NAP",
-  "t": "2026-11-29T12:40:00.000Z",
-  "v": -9
+  "t": "2026-11-29T13:50:00.000Z",
+  "v": -43
  },
  "golf": {
   "meetpunt": "denhelder.waddenzee.mondingnieuwehaven",
   "meetpuntNaam": "Den Helder Waddenzee Monding Nieuwe Haven",
   "km": 9.7,
-  "t": "2026-11-29T12:50:00.000Z",
-  "v": 8,
+  "t": "2026-11-29T14:00:00.000Z",
+  "v": 5,
   "min24": 4,
   "max24": 19,
-  "periode": 3.1
+  "periode": 2.8
  },
  "wind": {
   "meetpunt": "denhelder.dekooy",
   "meetpuntNaam": "Den Helder, De Kooy",
   "km": 5.9,
-  "t": "2026-11-29T12:40:00.000Z",
-  "snelheid": 5.4,
-  "richting": 184
+  "t": "2026-11-29T13:50:00.000Z",
+  "snelheid": 5,
+  "richting": 189
  }
 }
