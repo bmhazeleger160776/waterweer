@@ -1,7 +1,7 @@
 {
  "slug": "rotterdam",
  "voorbeeld": false,
- "bijgewerkt": "2026-11-29T10:56:42.121Z",
+ "bijgewerkt": "2026-11-29T11:54:33.789Z",
  "fouten": [
   "waterstand: laatste meting is oud (2026-11-18T10:20:00.000Z)"
  ],
@@ -4877,7 +4877,7 @@
   "meetpunt": "rotterdam.lekhaven",
   "meetpuntNaam": "Rotterdam, Lekhaven",
   "eenheid": "°C",
-  "t": "2026-11-29T10:30:00.000Z",
+  "t": "2026-11-29T11:30:00.000Z",
   "v": 5.5
  },
  "waterstand": {
