@@ -1,7 +1,7 @@
 {
  "slug": "petten",
  "voorbeeld": false,
- "bijgewerkt": "2026-11-29T16:54:53.578Z",
+ "bijgewerkt": "2026-11-29T17:52:19.781Z",
  "fouten": [
   "golf: geen recente meting"
  ],
@@ -5006,22 +5006,22 @@
   "meetpunt": "denhelder.marsdiep",
   "meetpuntNaam": "Den Helder, Marsdiep",
   "eenheid": "°C",
-  "t": "2026-11-29T16:30:00.000Z",
+  "t": "2026-11-29T17:30:00.000Z",
   "v": 6
  },
  "waterstand": {
   "meetpunt": "denhelder.marsdiep",
   "meetpuntNaam": "Den Helder, Marsdiep",
   "eenheid": "cm NAP",
-  "t": "2026-11-29T16:30:00.000Z",
-  "v": -43
+  "t": "2026-11-29T17:30:00.000Z",
+  "v": 23
  },
  "wind": {
   "meetpunt": "denhelder.dekooy",
   "meetpuntNaam": "Den Helder, De Kooy",
   "km": 19.4,
-  "t": "2026-11-29T16:30:00.000Z",
+  "t": "2026-11-29T17:30:00.000Z",
   "snelheid": 2.7,
-  "richting": 188
+  "richting": 196
  }
 }
