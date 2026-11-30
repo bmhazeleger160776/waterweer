@@ -1,7 +1,7 @@
 {
  "slug": "kamperland",
  "voorbeeld": false,
- "bijgewerkt": "2026-11-30T08:52:27.233Z",
+ "bijgewerkt": "2026-11-30T10:29:12.045Z",
  "fouten": [],
  "getij": {
   "meetpunt": "oosterschelde.roompotsluis.binnen",
@@ -5032,21 +5032,21 @@
   "meetpunt": "kamperland.schotsman",
   "meetpuntNaam": "Kamperland, Schotsman",
   "eenheid": "°C",
-  "t": "2026-11-30T08:40:00.000Z",
+  "t": "2026-11-30T10:00:00.000Z",
   "v": 4.4
  },
  "waterstand": {
   "meetpunt": "oosterschelde.roompotsluis.binnen",
   "meetpuntNaam": "Oosterschelde Roompotsluis binnen",
   "eenheid": "cm NAP",
-  "t": "2026-11-30T08:30:00.000Z",
-  "v": 51
+  "t": "2026-11-30T10:00:00.000Z",
+  "v": -49
  },
  "golf": {
   "meetpunt": "oosterschelde.roompotsluis.buiten",
   "meetpuntNaam": "Oosterschelde Roompotsluis buiten",
   "km": 5.1,
-  "t": "2026-11-30T08:40:00.000Z",
+  "t": "2026-11-30T10:10:00.000Z",
   "v": 3,
   "min24": 2,
   "max24": 99999,
@@ -5056,8 +5056,8 @@
   "meetpunt": "oosterschelde.4",
   "meetpuntNaam": "Oosterschelde, 4",
   "km": 8.9,
-  "t": "2026-11-30T08:40:00.000Z",
-  "snelheid": 8.7,
-  "richting": 183
+  "t": "2026-11-30T10:10:00.000Z",
+  "snelheid": 6.3,
+  "richting": 197
  }
 }
