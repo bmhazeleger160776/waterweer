@@ -1,7 +1,7 @@
 {
  "slug": "egmond-aan-zee",
  "voorbeeld": false,
- "bijgewerkt": "2026-11-30T06:22:16.597Z",
+ "bijgewerkt": "2026-11-30T08:51:46.410Z",
  "fouten": [
   "golf: geen recente meting"
  ],
@@ -4849,22 +4849,22 @@
   "meetpunt": "velsen.velserkom",
   "meetpuntNaam": "Velserkom",
   "eenheid": "°C",
-  "t": "2026-11-30T06:00:00.000Z",
-  "v": 7.6
+  "t": "2026-11-30T08:30:00.000Z",
+  "v": 7.4
  },
  "waterstand": {
   "meetpunt": "ijmuiden.noordersluis.west",
   "meetpuntNaam": "IJmuiden, noordersluis, west",
   "eenheid": "cm NAP",
-  "t": "2026-11-30T06:00:00.000Z",
-  "v": 77
+  "t": "2026-11-30T08:20:00.000Z",
+  "v": 46
  },
  "wind": {
   "meetpunt": "ijmuiden.buitenhaven",
   "meetpuntNaam": "IJmuiden, buitenhaven",
   "km": 18.1,
-  "t": "2026-11-30T06:00:00.000Z",
-  "snelheid": 6.7,
-  "richting": 187
+  "t": "2026-11-30T08:20:00.000Z",
+  "snelheid": 5.8,
+  "richting": 173
  }
 }
