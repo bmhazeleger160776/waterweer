@@ -1,7 +1,7 @@
 {
  "slug": "tholen",
  "voorbeeld": false,
- "bijgewerkt": "2026-11-30T03:07:19.366Z",
+ "bijgewerkt": "2026-11-30T04:29:32.422Z",
  "fouten": [],
  "getij": {
   "meetpunt": "marollegat",
@@ -5048,32 +5048,32 @@
   "meetpunt": "marollegat",
   "meetpuntNaam": "Marollegat",
   "eenheid": "°C",
-  "t": "2026-11-30T02:40:00.000Z",
-  "v": 4.1
+  "t": "2026-11-30T04:00:00.000Z",
+  "v": 4.2
  },
  "waterstand": {
   "meetpunt": "marollegat",
   "meetpuntNaam": "Marollegat",
   "eenheid": "cm NAP",
-  "t": "2026-11-30T02:40:00.000Z",
-  "v": -24
+  "t": "2026-11-30T04:00:00.000Z",
+  "v": 31
  },
  "golf": {
   "meetpunt": "rilland.bath",
   "meetpuntNaam": "Rilland, Bath",
   "km": 14.9,
-  "t": "2026-11-30T02:50:00.000Z",
-  "v": 15,
+  "t": "2026-11-30T04:10:00.000Z",
+  "v": 18,
   "min24": 7,
   "max24": 26,
-  "periode": 2.9
+  "periode": 2.7
  },
  "wind": {
   "meetpunt": "tholen.bergsediepsluis",
   "meetpuntNaam": "Tholen Bergsediepsluis",
   "km": 3.8,
-  "t": "2026-11-30T02:50:00.000Z",
-  "snelheid": 4.9,
-  "richting": 160
+  "t": "2026-11-30T04:10:00.000Z",
+  "snelheid": 4.4,
+  "richting": 170
  }
 }
