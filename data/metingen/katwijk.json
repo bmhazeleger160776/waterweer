@@ -1,7 +1,7 @@
 {
  "slug": "katwijk",
  "voorbeeld": false,
- "bijgewerkt": "2026-12-01T15:19:07.291Z",
+ "bijgewerkt": "2026-12-01T18:00:41.730Z",
  "fouten": [],
  "getij": {
   "meetpunt": "scheveningen",
@@ -5028,32 +5028,32 @@
   "meetpunt": "hollandsekust.zuid.alpha",
   "meetpuntNaam": "Hollandse Kust Zuid platform Alpha",
   "eenheid": "°C",
-  "t": "2026-12-01T14:50:00.000Z",
+  "t": "2026-12-01T17:30:00.000Z",
   "v": 9.5
  },
  "waterstand": {
   "meetpunt": "hollandsekust.zuid.alpha",
   "meetpuntNaam": "Hollandse Kust Zuid platform Alpha",
   "eenheid": "cm NAP",
-  "t": "2026-12-01T14:50:00.000Z",
-  "v": -60
+  "t": "2026-12-01T17:30:00.000Z",
+  "v": 13
  },
  "golf": {
   "meetpunt": "hollandsekust.zuid.alpha",
   "meetpuntNaam": "Hollandse Kust Zuid platform Alpha",
   "km": 13.9,
-  "t": "2026-12-01T15:00:00.000Z",
-  "v": 166,
-  "min24": 126,
-  "max24": 202,
-  "periode": 4.6
+  "t": "2026-12-01T17:40:00.000Z",
+  "v": 225,
+  "min24": 139,
+  "max24": 225,
+  "periode": 4.5
  },
  "wind": {
   "meetpunt": "hollandsekust.zuid.alpha.1",
   "meetpuntNaam": "Hollandse Kust Zuid platform Alpha 1",
   "km": 13.9,
-  "t": "2026-12-01T15:00:00.000Z",
-  "snelheid": 13.3,
-  "richting": 195
+  "t": "2026-12-01T17:40:00.000Z",
+  "snelheid": 13.9,
+  "richting": 192
  }
 }
