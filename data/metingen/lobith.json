@@ -1,8 +1,10 @@
 {
  "slug": "lobith",
  "voorbeeld": false,
- "bijgewerkt": "2026-12-02T02:09:25.102Z",
- "fouten": [],
+ "bijgewerkt": "2026-12-02T05:09:14.198Z",
+ "fouten": [
+  "temperatuur: HTTP 503: no available server\n"
+ ],
  "temperatuur": {
   "meetpunt": "lobith.ponton",
   "meetpuntNaam": "Lobith, ponton",
@@ -14,21 +16,9 @@
   "meetpunt": "lobith.bovenrijn.tolkamer",
   "meetpuntNaam": "Lobith, Bovenrijn, Tolkamer",
   "eenheid": "cm NAP",
-  "t": "2026-12-02T01:40:00.000Z",
-  "v": 823,
+  "t": "2026-12-02T04:30:00.000Z",
+  "v": 819,
   "reeks": [
-   {
-    "t": "2026-11-25T02:00:00.000Z",
-    "v": 932
-   },
-   {
-    "t": "2026-11-25T03:00:00.000Z",
-    "v": 933
-   },
-   {
-    "t": "2026-11-25T04:00:00.000Z",
-    "v": 930
-   },
    {
     "t": "2026-11-25T05:00:00.000Z",
     "v": 928
@@ -688,21 +678,21 @@
    {
     "t": "2026-12-02T01:00:00.000Z",
     "v": 821
-   }
-  ],
-  "verwachting": [
-   {
-    "t": "2026-12-02T01:00:00.000Z",
-    "v": 823
    },
    {
     "t": "2026-12-02T02:00:00.000Z",
-    "v": 822
+    "v": 820
    },
    {
     "t": "2026-12-02T03:00:00.000Z",
-    "v": 822
+    "v": 820
    },
+   {
+    "t": "2026-12-02T04:00:00.000Z",
+    "v": 819
+   }
+  ],
+  "verwachting": [
    {
     "t": "2026-12-02T04:00:00.000Z",
     "v": 821
