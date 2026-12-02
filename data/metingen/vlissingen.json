@@ -1,7 +1,7 @@
 {
  "slug": "vlissingen",
  "voorbeeld": false,
- "bijgewerkt": "2026-12-02T08:29:44.583Z",
+ "bijgewerkt": "2026-12-02T11:19:30.262Z",
  "fouten": [],
  "getij": {
   "meetpunt": "vlissingen",
@@ -5020,32 +5020,32 @@
   "meetpunt": "vlissingen",
   "meetpuntNaam": "Vlissingen",
   "eenheid": "°C",
-  "t": "2026-12-02T08:00:00.000Z",
+  "t": "2026-12-02T10:50:00.000Z",
   "v": 7
  },
  "waterstand": {
   "meetpunt": "vlissingen",
   "meetpuntNaam": "Vlissingen",
   "eenheid": "cm NAP",
-  "t": "2026-12-02T08:00:00.000Z",
-  "v": 162
+  "t": "2026-12-02T10:50:00.000Z",
+  "v": -19
  },
  "golf": {
   "meetpunt": "vlissingen.honte",
   "meetpuntNaam": "Vlissingen Honte",
   "km": 6.7,
-  "t": "2026-12-02T08:10:00.000Z",
-  "v": 32,
-  "min24": 13,
+  "t": "2026-12-02T11:00:00.000Z",
+  "v": 17,
+  "min24": 14,
   "max24": 62,
-  "periode": 2.5
+  "periode": 3.2
  },
  "wind": {
   "meetpunt": "vlissingen",
   "meetpuntNaam": "Vlissingen",
   "km": 0.3,
-  "t": "2026-12-02T08:00:00.000Z",
-  "snelheid": 8.6,
-  "richting": 186
+  "t": "2026-12-02T10:50:00.000Z",
+  "snelheid": 9.3,
+  "richting": 189
  }
 }
