@@ -1,14 +1,14 @@
 {
  "slug": "hagestein",
  "voorbeeld": false,
- "bijgewerkt": "2026-12-02T11:20:14.234Z",
+ "bijgewerkt": "2026-12-02T11:45:01.824Z",
  "fouten": [],
  "waterstand": {
   "meetpunt": "hagestein.boven",
   "meetpuntNaam": "Hagestein, boven",
   "eenheid": "cm NAP",
-  "t": "2026-12-02T10:50:00.000Z",
-  "v": 290,
+  "t": "2026-12-02T11:30:00.000Z",
+  "v": 291,
   "reeks": [
    {
     "t": "2026-11-25T11:00:00.000Z",

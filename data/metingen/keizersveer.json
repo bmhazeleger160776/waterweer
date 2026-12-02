@@ -1,14 +1,14 @@
 {
  "slug": "keizersveer",
  "voorbeeld": false,
- "bijgewerkt": "2026-12-02T11:20:25.610Z",
+ "bijgewerkt": "2026-12-02T11:45:12.971Z",
  "fouten": [],
  "waterstand": {
   "meetpunt": "hank.bergschemaas",
   "meetpuntNaam": "Keizersveer",
   "eenheid": "cm NAP",
-  "t": "2026-12-02T10:50:00.000Z",
-  "v": 58,
+  "t": "2026-12-02T11:30:00.000Z",
+  "v": 60,
   "reeks": [
    {
     "t": "2026-11-25T11:00:00.000Z",
@@ -684,7 +684,7 @@
    },
    {
     "t": "2026-12-02T11:00:00.000Z",
-    "v": 59
+    "v": 60
    }
   ],
   "verwachting": [
@@ -886,7 +886,7 @@
    },
    {
     "t": "2026-12-04T11:00:00.000Z",
-    "v": 28
+    "v": 30
    }
   ]
  }

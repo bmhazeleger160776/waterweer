@@ -1,14 +1,14 @@
 {
  "slug": "zaltbommel",
  "voorbeeld": false,
- "bijgewerkt": "2026-12-02T11:20:12.550Z",
+ "bijgewerkt": "2026-12-02T11:45:00.174Z",
  "fouten": [],
  "waterstand": {
   "meetpunt": "zaltbommel",
   "meetpuntNaam": "Zaltbommel",
   "eenheid": "cm NAP",
-  "t": "2026-12-02T10:50:00.000Z",
-  "v": 165,
+  "t": "2026-12-02T11:30:00.000Z",
+  "v": 168,
   "reeks": [
    {
     "t": "2026-11-25T11:00:00.000Z",
@@ -684,7 +684,7 @@
    },
    {
     "t": "2026-12-02T11:00:00.000Z",
-    "v": 165
+    "v": 168
    }
   ],
   "verwachting": [
@@ -886,7 +886,7 @@
    },
    {
     "t": "2026-12-04T11:00:00.000Z",
-    "v": 141
+    "v": 140
    }
   ]
  }

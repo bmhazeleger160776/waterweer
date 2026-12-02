@@ -1,7 +1,7 @@
 {
  "slug": "den-oever",
  "voorbeeld": false,
- "bijgewerkt": "2026-12-02T11:20:57.202Z",
+ "bijgewerkt": "2026-12-02T11:45:44.160Z",
  "fouten": [],
  "getij": {
   "meetpunt": "denoever.waddenzee.voorhaven",
@@ -5016,32 +5016,32 @@
   "meetpunt": "denoever.waddenzee.voorhaven.kolk",
   "meetpuntNaam": "Den Oever, Waddenzee voorhaven kolk",
   "eenheid": "°C",
-  "t": "2026-12-02T10:50:00.000Z",
-  "v": 5
+  "t": "2026-12-02T11:30:00.000Z",
+  "v": 4.8
  },
  "waterstand": {
   "meetpunt": "denoever.waddenzee.voorhaven",
   "meetpuntNaam": "Den Oever, Waddenzee voorhaven",
   "eenheid": "cm NAP",
-  "t": "2026-12-02T10:50:00.000Z",
-  "v": 54
+  "t": "2026-12-02T11:20:00.000Z",
+  "v": 59
  },
  "golf": {
   "meetpunt": "denhoorntexel.waddenzee.gatvandestier",
   "meetpuntNaam": "Den Hoorn Texel Waddenzee Gat van de Stier",
   "km": 15.6,
-  "t": "2026-12-02T11:00:00.000Z",
-  "v": 32,
-  "min24": 30,
+  "t": "2026-12-02T11:20:00.000Z",
+  "v": 40,
+  "min24": 31,
   "max24": 71,
-  "periode": 2.4
+  "periode": 2.3
  },
  "wind": {
   "meetpunt": "denhelder.dekooy",
   "meetpuntNaam": "Den Helder, De Kooy",
   "km": 16.7,
-  "t": "2026-12-02T10:50:00.000Z",
-  "snelheid": 9.6,
+  "t": "2026-12-02T11:20:00.000Z",
+  "snelheid": 9.5,
   "richting": 210
  }
 }

@@ -1,7 +1,7 @@
 {
  "slug": "vlieland",
  "voorbeeld": false,
- "bijgewerkt": "2026-12-02T11:19:53.995Z",
+ "bijgewerkt": "2026-12-02T11:44:41.825Z",
  "fouten": [],
  "getij": {
   "meetpunt": "vlieland.haven",
@@ -5032,14 +5032,14 @@
   "meetpunt": "vlieland.haven",
   "meetpuntNaam": "Vlieland, haven",
   "eenheid": "cm NAP",
-  "t": "2026-12-02T10:50:00.000Z",
-  "v": 33
+  "t": "2026-12-02T11:20:00.000Z",
+  "v": 45
  },
  "golf": {
   "meetpunt": "stortemelk.oost",
   "meetpuntNaam": "Stortemelk, oost",
   "km": 3.8,
-  "t": "2026-12-02T11:00:00.000Z",
+  "t": "2026-12-02T11:30:00.000Z",
   "v": 99999,
   "min24": 9,
   "max24": 99999,
@@ -5049,8 +5049,8 @@
   "meetpunt": "vlieland.west",
   "meetpuntNaam": "Vlieland, west",
   "km": 11.2,
-  "t": "2026-12-02T11:00:00.000Z",
+  "t": "2026-12-02T11:20:00.000Z",
   "snelheid": 9.9,
-  "richting": 202
+  "richting": 203
  }
 }
