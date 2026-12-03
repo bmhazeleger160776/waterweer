@@ -1,7 +1,7 @@
 {
  "slug": "westenschouwen",
  "voorbeeld": false,
- "bijgewerkt": "2026-12-03T17:07:26.703Z",
+ "bijgewerkt": "2026-12-03T19:10:35.564Z",
  "fouten": [],
  "getij": {
   "meetpunt": "oosterschelde.4",
@@ -4980,22 +4980,22 @@
   "meetpunt": "oosterschelde.4",
   "meetpuntNaam": "Oosterschelde, 4",
   "eenheid": "°C",
-  "t": "2026-12-03T16:40:00.000Z",
-  "v": 6.8
+  "t": "2026-12-03T18:40:00.000Z",
+  "v": 7.3
  },
  "waterstand": {
   "meetpunt": "oosterschelde.4",
   "meetpuntNaam": "Oosterschelde, 4",
   "eenheid": "cm NAP",
-  "t": "2026-12-03T16:40:00.000Z",
-  "v": -120
+  "t": "2026-12-03T18:40:00.000Z",
+  "v": -18
  },
  "golf": {
   "meetpunt": "oosterschelde.4",
   "meetpuntNaam": "Oosterschelde, 4",
   "km": 1.9,
-  "t": "2026-12-03T16:50:00.000Z",
-  "v": 17,
+  "t": "2026-12-03T18:50:00.000Z",
+  "v": 23,
   "min24": 11,
   "max24": 49,
   "periode": 3.3
@@ -5004,8 +5004,8 @@
   "meetpunt": "oosterschelde.4",
   "meetpuntNaam": "Oosterschelde, 4",
   "km": 1.9,
-  "t": "2026-12-03T16:50:00.000Z",
-  "snelheid": 2.4,
-  "richting": 116
+  "t": "2026-12-03T18:50:00.000Z",
+  "snelheid": 3.8,
+  "richting": 118
  }
 }
