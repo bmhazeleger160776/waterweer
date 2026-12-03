@@ -1,7 +1,7 @@
 {
  "slug": "castricum-aan-zee",
  "voorbeeld": false,
- "bijgewerkt": "2026-12-03T21:59:04.153Z",
+ "bijgewerkt": "2026-12-03T23:53:44.268Z",
  "fouten": [],
  "getij": {
   "meetpunt": "ijmuiden.buitenhaven",
@@ -4815,32 +4815,32 @@
   "meetpunt": "velsen.velserkom",
   "meetpuntNaam": "Velserkom",
   "eenheid": "°C",
-  "t": "2026-12-03T21:30:00.000Z",
-  "v": 7.3
+  "t": "2026-12-03T23:30:00.000Z",
+  "v": 7.4
  },
  "waterstand": {
   "meetpunt": "ijmuiden.noordersluis.west",
   "meetpuntNaam": "IJmuiden, noordersluis, west",
   "eenheid": "cm NAP",
-  "t": "2026-12-03T21:30:00.000Z",
-  "v": 59
+  "t": "2026-12-03T23:30:00.000Z",
+  "v": 73
  },
  "golf": {
   "meetpunt": "ijgeul.1",
   "meetpuntNaam": "IJGeul, 1",
   "km": 11.9,
-  "t": "2026-12-03T21:40:00.000Z",
-  "v": 61,
-  "min24": 49,
-  "max24": 113,
-  "periode": 5
+  "t": "2026-12-03T23:40:00.000Z",
+  "v": 45,
+  "min24": 45,
+  "max24": 83,
+  "periode": 4.8
  },
  "wind": {
   "meetpunt": "ijmuiden.buitenhaven",
   "meetpuntNaam": "IJmuiden, buitenhaven",
   "km": 10.9,
-  "t": "2026-12-03T21:30:00.000Z",
-  "snelheid": 2.4,
-  "richting": 113
+  "t": "2026-12-03T23:30:00.000Z",
+  "snelheid": 2.5,
+  "richting": 108
  }
 }
