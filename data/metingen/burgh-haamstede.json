@@ -1,7 +1,7 @@
 {
  "slug": "burgh-haamstede",
  "voorbeeld": false,
- "bijgewerkt": "2026-12-03T02:25:47.880Z",
+ "bijgewerkt": "2026-12-03T05:15:07.460Z",
  "fouten": [],
  "getij": {
   "meetpunt": "oosterschelde.14",
@@ -4992,32 +4992,32 @@
   "meetpunt": "oosterschelde.4",
   "meetpuntNaam": "Oosterschelde, 4",
   "eenheid": "°C",
-  "t": "2026-12-03T02:00:00.000Z",
-  "v": 7
+  "t": "2026-12-03T04:50:00.000Z",
+  "v": 7.1
  },
  "waterstand": {
   "meetpunt": "oosterschelde.14",
   "meetpuntNaam": "Oosterschelde, 14",
   "eenheid": "cm NAP",
-  "t": "2026-12-03T02:00:00.000Z",
-  "v": -61
+  "t": "2026-12-03T04:50:00.000Z",
+  "v": -30
  },
  "golf": {
   "meetpunt": "oosterschelde.4",
   "meetpuntNaam": "Oosterschelde, 4",
   "km": 5.7,
-  "t": "2026-12-03T02:10:00.000Z",
-  "v": 21,
+  "t": "2026-12-03T05:00:00.000Z",
+  "v": 26,
   "min24": 19,
   "max24": 60,
-  "periode": 3.4
+  "periode": 3.5
  },
  "wind": {
   "meetpunt": "oosterschelde.4",
   "meetpuntNaam": "Oosterschelde, 4",
   "km": 5.7,
-  "t": "2026-12-03T02:10:00.000Z",
-  "snelheid": 3.2,
-  "richting": 189
+  "t": "2026-12-03T05:00:00.000Z",
+  "snelheid": 2.7,
+  "richting": 155
  }
 }
