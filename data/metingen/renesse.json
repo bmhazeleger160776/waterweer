@@ -1,7 +1,7 @@
 {
  "slug": "renesse",
  "voorbeeld": false,
- "bijgewerkt": "2026-12-03T08:34:44.584Z",
+ "bijgewerkt": "2026-12-03T11:27:11.966Z",
  "fouten": [
   "temperatuur: laatste meting is oud (2026-11-19T14:40:00.000Z)"
  ],
@@ -4997,25 +4997,25 @@
   "meetpunt": "brouwershavensche.gat.08",
   "meetpuntNaam": "Brouwershavensche Gat 08",
   "eenheid": "cm NAP",
-  "t": "2026-12-03T08:10:00.000Z",
-  "v": 93
+  "t": "2026-12-03T11:10:00.000Z",
+  "v": 18
  },
  "golf": {
   "meetpunt": "oosterschelde.4",
   "meetpuntNaam": "Oosterschelde, 4",
   "km": 10.1,
-  "t": "2026-12-03T08:10:00.000Z",
-  "v": 33,
+  "t": "2026-12-03T11:10:00.000Z",
+  "v": 20,
   "min24": 19,
-  "max24": 55,
+  "max24": 49,
   "periode": 4.1
  },
  "wind": {
   "meetpunt": "oosterschelde.4",
   "meetpuntNaam": "Oosterschelde, 4",
   "km": 10.1,
-  "t": "2026-12-03T08:20:00.000Z",
-  "snelheid": 4.8,
-  "richting": 110
+  "t": "2026-12-03T11:10:00.000Z",
+  "snelheid": 3.6,
+  "richting": 99
  }
 }
