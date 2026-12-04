@@ -1,7 +1,7 @@
 {
  "slug": "ijmuiden",
  "voorbeeld": false,
- "bijgewerkt": "2026-12-04T06:07:20.031Z",
+ "bijgewerkt": "2026-12-04T07:38:43.385Z",
  "fouten": [],
  "getij": {
   "meetpunt": "ijmuiden.buitenhaven",
@@ -5004,32 +5004,32 @@
   "meetpunt": "ijmuiden.buitenhaven",
   "meetpuntNaam": "IJmuiden, buitenhaven",
   "eenheid": "°C",
-  "t": "2026-12-04T05:40:00.000Z",
-  "v": 7.7
+  "t": "2026-12-04T07:10:00.000Z",
+  "v": 7.8
  },
  "waterstand": {
   "meetpunt": "ijmuiden.buitenhaven",
   "meetpuntNaam": "IJmuiden, buitenhaven",
   "eenheid": "cm NAP",
-  "t": "2026-12-04T05:40:00.000Z",
-  "v": -59
+  "t": "2026-12-04T07:10:00.000Z",
+  "v": -66
  },
  "golf": {
   "meetpunt": "ijgeul.1",
   "meetpuntNaam": "IJGeul, 1",
   "km": 2.5,
-  "t": "2026-12-04T05:50:00.000Z",
-  "v": 42,
+  "t": "2026-12-04T07:20:00.000Z",
+  "v": 45,
   "min24": 39,
   "max24": 79,
-  "periode": 5.5
+  "periode": 6.3
  },
  "wind": {
   "meetpunt": "ijmuiden.buitenhaven",
   "meetpuntNaam": "IJmuiden, buitenhaven",
   "km": 0.1,
-  "t": "2026-12-04T05:40:00.000Z",
-  "snelheid": 3.5,
-  "richting": 90
+  "t": "2026-12-04T07:10:00.000Z",
+  "snelheid": 4,
+  "richting": 92
  }
 }
