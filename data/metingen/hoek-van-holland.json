@@ -1,7 +1,7 @@
 {
  "slug": "hoek-van-holland",
  "voorbeeld": false,
- "bijgewerkt": "2026-12-03T23:53:21.302Z",
+ "bijgewerkt": "2026-12-04T02:21:20.557Z",
  "fouten": [],
  "getij": {
   "meetpunt": "hoekvanholland",
@@ -4976,32 +4976,32 @@
   "meetpunt": "hoekvanholland",
   "meetpuntNaam": "Hoek van Holland",
   "eenheid": "°C",
-  "t": "2026-12-03T23:40:00.000Z",
-  "v": 8.6
+  "t": "2026-12-04T01:50:00.000Z",
+  "v": 8.7
  },
  "waterstand": {
   "meetpunt": "hoekvanholland",
   "meetpuntNaam": "Hoek van Holland",
   "eenheid": "cm NAP",
-  "t": "2026-12-03T23:30:00.000Z",
-  "v": 73
+  "t": "2026-12-04T01:50:00.000Z",
+  "v": -20
  },
  "golf": {
   "meetpunt": "hoekvanholland.maeslantkering.beneden.noord",
   "meetpuntNaam": "Hoek van Holland, Maeslantkering, Beneden, noord",
   "km": 3.7,
-  "t": "2026-12-03T23:40:00.000Z",
-  "v": 11,
-  "min24": 5,
+  "t": "2026-12-04T02:00:00.000Z",
+  "v": 4,
+  "min24": 4,
   "max24": 21,
-  "periode": 2.3
+  "periode": 1.9
  },
  "wind": {
   "meetpunt": "hoekvanholland",
   "meetpuntNaam": "Hoek van Holland",
   "km": 0.3,
-  "t": "2026-12-03T23:30:00.000Z",
-  "snelheid": 2.8,
-  "richting": 117
+  "t": "2026-12-04T01:50:00.000Z",
+  "snelheid": 3.1,
+  "richting": 119
  }
 }
