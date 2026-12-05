@@ -1,7 +1,7 @@
 {
  "slug": "colijnsplaat",
  "voorbeeld": false,
- "bijgewerkt": "2026-12-05T01:29:30.436Z",
+ "bijgewerkt": "2026-12-05T03:04:31.227Z",
  "fouten": [],
  "getij": {
   "meetpunt": "kats.zandkreeksluis",
@@ -4976,25 +4976,25 @@
   "meetpunt": "stavenisse",
   "meetpuntNaam": "Stavenisse",
   "eenheid": "cm NAP",
-  "t": "2026-12-05T01:00:00.000Z",
-  "v": 93
+  "t": "2026-12-05T02:40:00.000Z",
+  "v": -9
  },
  "golf": {
   "meetpunt": "roggenplaat",
   "meetpuntNaam": "Roggenplaat",
   "km": 5.2,
-  "t": "2026-12-05T01:10:00.000Z",
-  "v": 2,
+  "t": "2026-12-05T02:50:00.000Z",
+  "v": 99999,
   "min24": 2,
   "max24": 99999,
-  "periode": 2.7
+  "periode": 9999.9
  },
  "wind": {
   "meetpunt": "zierikzee.zeelandbrug",
   "meetpuntNaam": "Zierikzee Zeelandbrug",
   "km": 5.8,
-  "t": "2026-12-05T01:10:00.000Z",
-  "snelheid": 3,
-  "richting": 38
+  "t": "2026-12-05T02:50:00.000Z",
+  "snelheid": 2.4,
+  "richting": 41
  }
 }
