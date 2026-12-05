@@ -1,7 +1,7 @@
 {
  "slug": "brouwersdam",
  "voorbeeld": false,
- "bijgewerkt": "2026-12-05T20:00:33.350Z",
+ "bijgewerkt": "2026-12-05T20:55:22.487Z",
  "fouten": [],
  "getij": {
   "meetpunt": "brouwersdam.brouwershavensegat.8",
@@ -4960,32 +4960,32 @@
   "meetpunt": "brouwershavensche.gat.08",
   "meetpuntNaam": "Brouwershavensche Gat 08",
   "eenheid": "°C",
-  "t": "2026-12-05T19:30:00.000Z",
-  "v": 7.4
+  "t": "2026-12-05T20:30:00.000Z",
+  "v": 7.5
  },
  "waterstand": {
   "meetpunt": "brouwershavensche.gat.08",
   "meetpuntNaam": "Brouwershavensche Gat 08",
   "eenheid": "cm NAP",
-  "t": "2026-12-05T19:30:00.000Z",
-  "v": -78
+  "t": "2026-12-05T20:30:00.000Z",
+  "v": -40
  },
  "golf": {
   "meetpunt": "roggenplaat",
   "meetpuntNaam": "Roggenplaat",
   "km": 13.9,
-  "t": "2026-12-05T19:40:00.000Z",
+  "t": "2026-12-05T20:40:00.000Z",
   "v": 2,
   "min24": 2,
   "max24": 99999,
-  "periode": 9999.9
+  "periode": 2.6
  },
  "wind": {
   "meetpunt": "zierikzee.zeelandbrug",
   "meetpuntNaam": "Zierikzee Zeelandbrug",
   "km": 15.2,
-  "t": "2026-12-05T19:40:00.000Z",
+  "t": "2026-12-05T20:40:00.000Z",
   "snelheid": 3.2,
-  "richting": 42
+  "richting": 58
  }
 }
