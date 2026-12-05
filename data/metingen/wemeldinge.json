@@ -1,7 +1,7 @@
 {
  "slug": "wemeldinge",
  "voorbeeld": false,
- "bijgewerkt": "2026-12-05T21:52:49.373Z",
+ "bijgewerkt": "2026-12-05T22:51:22.753Z",
  "fouten": [],
  "getij": {
   "meetpunt": "yerseke",
@@ -4972,7 +4972,7 @@
   "meetpunt": "yerseke",
   "meetpuntNaam": "Yerseke",
   "eenheid": "cm NAP",
-  "t": "2026-12-05T21:30:00.000Z",
-  "v": -22
+  "t": "2026-12-05T22:30:00.000Z",
+  "v": 55
  }
 }
