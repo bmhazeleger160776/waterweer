@@ -1,7 +1,7 @@
 {
  "slug": "delfzijl",
  "voorbeeld": false,
- "bijgewerkt": "2026-12-05T09:59:48.918Z",
+ "bijgewerkt": "2026-12-05T10:59:41.296Z",
  "fouten": [],
  "getij": {
   "meetpunt": "delfzijl",
@@ -4992,14 +4992,14 @@
   "meetpunt": "eemshaven.waddenzee",
   "meetpuntNaam": "Eemshaven, Waddenzee",
   "eenheid": "°C",
-  "t": "2026-12-05T09:30:00.000Z",
-  "v": 4.7
+  "t": "2026-12-05T10:30:00.000Z",
+  "v": 4.8
  },
  "waterstand": {
   "meetpunt": "delfzijl",
   "meetpuntNaam": "Delfzijl",
   "eenheid": "cm NAP",
-  "t": "2026-12-05T09:30:00.000Z",
-  "v": 81
+  "t": "2026-12-05T10:30:00.000Z",
+  "v": 25
  }
 }
