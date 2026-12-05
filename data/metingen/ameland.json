@@ -1,7 +1,7 @@
 {
  "slug": "ameland",
  "voorbeeld": false,
- "bijgewerkt": "2026-12-05T13:08:20.119Z",
+ "bijgewerkt": "2026-12-05T14:53:41.374Z",
  "fouten": [],
  "getij": {
   "meetpunt": "ameland.nes",
@@ -4988,32 +4988,32 @@
   "meetpunt": "ameland.nes",
   "meetpuntNaam": "Ameland, Nes",
   "eenheid": "°C",
-  "t": "2026-12-05T12:40:00.000Z",
+  "t": "2026-12-05T14:30:00.000Z",
   "v": 4
  },
  "waterstand": {
   "meetpunt": "ameland.nes",
   "meetpuntNaam": "Ameland, Nes",
   "eenheid": "cm NAP",
-  "t": "2026-12-05T12:40:00.000Z",
-  "v": -130
+  "t": "2026-12-05T14:30:00.000Z",
+  "v": -28
  },
  "golf": {
   "meetpunt": "ameland.nes",
   "meetpuntNaam": "Ameland, Nes",
   "km": 1.5,
-  "t": "2026-12-05T12:50:00.000Z",
+  "t": "2026-12-05T14:40:00.000Z",
   "v": 1,
   "min24": 1,
   "max24": 12,
-  "periode": 3.3
+  "periode": 3.8
  },
  "wind": {
   "meetpunt": "ameland.nes",
   "meetpuntNaam": "Ameland, Nes",
   "km": 1.5,
-  "t": "2026-12-05T12:50:00.000Z",
-  "snelheid": 2.1,
-  "richting": 144
+  "t": "2026-12-05T14:40:00.000Z",
+  "snelheid": 1.5,
+  "richting": 274
  }
 }
