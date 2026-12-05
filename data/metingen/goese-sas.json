@@ -1,7 +1,7 @@
 {
  "slug": "goese-sas",
  "voorbeeld": false,
- "bijgewerkt": "2026-12-04T23:00:17.543Z",
+ "bijgewerkt": "2026-12-05T00:00:11.474Z",
  "fouten": [],
  "getij": {
   "meetpunt": "kats.zandkreeksluis",
@@ -4976,25 +4976,25 @@
   "meetpunt": "stavenisse",
   "meetpuntNaam": "Stavenisse",
   "eenheid": "cm NAP",
-  "t": "2026-12-04T22:30:00.000Z",
-  "v": 110
+  "t": "2026-12-04T23:30:00.000Z",
+  "v": 137
  },
  "golf": {
   "meetpunt": "stavenisse.keeten",
   "meetpuntNaam": "Stavenisse, keeten",
   "km": 9.2,
-  "t": "2026-12-04T22:40:00.000Z",
-  "v": 5,
+  "t": "2026-12-04T23:40:00.000Z",
+  "v": 4,
   "min24": 1,
   "max24": 99999,
-  "periode": 2.5
+  "periode": 3
  },
  "wind": {
   "meetpunt": "wilhelminadorp",
   "meetpuntNaam": "Wilhelminadorp",
   "km": 3.3,
-  "t": "2026-12-04T22:30:00.000Z",
-  "snelheid": 2.8,
-  "richting": 72
+  "t": "2026-12-04T23:30:00.000Z",
+  "snelheid": 1.6,
+  "richting": 76
  }
 }
