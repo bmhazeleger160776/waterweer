@@ -1,7 +1,7 @@
 {
  "slug": "renesse",
  "voorbeeld": false,
- "bijgewerkt": "2026-12-05T04:10:03.586Z",
+ "bijgewerkt": "2026-12-05T06:05:08.622Z",
  "fouten": [],
  "getij": {
   "meetpunt": "brouwersdam.brouwershavensegat.8",
@@ -4964,32 +4964,32 @@
   "meetpunt": "brouwershavensche.gat.08",
   "meetpuntNaam": "Brouwershavensche Gat 08",
   "eenheid": "°C",
-  "t": "2026-12-05T03:40:00.000Z",
-  "v": 7.4
+  "t": "2026-12-05T05:40:00.000Z",
+  "v": 7.5
  },
  "waterstand": {
   "meetpunt": "brouwershavensche.gat.08",
   "meetpuntNaam": "Brouwershavensche Gat 08",
   "eenheid": "cm NAP",
-  "t": "2026-12-05T03:40:00.000Z",
-  "v": -88
+  "t": "2026-12-05T05:40:00.000Z",
+  "v": -82
  },
  "golf": {
   "meetpunt": "oosterschelde.4",
   "meetpuntNaam": "Oosterschelde, 4",
   "km": 10.1,
-  "t": "2026-12-05T03:50:00.000Z",
-  "v": 9,
+  "t": "2026-12-05T05:50:00.000Z",
+  "v": 10,
   "min24": 6,
   "max24": 20,
-  "periode": 3.4
+  "periode": 3
  },
  "wind": {
   "meetpunt": "oosterschelde.4",
   "meetpuntNaam": "Oosterschelde, 4",
   "km": 10.1,
-  "t": "2026-12-05T03:50:00.000Z",
-  "snelheid": 2.8,
-  "richting": 73
+  "t": "2026-12-05T05:50:00.000Z",
+  "snelheid": 3.1,
+  "richting": 78
  }
 }
