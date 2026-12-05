@@ -1,7 +1,7 @@
 {
  "slug": "rotterdam",
  "voorbeeld": false,
- "bijgewerkt": "2026-12-05T14:53:33.704Z",
+ "bijgewerkt": "2026-12-05T15:52:18.883Z",
  "fouten": [
   "waterstand: laatste meting is oud (2026-11-18T10:20:00.000Z)"
  ],
@@ -4918,8 +4918,8 @@
   "meetpunt": "rotterdam.lekhaven",
   "meetpuntNaam": "Rotterdam, Lekhaven",
   "eenheid": "°C",
-  "t": "2026-12-05T14:30:00.000Z",
-  "v": 6.6
+  "t": "2026-12-05T15:30:00.000Z",
+  "v": 6.5
  },
  "waterstand": {
   "meetpunt": "parksluis",
