@@ -1,7 +1,7 @@
 {
  "slug": "domburg",
  "voorbeeld": false,
- "bijgewerkt": "2026-12-05T18:57:25.432Z",
+ "bijgewerkt": "2026-12-05T19:59:52.196Z",
  "fouten": [],
  "getij": {
   "meetpunt": "westkapelle",
@@ -4976,32 +4976,32 @@
   "meetpunt": "vlaktevanderaan",
   "meetpuntNaam": "Vlakte van de Raan",
   "eenheid": "°C",
-  "t": "2026-12-05T18:30:00.000Z",
-  "v": 7
+  "t": "2026-12-05T19:30:00.000Z",
+  "v": 7.1
  },
  "waterstand": {
   "meetpunt": "westkapelle",
   "meetpuntNaam": "Westkapelle",
   "eenheid": "cm NAP",
-  "t": "2026-12-05T18:30:00.000Z",
-  "v": -124
+  "t": "2026-12-05T19:30:00.000Z",
+  "v": -78
  },
  "golf": {
   "meetpunt": "oosterschelde.11",
   "meetpuntNaam": "Oosterschelde, 11",
   "km": 8.7,
-  "t": "2026-12-05T18:40:00.000Z",
-  "v": 18,
-  "min24": 17,
+  "t": "2026-12-05T19:40:00.000Z",
+  "v": 17,
+  "min24": 16,
   "max24": 39,
-  "periode": 3.8
+  "periode": 3.9
  },
  "wind": {
   "meetpunt": "vlissingen",
   "meetpuntNaam": "Vlissingen",
   "km": 15.5,
-  "t": "2026-12-05T18:30:00.000Z",
-  "snelheid": 3.4,
-  "richting": 39
+  "t": "2026-12-05T19:30:00.000Z",
+  "snelheid": 3.1,
+  "richting": 64
  }
 }
