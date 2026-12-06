@@ -1,7 +1,7 @@
 {
  "slug": "rockanje",
  "voorbeeld": false,
- "bijgewerkt": "2026-12-06T14:10:03.427Z",
+ "bijgewerkt": "2026-12-06T15:53:46.477Z",
  "fouten": [],
  "getij": {
   "meetpunt": "stellendam.buitenhaven",
@@ -4904,32 +4904,32 @@
   "meetpunt": "stellendam.buiten",
   "meetpuntNaam": "Stellendam, buiten",
   "eenheid": "°C",
-  "t": "2026-12-06T13:40:00.000Z",
+  "t": "2026-12-06T15:30:00.000Z",
   "v": 7.5
  },
  "waterstand": {
   "meetpunt": "stellendam.buitenhaven",
   "meetpuntNaam": "Stellendam, buitenhaven",
   "eenheid": "cm NAP",
-  "t": "2026-12-06T13:40:00.000Z",
-  "v": 55
+  "t": "2026-12-06T15:30:00.000Z",
+  "v": -38
  },
  "golf": {
   "meetpunt": "hoekvanholland.maeslantkering.beneden.noord",
   "meetpuntNaam": "Hoek van Holland, Maeslantkering, Beneden, noord",
   "km": 12.9,
-  "t": "2026-12-06T13:50:00.000Z",
-  "v": 12,
+  "t": "2026-12-06T15:40:00.000Z",
+  "v": 17,
   "min24": 3,
   "max24": 18,
-  "periode": 2.5
+  "periode": 2.1
  },
  "wind": {
   "meetpunt": "stellendam.haringvlietsluizen.schuif1",
   "meetpuntNaam": "Stellendam, Haringvlietsluizen, schuif 1",
   "km": 4.6,
-  "t": "2026-12-06T13:50:00.000Z",
-  "snelheid": 0.2,
-  "richting": 52
+  "t": "2026-12-06T15:40:00.000Z",
+  "snelheid": 1,
+  "richting": 195
  }
 }
