@@ -1,7 +1,7 @@
 {
  "slug": "lobith",
  "voorbeeld": false,
- "bijgewerkt": "2026-12-06T15:52:23.012Z",
+ "bijgewerkt": "2026-12-06T16:54:12.852Z",
  "fouten": [
   "temperatuur: laatste meting is oud (2026-12-01T09:00:00.000Z)"
  ],
@@ -16,13 +16,9 @@
   "meetpunt": "lobith.bovenrijn.tolkamer",
   "meetpuntNaam": "Lobith, Bovenrijn, Tolkamer",
   "eenheid": "cm NAP",
-  "t": "2026-12-06T15:30:00.000Z",
-  "v": 754,
+  "t": "2026-12-06T16:30:00.000Z",
+  "v": 752,
   "reeks": [
-   {
-    "t": "2026-11-29T16:00:00.000Z",
-    "v": 873
-   },
    {
     "t": "2026-11-29T17:00:00.000Z",
     "v": 871
@@ -689,14 +685,14 @@
    },
    {
     "t": "2026-12-06T15:00:00.000Z",
-    "v": 754
+    "v": 752
+   },
+   {
+    "t": "2026-12-06T16:00:00.000Z",
+    "v": 752
    }
   ],
   "verwachting": [
-   {
-    "t": "2026-12-06T15:00:00.000Z",
-    "v": 753
-   },
    {
     "t": "2026-12-06T16:00:00.000Z",
     "v": 753
