@@ -1,7 +1,7 @@
 {
  "slug": "scheveningen",
  "voorbeeld": false,
- "bijgewerkt": "2026-12-06T20:55:03.247Z",
+ "bijgewerkt": "2026-12-06T21:54:07.076Z",
  "fouten": [],
  "getij": {
   "meetpunt": "scheveningen",
@@ -4968,21 +4968,21 @@
   "meetpunt": "hollandsekust.zuid.alpha",
   "meetpuntNaam": "Hollandse Kust Zuid platform Alpha",
   "eenheid": "°C",
-  "t": "2026-12-06T20:30:00.000Z",
-  "v": 9.6
+  "t": "2026-12-06T21:30:00.000Z",
+  "v": 9.4
  },
  "waterstand": {
   "meetpunt": "scheveningen",
   "meetpuntNaam": "Scheveningen",
   "eenheid": "cm NAP",
-  "t": "2026-12-06T20:30:00.000Z",
-  "v": -89
+  "t": "2026-12-06T21:30:00.000Z",
+  "v": -79
  },
  "golf": {
   "meetpunt": "hollandsekust.zuid.alpha",
   "meetpuntNaam": "Hollandse Kust Zuid platform Alpha",
   "km": 14.8,
-  "t": "2026-12-06T20:40:00.000Z",
+  "t": "2026-12-06T21:40:00.000Z",
   "v": 19,
   "min24": 17,
   "max24": 25,
@@ -4992,8 +4992,8 @@
   "meetpunt": "hollandsekust.zuid.alpha.1",
   "meetpuntNaam": "Hollandse Kust Zuid platform Alpha 1",
   "km": 14.8,
-  "t": "2026-12-06T20:40:00.000Z",
-  "snelheid": 1.2,
-  "richting": 284
+  "t": "2026-12-06T21:40:00.000Z",
+  "snelheid": 1.8,
+  "richting": 261
  }
 }
