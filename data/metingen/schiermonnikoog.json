@@ -1,7 +1,7 @@
 {
  "slug": "schiermonnikoog",
  "voorbeeld": false,
- "bijgewerkt": "2026-12-06T19:59:21.215Z",
+ "bijgewerkt": "2026-12-06T20:55:33.882Z",
  "fouten": [],
  "getij": {
   "meetpunt": "schiermonnikoog.waddenzee",
@@ -4968,32 +4968,32 @@
   "meetpunt": "schiermonnikoog.noord",
   "meetpuntNaam": "Schiermonnikoog, noord",
   "eenheid": "°C",
-  "t": "2026-12-06T19:30:00.000Z",
-  "v": 7.1
+  "t": "2026-12-06T20:30:00.000Z",
+  "v": 6.6
  },
  "waterstand": {
   "meetpunt": "schiermonnikoog.waddenzee",
   "meetpuntNaam": "Schiermonnikoog, Waddenzee",
   "eenheid": "cm NAP",
-  "t": "2026-12-06T19:30:00.000Z",
+  "t": "2026-12-06T20:30:00.000Z",
   "v": 72
  },
  "golf": {
   "meetpunt": "schiermonnikoog.waddenzee",
   "meetpuntNaam": "Schiermonnikoog, Waddenzee",
   "km": 2.8,
-  "t": "2026-12-06T19:40:00.000Z",
-  "v": 1,
+  "t": "2026-12-06T20:40:00.000Z",
+  "v": 99999,
   "min24": 1,
   "max24": 99999,
-  "periode": 3.1
+  "periode": 9999.9
  },
  "wind": {
   "meetpunt": "lauwersoog.waddenzee",
   "meetpuntNaam": "Lauwersoog, Waddenzee",
   "km": 8.2,
-  "t": "2026-12-06T19:30:00.000Z",
-  "snelheid": 0.8,
-  "richting": 327
+  "t": "2026-12-06T20:30:00.000Z",
+  "snelheid": 1.8,
+  "richting": 319
  }
 }
