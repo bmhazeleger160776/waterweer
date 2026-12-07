@@ -1,7 +1,7 @@
 {
  "slug": "zandvoort",
  "voorbeeld": false,
- "bijgewerkt": "2026-12-07T22:06:58.992Z",
+ "bijgewerkt": "2026-12-07T23:16:42.464Z",
  "fouten": [],
  "getij": {
   "meetpunt": "ijgeul.1",
@@ -4964,32 +4964,32 @@
   "meetpunt": "ijmuiden.buitenhaven",
   "meetpuntNaam": "IJmuiden, buitenhaven",
   "eenheid": "°C",
-  "t": "2026-12-07T21:40:00.000Z",
-  "v": 8.1
+  "t": "2026-12-07T22:50:00.000Z",
+  "v": 8.2
  },
  "waterstand": {
   "meetpunt": "ijgeul.1",
   "meetpuntNaam": "IJGeul, 1",
   "eenheid": "cm NAP",
-  "t": "2026-12-07T21:40:00.000Z",
-  "v": -63
+  "t": "2026-12-07T22:50:00.000Z",
+  "v": -52
  },
  "golf": {
   "meetpunt": "ijgeul.1",
   "meetpuntNaam": "IJGeul, 1",
   "km": 9.9,
-  "t": "2026-12-07T21:50:00.000Z",
-  "v": 79,
-  "min24": 23,
-  "max24": 80,
-  "periode": 3.6
+  "t": "2026-12-07T23:00:00.000Z",
+  "v": 82,
+  "min24": 40,
+  "max24": 82,
+  "periode": 3.7
  },
  "wind": {
   "meetpunt": "ijmuiden.havenhoofd.zuid",
   "meetpuntNaam": "IJmuiden, havenhoofd, zuid",
   "km": 9.9,
-  "t": "2026-12-07T21:50:00.000Z",
-  "snelheid": 7.2,
-  "richting": 228
+  "t": "2026-12-07T23:00:00.000Z",
+  "snelheid": 6.6,
+  "richting": 221
  }
 }
