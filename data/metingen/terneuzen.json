@@ -1,7 +1,7 @@
 {
  "slug": "terneuzen",
  "voorbeeld": false,
- "bijgewerkt": "2026-12-07T06:21:08.599Z",
+ "bijgewerkt": "2026-12-07T08:51:01.900Z",
  "fouten": [],
  "getij": {
   "meetpunt": "terneuzen",
@@ -4972,14 +4972,14 @@
   "meetpunt": "terneuzen.westsluis.buiten",
   "meetpuntNaam": "Terneuzen, westsluis, buiten",
   "eenheid": "°C",
-  "t": "2026-12-07T05:50:00.000Z",
+  "t": "2026-12-07T08:20:00.000Z",
   "v": 7
  },
  "waterstand": {
   "meetpunt": "terneuzen",
   "meetpuntNaam": "Terneuzen",
   "eenheid": "cm NAP",
-  "t": "2026-12-07T05:50:00.000Z",
-  "v": -189
+  "t": "2026-12-07T08:20:00.000Z",
+  "v": -133
  }
 }
