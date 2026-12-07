@@ -1,7 +1,7 @@
 {
  "slug": "eemshaven",
  "voorbeeld": false,
- "bijgewerkt": "2026-12-07T10:25:59.182Z",
+ "bijgewerkt": "2026-12-07T12:07:11.823Z",
  "fouten": [],
  "getij": {
   "meetpunt": "eemshaven.haven",
@@ -4980,25 +4980,25 @@
   "meetpunt": "eemshaven.waddenzee",
   "meetpuntNaam": "Eemshaven, Waddenzee",
   "eenheid": "°C",
-  "t": "2026-12-07T10:00:00.000Z",
-  "v": 4.5
+  "t": "2026-12-07T11:40:00.000Z",
+  "v": 5
  },
  "golf": {
   "meetpunt": "eemshaven.waddenzee",
   "meetpuntNaam": "Eemshaven, Waddenzee",
   "km": 3,
-  "t": "2026-12-07T10:10:00.000Z",
-  "v": 13,
+  "t": "2026-12-07T11:40:00.000Z",
+  "v": 19,
   "min24": 4,
   "max24": 23,
-  "periode": 2.9
+  "periode": 3.1
  },
  "wind": {
   "meetpunt": "eemshaven.waddenzee",
   "meetpuntNaam": "Eemshaven, Waddenzee",
   "km": 3,
-  "t": "2026-12-07T10:10:00.000Z",
-  "snelheid": 3.6,
-  "richting": 232
+  "t": "2026-12-07T11:50:00.000Z",
+  "snelheid": 3.9,
+  "richting": 248
  }
 }
