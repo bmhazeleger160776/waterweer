@@ -1,7 +1,7 @@
 {
  "slug": "nieuwvliet",
  "voorbeeld": false,
- "bijgewerkt": "2026-12-07T21:02:18.918Z",
+ "bijgewerkt": "2026-12-07T22:07:33.740Z",
  "fouten": [],
  "getij": {
   "meetpunt": "cadzand.2",
@@ -4968,32 +4968,32 @@
   "meetpunt": "vlissingen",
   "meetpuntNaam": "Vlissingen",
   "eenheid": "°C",
-  "t": "2026-12-07T20:50:00.000Z",
+  "t": "2026-12-07T21:40:00.000Z",
   "v": 7.2
  },
  "waterstand": {
   "meetpunt": "cadzand.1",
   "meetpuntNaam": "Cadzand, 1",
   "eenheid": "cm NAP",
-  "t": "2026-12-07T20:50:00.000Z",
-  "v": -69
+  "t": "2026-12-07T21:40:00.000Z",
+  "v": -12
  },
  "golf": {
   "meetpunt": "cadzand.2",
   "meetpuntNaam": "Cadzand, 2",
   "km": 5.5,
-  "t": "2026-12-07T20:40:00.000Z",
-  "v": 19,
+  "t": "2026-12-07T21:40:00.000Z",
+  "v": 18,
   "min24": 8,
   "max24": 26,
-  "periode": 3.4
+  "periode": 3.2
  },
  "wind": {
   "meetpunt": "cadzand.1",
   "meetpuntNaam": "Cadzand, 1",
   "km": 6,
-  "t": "2026-12-07T20:50:00.000Z",
-  "snelheid": 3.6,
-  "richting": 215
+  "t": "2026-12-07T21:50:00.000Z",
+  "snelheid": 2.8,
+  "richting": 210
  }
 }
