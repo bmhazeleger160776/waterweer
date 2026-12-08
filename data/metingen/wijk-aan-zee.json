@@ -1,7 +1,7 @@
 {
  "slug": "wijk-aan-zee",
  "voorbeeld": false,
- "bijgewerkt": "2026-12-08T17:59:32.975Z",
+ "bijgewerkt": "2026-12-08T19:06:30.955Z",
  "fouten": [],
  "getij": {
   "meetpunt": "ijmuiden.buitenhaven",
@@ -4976,32 +4976,32 @@
   "meetpunt": "velsen.velserkom",
   "meetpuntNaam": "Velserkom",
   "eenheid": "°C",
-  "t": "2026-12-08T17:30:00.000Z",
-  "v": 7.8
+  "t": "2026-12-08T18:40:00.000Z",
+  "v": 8
  },
  "waterstand": {
   "meetpunt": "ijmuiden.noordersluis.west",
   "meetpuntNaam": "IJmuiden, noordersluis, west",
   "eenheid": "cm NAP",
-  "t": "2026-12-08T17:30:00.000Z",
-  "v": 22
+  "t": "2026-12-08T18:40:00.000Z",
+  "v": 0
  },
  "golf": {
   "meetpunt": "ijgeul.1",
   "meetpuntNaam": "IJGeul, 1",
   "km": 5.9,
-  "t": "2026-12-08T17:40:00.000Z",
-  "v": 82,
-  "min24": 64,
+  "t": "2026-12-08T18:50:00.000Z",
+  "v": 81,
+  "min24": 73,
   "max24": 152,
-  "periode": 3.9
+  "periode": 3.8
  },
  "wind": {
   "meetpunt": "ijmuiden.buitenhaven",
   "meetpuntNaam": "IJmuiden, buitenhaven",
   "km": 4.1,
-  "t": "2026-12-08T17:30:00.000Z",
-  "snelheid": 6.1,
-  "richting": 257
+  "t": "2026-12-08T18:40:00.000Z",
+  "snelheid": 5.5,
+  "richting": 238
  }
 }

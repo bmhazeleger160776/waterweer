@@ -1,7 +1,7 @@
 {
  "slug": "lauwersoog",
  "voorbeeld": false,
- "bijgewerkt": "2026-12-08T17:59:45.832Z",
+ "bijgewerkt": "2026-12-08T19:06:46.647Z",
  "fouten": [],
  "getij": {
   "meetpunt": "lauwersoog.waddenzee",
@@ -4960,14 +4960,14 @@
   "meetpunt": "schiermonnikoog.noord",
   "meetpuntNaam": "Schiermonnikoog, noord",
   "eenheid": "°C",
-  "t": "2026-12-08T17:30:00.000Z",
-  "v": 6.8
+  "t": "2026-12-08T18:40:00.000Z",
+  "v": 7.4
  },
  "waterstand": {
   "meetpunt": "lauwersoog.waddenzee",
   "meetpuntNaam": "Lauwersoog, Waddenzee",
   "eenheid": "cm NAP",
-  "t": "2026-12-08T17:30:00.000Z",
-  "v": 16
+  "t": "2026-12-08T18:40:00.000Z",
+  "v": 61
  }
 }
