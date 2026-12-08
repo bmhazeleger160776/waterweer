@@ -1,26 +1,22 @@
 {
  "slug": "ijsselmeer",
  "voorbeeld": false,
- "bijgewerkt": "2026-12-08T03:02:32.577Z",
+ "bijgewerkt": "2026-12-08T04:12:24.019Z",
  "fouten": [],
  "temperatuur": {
   "meetpunt": "andijk",
   "meetpuntNaam": "Andijk",
   "eenheid": "°C",
-  "t": "2026-12-08T02:40:00.000Z",
+  "t": "2026-12-08T03:50:00.000Z",
   "v": 4.2
  },
  "waterstand": {
   "meetpunt": "krabbersgat.ijsselmeer",
   "meetpuntNaam": "Krabbersgat, IJsselmeer",
   "eenheid": "cm NAP",
-  "t": "2026-12-08T02:40:00.000Z",
-  "v": -39,
+  "t": "2026-12-08T03:50:00.000Z",
+  "v": -37,
   "reeks": [
-   {
-    "t": "2026-12-01T03:00:00.000Z",
-    "v": -36
-   },
    {
     "t": "2026-12-01T04:00:00.000Z",
     "v": -36
@@ -688,13 +684,17 @@
    {
     "t": "2026-12-08T02:00:00.000Z",
     "v": -39
+   },
+   {
+    "t": "2026-12-08T03:00:00.000Z",
+    "v": -37
+   },
+   {
+    "t": "2026-12-08T04:00:00.000Z",
+    "v": -36
    }
   ],
   "verwachting": [
-   {
-    "t": "2026-12-08T02:00:00.000Z",
-    "v": -41
-   },
    {
     "t": "2026-12-08T03:00:00.000Z",
     "v": -42
