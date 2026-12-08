@@ -1,7 +1,7 @@
 {
  "slug": "maassluis",
  "voorbeeld": false,
- "bijgewerkt": "2026-12-08T22:02:55.482Z",
+ "bijgewerkt": "2026-12-08T23:06:32.377Z",
  "fouten": [],
  "getij": {
   "meetpunt": "maassluis",
@@ -4968,22 +4968,22 @@
   "meetpunt": "hoekvanholland",
   "meetpuntNaam": "Hoek van Holland",
   "eenheid": "°C",
-  "t": "2026-12-08T21:40:00.000Z",
-  "v": 8.1
+  "t": "2026-12-08T22:40:00.000Z",
+  "v": 8.2
  },
  "waterstand": {
   "meetpunt": "maassluis",
   "meetpuntNaam": "Maassluis",
   "eenheid": "cm NAP",
-  "t": "2026-12-08T21:40:00.000Z",
-  "v": -43
+  "t": "2026-12-08T22:40:00.000Z",
+  "v": -40
  },
  "golf": {
   "meetpunt": "hoekvanholland.maeslantkering.beneden.noord",
   "meetpuntNaam": "Hoek van Holland, Maeslantkering, Beneden, noord",
   "km": 7.5,
-  "t": "2026-12-08T21:50:00.000Z",
-  "v": 13,
+  "t": "2026-12-08T22:50:00.000Z",
+  "v": 16,
   "min24": 9,
   "max24": 26,
   "periode": 2
@@ -4992,8 +4992,8 @@
   "meetpunt": "botlek.geulhaven",
   "meetpuntNaam": "Botlek Geulhaven",
   "km": 5.2,
-  "t": "2026-12-08T21:40:00.000Z",
-  "snelheid": 5.6,
-  "richting": 208
+  "t": "2026-12-08T22:40:00.000Z",
+  "snelheid": 6.5,
+  "richting": 223
  }
 }

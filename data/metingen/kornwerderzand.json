@@ -1,7 +1,7 @@
 {
  "slug": "kornwerderzand",
  "voorbeeld": false,
- "bijgewerkt": "2026-12-08T22:03:05.117Z",
+ "bijgewerkt": "2026-12-08T23:06:40.152Z",
  "fouten": [
   "golf: geen recente meting"
  ],
@@ -4958,22 +4958,22 @@
   "meetpunt": "kornwerderzand.waddenzee.voorhaven.kolk",
   "meetpuntNaam": "Kornwerderzand, Waddenzee voorhaven kolk",
   "eenheid": "°C",
-  "t": "2026-12-08T21:40:00.000Z",
+  "t": "2026-12-08T22:40:00.000Z",
   "v": 4.7
  },
  "waterstand": {
   "meetpunt": "kornwerderzand.waddenzee.buitenhaven",
   "meetpuntNaam": "Kornwerderzand Waddenzee buitenhaven",
   "eenheid": "cm NAP",
-  "t": "2026-12-08T21:40:00.000Z",
-  "v": 63
+  "t": "2026-12-08T22:40:00.000Z",
+  "v": 24
  },
  "wind": {
   "meetpunt": "stavoren.ijsselmeer",
   "meetpuntNaam": "Stavoren IJsselmeer",
   "km": 24.3,
-  "t": "2026-12-08T21:40:00.000Z",
-  "snelheid": 6.1,
-  "richting": 214
+  "t": "2026-12-08T22:40:00.000Z",
+  "snelheid": 5.6,
+  "richting": 208
  }
 }
