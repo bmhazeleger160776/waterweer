@@ -1,7 +1,7 @@
 {
  "slug": "burghsluis",
  "voorbeeld": false,
- "bijgewerkt": "2026-12-09T02:24:48.582Z",
+ "bijgewerkt": "2026-12-09T04:38:07.056Z",
  "fouten": [],
  "getij": {
   "meetpunt": "oosterschelde.14",
@@ -4984,32 +4984,32 @@
   "meetpunt": "oosterschelde.4",
   "meetpuntNaam": "Oosterschelde, 4",
   "eenheid": "°C",
-  "t": "2026-12-09T02:00:00.000Z",
-  "v": 7.6
+  "t": "2026-12-09T04:10:00.000Z",
+  "v": 7.4
  },
  "waterstand": {
   "meetpunt": "oosterschelde.14",
   "meetpuntNaam": "Oosterschelde, 14",
   "eenheid": "cm NAP",
-  "t": "2026-12-09T02:00:00.000Z",
-  "v": 133
+  "t": "2026-12-09T04:10:00.000Z",
+  "v": 40
  },
  "golf": {
   "meetpunt": "oosterschelde.4",
   "meetpuntNaam": "Oosterschelde, 4",
   "km": 5.1,
-  "t": "2026-12-09T02:10:00.000Z",
-  "v": 74,
+  "t": "2026-12-09T04:20:00.000Z",
+  "v": 47,
   "min24": 19,
   "max24": 77,
-  "periode": 3.2
+  "periode": 3.3
  },
  "wind": {
   "meetpunt": "oosterschelde.4",
   "meetpuntNaam": "Oosterschelde, 4",
   "km": 5.1,
-  "t": "2026-12-09T02:10:00.000Z",
-  "snelheid": 9,
-  "richting": 223
+  "t": "2026-12-09T04:20:00.000Z",
+  "snelheid": 7.5,
+  "richting": 239
  }
 }
