@@ -1,7 +1,7 @@
 {
  "slug": "den-helder",
  "voorbeeld": false,
- "bijgewerkt": "2026-12-09T00:10:33.103Z",
+ "bijgewerkt": "2026-12-09T02:24:17.352Z",
  "fouten": [],
  "getij": {
   "meetpunt": "denhelder.marsdiep",
@@ -4988,32 +4988,32 @@
   "meetpunt": "denhelder.marsdiep",
   "meetpuntNaam": "Den Helder, Marsdiep",
   "eenheid": "°C",
-  "t": "2026-12-08T23:40:00.000Z",
-  "v": 6.8
+  "t": "2026-12-09T02:00:00.000Z",
+  "v": 6.7
  },
  "waterstand": {
   "meetpunt": "denhelder.marsdiep",
   "meetpuntNaam": "Den Helder, Marsdiep",
   "eenheid": "cm NAP",
-  "t": "2026-12-08T23:40:00.000Z",
-  "v": -66
+  "t": "2026-12-09T02:00:00.000Z",
+  "v": -23
  },
  "golf": {
   "meetpunt": "denhelder.waddenzee.mondingnieuwehaven",
   "meetpuntNaam": "Den Helder Waddenzee Monding Nieuwe Haven",
   "km": 3.3,
-  "t": "2026-12-08T23:50:00.000Z",
+  "t": "2026-12-09T02:10:00.000Z",
   "v": 9,
   "min24": 4,
   "max24": 24,
-  "periode": 2.8
+  "periode": 2.4
  },
  "wind": {
   "meetpunt": "texel.hors",
   "meetpuntNaam": "Texelhors",
   "km": 3.7,
-  "t": "2026-12-08T23:40:00.000Z",
-  "snelheid": 7.3,
-  "richting": 227
+  "t": "2026-12-09T02:00:00.000Z",
+  "snelheid": 9.5,
+  "richting": 247
  }
 }
