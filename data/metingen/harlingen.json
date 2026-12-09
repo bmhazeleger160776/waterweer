@@ -1,7 +1,7 @@
 {
  "slug": "harlingen",
  "voorbeeld": false,
- "bijgewerkt": "2026-12-08T23:05:40.830Z",
+ "bijgewerkt": "2026-12-09T00:10:23.225Z",
  "fouten": [],
  "getij": {
   "meetpunt": "harlingen.waddenzee",
@@ -4964,14 +4964,14 @@
   "meetpunt": "kornwerderzand.waddenzee.voorhaven.kolk",
   "meetpuntNaam": "Kornwerderzand, Waddenzee voorhaven kolk",
   "eenheid": "°C",
-  "t": "2026-12-08T22:40:00.000Z",
-  "v": 4.7
+  "t": "2026-12-08T23:40:00.000Z",
+  "v": 4.8
  },
  "waterstand": {
   "meetpunt": "harlingen.waddenzee",
   "meetpuntNaam": "Harlingen, Waddenzee",
   "eenheid": "cm NAP",
-  "t": "2026-12-08T22:40:00.000Z",
-  "v": 44
+  "t": "2026-12-08T23:50:00.000Z",
+  "v": 5
  }
 }
