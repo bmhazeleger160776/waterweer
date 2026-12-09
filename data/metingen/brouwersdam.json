@@ -1,7 +1,7 @@
 {
  "slug": "brouwersdam",
  "voorbeeld": false,
- "bijgewerkt": "2026-12-09T20:35:24.941Z",
+ "bijgewerkt": "2026-12-09T22:19:27.682Z",
  "fouten": [],
  "getij": {
   "meetpunt": "brouwersdam.brouwershavensegat.8",
@@ -4998,18 +4998,18 @@
   "meetpunt": "roggenplaat",
   "meetpuntNaam": "Roggenplaat",
   "km": 13.9,
-  "t": "2026-12-09T20:20:00.000Z",
-  "v": 7,
+  "t": "2026-12-09T21:50:00.000Z",
+  "v": 6,
   "min24": 5,
   "max24": 38,
-  "periode": 2.4
+  "periode": 3.2
  },
  "wind": {
   "meetpunt": "zierikzee.zeelandbrug",
   "meetpuntNaam": "Zierikzee Zeelandbrug",
   "km": 15.2,
-  "t": "2026-12-09T20:20:00.000Z",
-  "snelheid": 4.1,
-  "richting": 259
+  "t": "2026-12-09T22:00:00.000Z",
+  "snelheid": 4.5,
+  "richting": 254
  }
 }

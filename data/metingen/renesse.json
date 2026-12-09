@@ -1,7 +1,7 @@
 {
  "slug": "renesse",
  "voorbeeld": false,
- "bijgewerkt": "2026-12-09T20:34:29.467Z",
+ "bijgewerkt": "2026-12-09T22:18:36.786Z",
  "fouten": [],
  "getij": {
   "meetpunt": "brouwersdam.brouwershavensegat.8",
@@ -4998,18 +4998,18 @@
   "meetpunt": "oosterschelde.4",
   "meetpuntNaam": "Oosterschelde, 4",
   "km": 10.1,
-  "t": "2026-12-09T20:10:00.000Z",
-  "v": 39,
+  "t": "2026-12-09T22:00:00.000Z",
+  "v": 44,
   "min24": 36,
   "max24": 109,
-  "periode": 3.7
+  "periode": 3.4
  },
  "wind": {
   "meetpunt": "oosterschelde.4",
   "meetpuntNaam": "Oosterschelde, 4",
   "km": 10.1,
-  "t": "2026-12-09T20:20:00.000Z",
-  "snelheid": 4.1,
-  "richting": 265
+  "t": "2026-12-09T22:00:00.000Z",
+  "snelheid": 4.8,
+  "richting": 270
  }
 }
