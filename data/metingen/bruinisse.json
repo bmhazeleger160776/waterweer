@@ -1,7 +1,7 @@
 {
  "slug": "bruinisse",
  "voorbeeld": false,
- "bijgewerkt": "2026-12-10T11:51:33.047Z",
+ "bijgewerkt": "2026-12-10T13:55:20.565Z",
  "fouten": [
   "waterstand: geen recente waarneming"
  ],
@@ -4970,8 +4970,8 @@
   "meetpunt": "bommenede",
   "meetpuntNaam": "Bommenede",
   "eenheid": "°C",
-  "t": "2026-12-10T11:20:00.000Z",
-  "v": 5.9
+  "t": "2026-12-10T13:30:00.000Z",
+  "v": 6
  },
  "waterstand": {
   "meetpunt": "bruinisse.krammersluis.oosterschelde.2",
@@ -4984,18 +4984,18 @@
   "meetpunt": "stavenisse.keeten",
   "meetpuntNaam": "Stavenisse, keeten",
   "km": 8.7,
-  "t": "2026-12-10T11:30:00.000Z",
-  "v": 53,
+  "t": "2026-12-10T13:40:00.000Z",
+  "v": 24,
   "min24": 3,
   "max24": 53,
-  "periode": 2.7
+  "periode": 2.4
  },
  "wind": {
   "meetpunt": "bruinisse.grevelingensluis",
   "meetpuntNaam": "Bruinisse Grevelingensluis",
   "km": 0.6,
-  "t": "2026-12-10T11:30:00.000Z",
-  "snelheid": 8.6,
-  "richting": 266
+  "t": "2026-12-10T13:40:00.000Z",
+  "snelheid": 5.9,
+  "richting": 273
  }
 }
