@@ -1,7 +1,7 @@
 {
  "slug": "hansweert",
  "voorbeeld": false,
- "bijgewerkt": "2026-12-10T09:18:41.476Z",
+ "bijgewerkt": "2026-12-10T11:51:06.733Z",
  "fouten": [],
  "getij": {
   "meetpunt": "hansweert",
@@ -4984,14 +4984,14 @@
   "meetpunt": "ossenisse",
   "meetpuntNaam": "Ossenisse",
   "eenheid": "°C",
-  "t": "2026-12-10T08:50:00.000Z",
-  "v": 6.8
+  "t": "2026-12-10T11:20:00.000Z",
+  "v": 6.7
  },
  "waterstand": {
   "meetpunt": "hansweert",
   "meetpuntNaam": "Hansweert",
   "eenheid": "cm NAP",
-  "t": "2026-12-10T08:50:00.000Z",
-  "v": -205
+  "t": "2026-12-10T11:20:00.000Z",
+  "v": -58
  }
 }
