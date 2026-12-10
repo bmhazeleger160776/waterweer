@@ -1,7 +1,7 @@
 {
  "slug": "oesterdam",
  "voorbeeld": false,
- "bijgewerkt": "2026-12-10T21:23:02.295Z",
+ "bijgewerkt": "2026-12-10T23:29:25.248Z",
  "fouten": [],
  "getij": {
   "meetpunt": "marollegat",
@@ -4996,14 +4996,14 @@
   "meetpunt": "rilland.bathsespuikanaal.inloop",
   "meetpuntNaam": "Rilland, Bathse Spuikanaal, inloop",
   "eenheid": "°C",
-  "t": "2026-12-10T21:00:00.000Z",
+  "t": "2026-12-10T23:00:00.000Z",
   "v": 5.8
  },
  "waterstand": {
   "meetpunt": "marollegat",
   "meetpuntNaam": "Marollegat",
   "eenheid": "cm NAP",
-  "t": "2026-12-10T21:00:00.000Z",
-  "v": -67
+  "t": "2026-12-10T23:00:00.000Z",
+  "v": -32
  }
 }
