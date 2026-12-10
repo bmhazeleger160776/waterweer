@@ -1,7 +1,7 @@
 {
  "slug": "borssele",
  "voorbeeld": false,
- "bijgewerkt": "2026-12-10T04:55:22.887Z",
+ "bijgewerkt": "2026-12-10T06:54:29.441Z",
  "fouten": [],
  "getij": {
   "meetpunt": "gatvanborssele",
@@ -4964,32 +4964,32 @@
   "meetpunt": "vlissingen",
   "meetpuntNaam": "Vlissingen",
   "eenheid": "°C",
-  "t": "2026-12-10T04:30:00.000Z",
+  "t": "2026-12-10T06:30:00.000Z",
   "v": 7.3
  },
  "waterstand": {
   "meetpunt": "borssele",
   "meetpuntNaam": "Borssele",
   "eenheid": "cm NAP",
-  "t": "2026-12-10T04:30:00.000Z",
-  "v": 85
+  "t": "2026-12-10T06:30:00.000Z",
+  "v": -105
  },
  "golf": {
   "meetpunt": "vlissingen.honte",
   "meetpuntNaam": "Vlissingen Honte",
   "km": 3.8,
-  "t": "2026-12-10T04:40:00.000Z",
-  "v": 22,
+  "t": "2026-12-10T06:40:00.000Z",
+  "v": 33,
   "min24": 14,
   "max24": 37,
-  "periode": 3.5
+  "periode": 4
  },
  "wind": {
   "meetpunt": "vlissingen",
   "meetpuntNaam": "Vlissingen",
   "km": 9.8,
-  "t": "2026-12-10T04:30:00.000Z",
-  "snelheid": 8.8,
-  "richting": 252
+  "t": "2026-12-10T06:30:00.000Z",
+  "snelheid": 10,
+  "richting": 242
  }
 }
