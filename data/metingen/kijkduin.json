@@ -1,7 +1,7 @@
 {
  "slug": "kijkduin",
  "voorbeeld": false,
- "bijgewerkt": "2026-12-11T11:40:59.805Z",
+ "bijgewerkt": "2026-12-11T13:44:49.891Z",
  "fouten": [],
  "getij": {
   "meetpunt": "scheveningen",
@@ -4988,32 +4988,32 @@
   "meetpunt": "hollandsekust.zuid.alpha",
   "meetpuntNaam": "Hollandse Kust Zuid platform Alpha",
   "eenheid": "°C",
-  "t": "2026-12-11T11:10:00.000Z",
-  "v": 9.5
+  "t": "2026-12-11T13:20:00.000Z",
+  "v": 9.6
  },
  "waterstand": {
   "meetpunt": "scheveningen",
   "meetpuntNaam": "Scheveningen",
   "eenheid": "cm NAP",
-  "t": "2026-12-11T11:20:00.000Z",
-  "v": 6
+  "t": "2026-12-11T13:20:00.000Z",
+  "v": 39
  },
  "golf": {
   "meetpunt": "hoekvanholland.maeslantkering.beneden.noord",
   "meetpuntNaam": "Hoek van Holland, Maeslantkering, Beneden, noord",
   "km": 12.8,
-  "t": "2026-12-11T11:20:00.000Z",
-  "v": 26,
+  "t": "2026-12-11T13:30:00.000Z",
+  "v": 24,
   "min24": 12,
   "max24": 35,
-  "periode": 2.2
+  "periode": 2
  },
  "wind": {
   "meetpunt": "hoekvanholland",
   "meetpuntNaam": "Hoek van Holland",
   "km": 12.2,
-  "t": "2026-12-11T11:10:00.000Z",
-  "snelheid": 12.3,
-  "richting": 320
+  "t": "2026-12-11T13:20:00.000Z",
+  "snelheid": 12.8,
+  "richting": 325
  }
 }
