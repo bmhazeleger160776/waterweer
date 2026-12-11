@@ -1,7 +1,7 @@
 {
  "slug": "yerseke",
  "voorbeeld": false,
- "bijgewerkt": "2026-12-10T23:29:33.334Z",
+ "bijgewerkt": "2026-12-11T01:43:16.186Z",
  "fouten": [],
  "getij": {
   "meetpunt": "yerseke",
@@ -4996,14 +4996,14 @@
   "meetpunt": "marollegat",
   "meetpuntNaam": "Marollegat",
   "eenheid": "°C",
-  "t": "2026-12-10T23:00:00.000Z",
-  "v": 6.3
+  "t": "2026-12-11T01:20:00.000Z",
+  "v": 6.1
  },
  "waterstand": {
   "meetpunt": "yerseke",
   "meetpuntNaam": "Yerseke",
   "eenheid": "cm NAP",
-  "t": "2026-12-10T23:00:00.000Z",
-  "v": -25
+  "t": "2026-12-11T01:20:00.000Z",
+  "v": 97
  }
 }

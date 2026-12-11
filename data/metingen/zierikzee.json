@@ -1,7 +1,7 @@
 {
  "slug": "zierikzee",
  "voorbeeld": false,
- "bijgewerkt": "2026-12-10T23:29:32.217Z",
+ "bijgewerkt": "2026-12-11T01:43:14.486Z",
  "fouten": [],
  "getij": {
   "meetpunt": "stavenisse",
@@ -4976,14 +4976,14 @@
   "meetpunt": "bommenede",
   "meetpuntNaam": "Bommenede",
   "eenheid": "°C",
-  "t": "2026-12-10T23:00:00.000Z",
-  "v": 6
+  "t": "2026-12-11T01:30:00.000Z",
+  "v": 5.8
  },
  "waterstand": {
   "meetpunt": "stavenisse",
   "meetpuntNaam": "Stavenisse",
   "eenheid": "cm NAP",
-  "t": "2026-12-10T23:00:00.000Z",
-  "v": -15
+  "t": "2026-12-11T01:20:00.000Z",
+  "v": 107
  }
 }
