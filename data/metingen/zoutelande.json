@@ -1,7 +1,7 @@
 {
  "slug": "zoutelande",
  "voorbeeld": false,
- "bijgewerkt": "2026-12-11T21:15:11.353Z",
+ "bijgewerkt": "2026-12-11T23:15:33.245Z",
  "fouten": [],
  "getij": {
   "meetpunt": "westkapelle",
@@ -5012,22 +5012,22 @@
   "meetpunt": "vlissingen",
   "meetpuntNaam": "Vlissingen",
   "eenheid": "°C",
-  "t": "2026-12-11T21:00:00.000Z",
+  "t": "2026-12-11T22:50:00.000Z",
   "v": 7.3
  },
  "waterstand": {
   "meetpunt": "westkapelle",
   "meetpuntNaam": "Westkapelle",
   "eenheid": "cm NAP",
-  "t": "2026-12-11T21:00:00.000Z",
-  "v": -108
+  "t": "2026-12-11T22:50:00.000Z",
+  "v": -54
  },
  "golf": {
   "meetpunt": "wielingen.noord",
   "meetpuntNaam": "Wielingen, noord",
   "km": 8.7,
-  "t": "2026-12-11T21:00:00.000Z",
-  "v": 105,
+  "t": "2026-12-11T23:00:00.000Z",
+  "v": 114,
   "min24": 88,
   "max24": 172,
   "periode": 4.3
@@ -5036,8 +5036,8 @@
   "meetpunt": "vlissingen",
   "meetpuntNaam": "Vlissingen",
   "km": 10.5,
-  "t": "2026-12-11T20:50:00.000Z",
-  "snelheid": 4.1,
-  "richting": 298
+  "t": "2026-12-11T22:50:00.000Z",
+  "snelheid": 6.7,
+  "richting": 286
  }
 }
