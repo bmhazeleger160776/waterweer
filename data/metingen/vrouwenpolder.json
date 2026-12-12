@@ -1,7 +1,7 @@
 {
  "slug": "vrouwenpolder",
  "voorbeeld": false,
- "bijgewerkt": "2026-12-12T11:12:16.368Z",
+ "bijgewerkt": "2026-12-12T13:24:48.249Z",
  "fouten": [],
  "getij": {
   "meetpunt": "oosterschelde.roompotsluis.binnen",
@@ -4988,21 +4988,21 @@
   "meetpunt": "vlaktevanderaan",
   "meetpuntNaam": "Vlakte van de Raan",
   "eenheid": "°C",
-  "t": "2026-12-12T11:00:00.000Z",
-  "v": 7.5
+  "t": "2026-12-12T13:10:00.000Z",
+  "v": 7.9
  },
  "waterstand": {
   "meetpunt": "oosterschelde.roompotsluis.binnen",
   "meetpuntNaam": "Oosterschelde Roompotsluis binnen",
   "eenheid": "cm NAP",
-  "t": "2026-12-12T11:00:00.000Z",
-  "v": -124
+  "t": "2026-12-12T13:00:00.000Z",
+  "v": -42
  },
  "golf": {
   "meetpunt": "oosterschelde.roompotsluis.buiten",
   "meetpuntNaam": "Oosterschelde Roompotsluis buiten",
   "km": 5.7,
-  "t": "2026-12-12T11:00:00.000Z",
+  "t": "2026-12-12T13:10:00.000Z",
   "v": 3,
   "min24": 2,
   "max24": 99999,
@@ -5012,8 +5012,8 @@
   "meetpunt": "oosterschelde.4",
   "meetpuntNaam": "Oosterschelde, 4",
   "km": 9.2,
-  "t": "2026-12-12T11:00:00.000Z",
-  "snelheid": 6.3,
-  "richting": 215
+  "t": "2026-12-12T13:10:00.000Z",
+  "snelheid": 5.9,
+  "richting": 206
  }
 }
