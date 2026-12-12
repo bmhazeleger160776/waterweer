@@ -1,7 +1,7 @@
 {
  "slug": "breskens",
  "voorbeeld": false,
- "bijgewerkt": "2026-12-12T17:15:02.268Z",
+ "bijgewerkt": "2026-12-12T19:16:38.068Z",
  "fouten": [],
  "getij": {
   "meetpunt": "breskens.veerhaven",
@@ -5004,14 +5004,14 @@
   "meetpunt": "vlissingen",
   "meetpuntNaam": "Vlissingen",
   "eenheid": "°C",
-  "t": "2026-12-12T16:50:00.000Z",
-  "v": 7.5
+  "t": "2026-12-12T18:50:00.000Z",
+  "v": 7.4
  },
  "waterstand": {
   "meetpunt": "breskens.handelshaven",
   "meetpuntNaam": "Breskens, Handelshaven",
   "eenheid": "cm NAP",
-  "t": "2026-12-12T16:50:00.000Z",
-  "v": 149
+  "t": "2026-12-12T18:50:00.000Z",
+  "v": -5
  }
 }
