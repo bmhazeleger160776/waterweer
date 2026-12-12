@@ -1,7 +1,7 @@
 {
  "slug": "callantsoog",
  "voorbeeld": false,
- "bijgewerkt": "2026-12-12T15:11:02.250Z",
+ "bijgewerkt": "2026-12-12T17:15:20.004Z",
  "fouten": [
   "golf: geen recente meting"
  ],
@@ -4982,22 +4982,22 @@
   "meetpunt": "denhelder.marsdiep",
   "meetpuntNaam": "Den Helder, Marsdiep",
   "eenheid": "°C",
-  "t": "2026-12-12T14:50:00.000Z",
-  "v": 6.6
+  "t": "2026-12-12T16:50:00.000Z",
+  "v": 6.3
  },
  "waterstand": {
   "meetpunt": "denhelder.marsdiep",
   "meetpuntNaam": "Den Helder, Marsdiep",
   "eenheid": "cm NAP",
-  "t": "2026-12-12T14:40:00.000Z",
-  "v": -77
+  "t": "2026-12-12T16:50:00.000Z",
+  "v": 43
  },
  "wind": {
   "meetpunt": "denhelder.dekooy",
   "meetpuntNaam": "Den Helder, De Kooy",
   "km": 11.1,
-  "t": "2026-12-12T14:40:00.000Z",
-  "snelheid": 4.6,
-  "richting": 248
+  "t": "2026-12-12T16:50:00.000Z",
+  "snelheid": 4,
+  "richting": 233
  }
 }
