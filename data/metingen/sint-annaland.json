@@ -1,7 +1,7 @@
 {
  "slug": "sint-annaland",
  "voorbeeld": false,
- "bijgewerkt": "2026-12-12T07:39:58.618Z",
+ "bijgewerkt": "2026-12-12T09:29:58.129Z",
  "fouten": [
   "waterstand: geen recente waarneming"
  ],
@@ -5010,8 +5010,8 @@
   "meetpunt": "sintphilipsland.slaak.zuid",
   "meetpuntNaam": "Sint Philipsland Slaak zuid",
   "eenheid": "°C",
-  "t": "2026-12-12T07:20:00.000Z",
-  "v": 6.1
+  "t": "2026-12-12T09:00:00.000Z",
+  "v": 5.8
  },
  "waterstand": {
   "meetpunt": "sintannaland.oosterschelde",
@@ -5024,18 +5024,18 @@
   "meetpunt": "stavenisse.keeten",
   "meetpuntNaam": "Stavenisse, keeten",
   "km": 6.6,
-  "t": "2026-12-12T07:20:00.000Z",
-  "v": 16,
+  "t": "2026-12-12T09:10:00.000Z",
+  "v": 21,
   "min24": 3,
   "max24": 43,
-  "periode": 2.7
+  "periode": 2.5
  },
  "wind": {
   "meetpunt": "bruinisse.grevelingensluis",
   "meetpuntNaam": "Bruinisse Grevelingensluis",
   "km": 6.6,
-  "t": "2026-12-12T07:20:00.000Z",
-  "snelheid": 2.9,
-  "richting": 249
+  "t": "2026-12-12T09:10:00.000Z",
+  "snelheid": 4.1,
+  "richting": 250
  }
 }
