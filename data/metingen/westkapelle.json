@@ -1,7 +1,7 @@
 {
  "slug": "westkapelle",
  "voorbeeld": false,
- "bijgewerkt": "2026-12-13T11:26:49.459Z",
+ "bijgewerkt": "2026-12-13T13:28:00.002Z",
  "fouten": [],
  "getij": {
   "meetpunt": "westkapelle",
@@ -5024,32 +5024,32 @@
   "meetpunt": "vlaktevanderaan",
   "meetpuntNaam": "Vlakte van de Raan",
   "eenheid": "°C",
-  "t": "2026-12-13T11:00:00.000Z",
-  "v": 7.2
+  "t": "2026-12-13T13:00:00.000Z",
+  "v": 7.6
  },
  "waterstand": {
   "meetpunt": "westkapelle",
   "meetpuntNaam": "Westkapelle",
   "eenheid": "cm NAP",
-  "t": "2026-12-13T11:00:00.000Z",
-  "v": -81
+  "t": "2026-12-13T13:00:00.000Z",
+  "v": 34
  },
  "golf": {
   "meetpunt": "domburgerrassen",
   "meetpuntNaam": "Domburger Rassen",
   "km": 10.3,
-  "t": "2026-12-13T11:10:00.000Z",
-  "v": 170,
+  "t": "2026-12-13T13:00:00.000Z",
+  "v": 197,
   "min24": 81,
-  "max24": 176,
-  "periode": 4.8
+  "max24": 197,
+  "periode": 5
  },
  "wind": {
   "meetpunt": "vlaktevanderaan",
   "meetpuntNaam": "Vlakte van de Raan",
   "km": 14,
-  "t": "2026-12-13T11:10:00.000Z",
-  "snelheid": 8.2,
-  "richting": 285
+  "t": "2026-12-13T13:10:00.000Z",
+  "snelheid": 7.6,
+  "richting": 290
  }
 }
