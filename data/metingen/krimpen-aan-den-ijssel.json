@@ -1,7 +1,7 @@
 {
  "slug": "krimpen-aan-den-ijssel",
  "voorbeeld": false,
- "bijgewerkt": "2026-12-13T02:55:14.196Z",
+ "bijgewerkt": "2026-12-13T04:57:53.542Z",
  "fouten": [
   "golf: geen recente meting"
  ],
@@ -5014,22 +5014,22 @@
   "meetpunt": "kinderdijk.lek",
   "meetpuntNaam": "Kinderdijk Lek",
   "eenheid": "°C",
-  "t": "2026-12-13T02:30:00.000Z",
-  "v": 6.5
+  "t": "2026-12-13T04:30:00.000Z",
+  "v": 6.6
  },
  "waterstand": {
   "meetpunt": "krimpenaandeijssel.hollandscheijssel",
   "meetpuntNaam": "Krimpen aan de IJssel, Hollandsche IJssel",
   "eenheid": "cm NAP",
-  "t": "2026-12-13T02:30:00.000Z",
-  "v": -13
+  "t": "2026-12-13T04:40:00.000Z",
+  "v": 109
  },
  "wind": {
   "meetpunt": "rotterdam.luchthaven",
   "meetpuntNaam": "Rotterdam, luchthaven",
   "km": 10.6,
-  "t": "2026-12-13T02:30:00.000Z",
-  "snelheid": 7.5,
-  "richting": 213
+  "t": "2026-12-13T04:30:00.000Z",
+  "snelheid": 6.8,
+  "richting": 270
  }
 }
