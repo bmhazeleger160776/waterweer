@@ -1,7 +1,7 @@
 {
  "slug": "renesse",
  "voorbeeld": false,
- "bijgewerkt": "2026-12-14T05:56:10.839Z",
+ "bijgewerkt": "2026-12-14T08:25:06.577Z",
  "fouten": [
   "temperatuur: laatste meting is oud (2026-12-08T08:50:00.000Z)",
   "waterstand: laatste meting is oud (2026-12-08T08:50:00.000Z)"
@@ -5049,18 +5049,18 @@
   "meetpunt": "oosterschelde.4",
   "meetpuntNaam": "Oosterschelde, 4",
   "km": 10.1,
-  "t": "2026-12-14T05:40:00.000Z",
-  "v": 64,
-  "min24": 45,
+  "t": "2026-12-14T08:10:00.000Z",
+  "v": 34,
+  "min24": 34,
   "max24": 143,
-  "periode": 4
+  "periode": 3.2
  },
  "wind": {
   "meetpunt": "oosterschelde.4",
   "meetpuntNaam": "Oosterschelde, 4",
   "km": 10.1,
-  "t": "2026-12-14T05:40:00.000Z",
-  "snelheid": 7.3,
-  "richting": 213
+  "t": "2026-12-14T08:10:00.000Z",
+  "snelheid": 8.1,
+  "richting": 215
  }
 }
