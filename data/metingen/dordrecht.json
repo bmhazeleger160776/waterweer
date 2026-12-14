@@ -1,7 +1,7 @@
 {
  "slug": "dordrecht",
  "voorbeeld": false,
- "bijgewerkt": "2026-12-14T20:28:28.896Z",
+ "bijgewerkt": "2026-12-14T22:12:24.791Z",
  "fouten": [],
  "getij": {
   "meetpunt": "dordrecht.oudemaas.benedenmerwede",
@@ -4819,14 +4819,14 @@
   "meetpunt": "kinderdijk.lek",
   "meetpuntNaam": "Kinderdijk Lek",
   "eenheid": "°C",
-  "t": "2026-12-14T20:00:00.000Z",
+  "t": "2026-12-14T21:50:00.000Z",
   "v": 6.7
  },
  "waterstand": {
   "meetpunt": "dordrecht.oudemaas.benedenmerwede",
   "meetpuntNaam": "Dordrecht Oude Maas, Beneden Merwede",
   "eenheid": "cm NAP",
-  "t": "2026-12-14T20:00:00.000Z",
-  "v": 83
+  "t": "2026-12-14T21:50:00.000Z",
+  "v": 59
  }
 }
