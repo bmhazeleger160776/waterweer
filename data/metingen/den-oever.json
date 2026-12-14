@@ -1,8 +1,14 @@
 {
  "slug": "den-oever",
  "voorbeeld": false,
- "bijgewerkt": "2026-12-14T08:26:00.580Z",
- "fouten": [],
+ "bijgewerkt": "2026-12-14T12:16:02.091Z",
+ "fouten": [
+  "getij: fetch failed",
+  "temperatuur: fetch failed",
+  "waterstand: fetch failed",
+  "golf: geen recente meting",
+  "wind: geen recente meting"
+ ],
  "getij": {
   "meetpunt": "denoever.waddenzee.voorhaven",
   "eenheid": "cm NAP",

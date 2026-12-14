@@ -1,8 +1,13 @@
 {
  "slug": "julianadorp",
  "voorbeeld": false,
- "bijgewerkt": "2026-12-14T08:25:59.729Z",
- "fouten": [],
+ "bijgewerkt": "2026-12-14T12:06:15.305Z",
+ "fouten": [
+  "getij: fetch failed",
+  "temperatuur: fetch failed",
+  "golf: geen recente meting",
+  "wind: geen recente meting"
+ ],
  "getij": {
   "meetpunt": "denhelder.marsdiep",
   "eenheid": "cm NAP",
@@ -5035,8 +5040,8 @@
   "meetpunt": "denhelder.marsdiep",
   "meetpuntNaam": "Den Helder, Marsdiep",
   "eenheid": "cm NAP",
-  "t": "2026-12-14T08:00:00.000Z",
-  "v": 50
+  "t": "2026-12-14T11:40:00.000Z",
+  "v": 3
  },
  "golf": {
   "meetpunt": "denhelder.waddenzee.mondingnieuwehaven",
