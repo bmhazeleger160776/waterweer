@@ -1,7 +1,7 @@
 {
  "slug": "europoort",
  "voorbeeld": false,
- "bijgewerkt": "2026-12-14T18:26:15.031Z",
+ "bijgewerkt": "2026-12-14T20:29:05.258Z",
  "fouten": [],
  "getij": {
   "meetpunt": "hoekvanholland",
@@ -5028,22 +5028,22 @@
   "meetpunt": "hoekvanholland",
   "meetpuntNaam": "Hoek van Holland",
   "eenheid": "°C",
-  "t": "2026-12-14T18:00:00.000Z",
-  "v": 8.7
+  "t": "2026-12-14T20:00:00.000Z",
+  "v": 8.6
  },
  "waterstand": {
   "meetpunt": "hoekvanholland",
   "meetpuntNaam": "Hoek van Holland",
   "eenheid": "cm NAP",
-  "t": "2026-12-14T18:00:00.000Z",
-  "v": 100
+  "t": "2026-12-14T20:00:00.000Z",
+  "v": 52
  },
  "golf": {
   "meetpunt": "hoekvanholland.maeslantkering.beneden.noord",
   "meetpuntNaam": "Hoek van Holland, Maeslantkering, Beneden, noord",
   "km": 2,
-  "t": "2026-12-14T18:10:00.000Z",
-  "v": 18,
+  "t": "2026-12-14T20:10:00.000Z",
+  "v": 16,
   "min24": 11,
   "max24": 25,
   "periode": 1.8
@@ -5052,8 +5052,8 @@
   "meetpunt": "hoekvanholland.maeslantkering",
   "meetpuntNaam": "Hoek van Holland Maeslantkering",
   "km": 1.8,
-  "t": "2026-12-14T18:10:00.000Z",
-  "snelheid": 9.6,
-  "richting": 212
+  "t": "2026-12-14T20:10:00.000Z",
+  "snelheid": 7.7,
+  "richting": 223
  }
 }
