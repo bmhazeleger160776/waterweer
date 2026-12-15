@@ -1,7 +1,7 @@
 {
  "slug": "cadzand",
  "voorbeeld": false,
- "bijgewerkt": "2026-12-15T06:43:47.581Z",
+ "bijgewerkt": "2026-12-15T09:06:35.408Z",
  "fouten": [],
  "getij": {
   "meetpunt": "cadzand.2",
@@ -5040,32 +5040,32 @@
   "meetpunt": "vlissingen",
   "meetpuntNaam": "Vlissingen",
   "eenheid": "°C",
-  "t": "2026-12-15T06:20:00.000Z",
-  "v": 7.6
+  "t": "2026-12-15T08:40:00.000Z",
+  "v": 7.5
  },
  "waterstand": {
   "meetpunt": "cadzand.1",
   "meetpuntNaam": "Cadzand, 1",
   "eenheid": "cm NAP",
-  "t": "2026-12-15T06:20:00.000Z",
-  "v": 100
+  "t": "2026-12-15T08:40:00.000Z",
+  "v": -80
  },
  "golf": {
   "meetpunt": "cadzand.2",
   "meetpuntNaam": "Cadzand, 2",
   "km": 0.8,
-  "t": "2026-12-15T06:30:00.000Z",
-  "v": 59,
-  "min24": 43,
+  "t": "2026-12-15T08:50:00.000Z",
+  "v": 44,
+  "min24": 39,
   "max24": 86,
-  "periode": 3.4
+  "periode": 3.9
  },
  "wind": {
   "meetpunt": "cadzand.1",
   "meetpuntNaam": "Cadzand, 1",
   "km": 2,
-  "t": "2026-12-15T06:30:00.000Z",
-  "snelheid": 8.7,
-  "richting": 222
+  "t": "2026-12-15T08:50:00.000Z",
+  "snelheid": 6.9,
+  "richting": 199
  }
 }
