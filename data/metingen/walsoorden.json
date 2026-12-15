@@ -1,7 +1,7 @@
 {
  "slug": "walsoorden",
  "voorbeeld": false,
- "bijgewerkt": "2026-12-15T14:57:28.401Z",
+ "bijgewerkt": "2026-12-15T16:44:23.399Z",
  "fouten": [],
  "getij": {
   "meetpunt": "walsoorden",
@@ -5036,32 +5036,32 @@
   "meetpunt": "ossenisse",
   "meetpuntNaam": "Ossenisse",
   "eenheid": "°C",
-  "t": "2026-12-15T14:40:00.000Z",
+  "t": "2026-12-15T16:10:00.000Z",
   "v": 7
  },
  "waterstand": {
   "meetpunt": "walsoorden",
   "meetpuntNaam": "Walsoorden",
   "eenheid": "cm NAP",
-  "t": "2026-12-15T14:30:00.000Z",
-  "v": -47
+  "t": "2026-12-15T16:20:00.000Z",
+  "v": 152
  },
  "golf": {
   "meetpunt": "nieuwnamen.overloopvanvalkenisse",
   "meetpuntNaam": "Nieuwnamen Overloop van Valkenisse",
   "km": 7.1,
-  "t": "2026-12-15T14:40:00.000Z",
-  "v": 3,
+  "t": "2026-12-15T16:20:00.000Z",
+  "v": 5,
   "min24": 2,
   "max24": 25,
-  "periode": 3.1
+  "periode": 3.2
  },
  "wind": {
   "meetpunt": "hansweert",
   "meetpuntNaam": "Hansweert",
   "km": 7.8,
-  "t": "2026-12-15T14:40:00.000Z",
-  "snelheid": 7.9,
-  "richting": 216
+  "t": "2026-12-15T16:20:00.000Z",
+  "snelheid": 6.6,
+  "richting": 200
  }
 }
