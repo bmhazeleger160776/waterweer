@@ -1,7 +1,7 @@
 {
  "slug": "bergse-diepsluis",
  "voorbeeld": false,
- "bijgewerkt": "2026-12-16T12:58:35.764Z",
+ "bijgewerkt": "2026-12-16T14:00:48.013Z",
  "fouten": [],
  "getij": {
   "meetpunt": "marollegat",
@@ -4879,32 +4879,32 @@
   "meetpunt": "marollegat",
   "meetpuntNaam": "Marollegat",
   "eenheid": "°C",
-  "t": "2026-12-16T12:10:00.000Z",
-  "v": 6.9
+  "t": "2026-12-16T13:20:00.000Z",
+  "v": 7.2
  },
  "waterstand": {
   "meetpunt": "marollegat",
   "meetpuntNaam": "Marollegat",
   "eenheid": "cm NAP",
-  "t": "2026-12-16T12:10:00.000Z",
-  "v": -136
+  "t": "2026-12-16T13:30:00.000Z",
+  "v": -141
  },
  "golf": {
   "meetpunt": "rilland.bath",
   "meetpuntNaam": "Rilland, Bath",
   "km": 12,
-  "t": "2026-12-16T12:20:00.000Z",
-  "v": 21,
+  "t": "2026-12-16T13:40:00.000Z",
+  "v": 18,
   "min24": 4,
   "max24": 99999,
-  "periode": 3.1
+  "periode": 3
  },
  "wind": {
   "meetpunt": "tholen.bergsediepsluis",
   "meetpuntNaam": "Tholen Bergsediepsluis",
   "km": 2.7,
-  "t": "2026-12-16T12:20:00.000Z",
-  "snelheid": 9.1,
-  "richting": 198
+  "t": "2026-12-16T13:40:00.000Z",
+  "snelheid": 7.7,
+  "richting": 193
  }
 }
