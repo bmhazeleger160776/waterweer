@@ -1,7 +1,7 @@
 {
  "slug": "tholen",
  "voorbeeld": false,
- "bijgewerkt": "2026-12-16T14:56:35.739Z",
+ "bijgewerkt": "2026-12-16T15:46:41.946Z",
  "fouten": [],
  "getij": {
   "meetpunt": "marollegat",
@@ -5036,22 +5036,22 @@
   "meetpunt": "marollegat",
   "meetpuntNaam": "Marollegat",
   "eenheid": "°C",
-  "t": "2026-12-16T14:30:00.000Z",
-  "v": 6.9
+  "t": "2026-12-16T15:20:00.000Z",
+  "v": 6.8
  },
  "waterstand": {
   "meetpunt": "marollegat",
   "meetpuntNaam": "Marollegat",
   "eenheid": "cm NAP",
-  "t": "2026-12-16T14:30:00.000Z",
-  "v": -95
+  "t": "2026-12-16T15:30:00.000Z",
+  "v": -43
  },
  "golf": {
   "meetpunt": "stavenisse.keeten",
   "meetpuntNaam": "Stavenisse, keeten",
   "km": 15.7,
-  "t": "2026-12-16T14:30:00.000Z",
-  "v": 10,
+  "t": "2026-12-16T15:20:00.000Z",
+  "v": 11,
   "min24": 5,
   "max24": 33,
   "periode": 2.4
@@ -5060,8 +5060,8 @@
   "meetpunt": "tholen.bergsediepsluis",
   "meetpuntNaam": "Tholen Bergsediepsluis",
   "km": 3.8,
-  "t": "2026-12-16T14:40:00.000Z",
-  "snelheid": 8.2,
-  "richting": 183
+  "t": "2026-12-16T15:30:00.000Z",
+  "snelheid": 8.5,
+  "richting": 173
  }
 }

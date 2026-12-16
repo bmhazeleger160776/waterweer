@@ -1,13 +1,13 @@
 {
  "slug": "venlo",
  "voorbeeld": false,
- "bijgewerkt": "2026-12-16T14:56:12.020Z",
+ "bijgewerkt": "2026-12-16T15:46:25.734Z",
  "fouten": [],
  "waterstand": {
   "meetpunt": "venlo",
   "meetpuntNaam": "Venlo",
   "eenheid": "cm NAP",
-  "t": "2026-12-16T14:30:00.000Z",
+  "t": "2026-12-16T15:20:00.000Z",
   "v": 1134,
   "reeks": [
    {
@@ -681,6 +681,10 @@
    {
     "t": "2026-12-16T14:00:00.000Z",
     "v": 1133
+   },
+   {
+    "t": "2026-12-16T15:00:00.000Z",
+    "v": 1134
    }
   ],
   "verwachting": [
