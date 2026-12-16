@@ -1,7 +1,7 @@
 {
  "slug": "neeltje-jans",
  "voorbeeld": false,
- "bijgewerkt": "2026-12-16T20:47:14.967Z",
+ "bijgewerkt": "2026-12-16T21:44:18.818Z",
  "fouten": [],
  "getij": {
   "meetpunt": "oosterschelde.roompotsluis.binnen",
@@ -5028,14 +5028,14 @@
   "meetpunt": "oosterschelde.4",
   "meetpuntNaam": "Oosterschelde, 4",
   "eenheid": "°C",
-  "t": "2026-12-16T20:20:00.000Z",
+  "t": "2026-12-16T21:20:00.000Z",
   "v": 8.1
  },
  "waterstand": {
   "meetpunt": "oosterschelde.roompotsluis.binnen",
   "meetpuntNaam": "Oosterschelde Roompotsluis binnen",
   "eenheid": "cm NAP",
-  "t": "2026-12-16T20:30:00.000Z",
-  "v": 98
+  "t": "2026-12-16T21:20:00.000Z",
+  "v": 60
  }
 }
