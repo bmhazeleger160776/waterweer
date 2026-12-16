@@ -1,7 +1,7 @@
 {
  "slug": "zeelandbrug",
  "voorbeeld": false,
- "bijgewerkt": "2026-12-16T10:55:47.559Z",
+ "bijgewerkt": "2026-12-16T11:52:16.103Z",
  "fouten": [],
  "getij": {
   "meetpunt": "stavenisse",
@@ -5044,22 +5044,22 @@
   "meetpunt": "bommenede",
   "meetpuntNaam": "Bommenede",
   "eenheid": "°C",
-  "t": "2026-12-16T10:30:00.000Z",
+  "t": "2026-12-16T11:30:00.000Z",
   "v": 6.5
  },
  "waterstand": {
   "meetpunt": "stavenisse",
   "meetpuntNaam": "Stavenisse",
   "eenheid": "cm NAP",
-  "t": "2026-12-16T10:30:00.000Z",
-  "v": -55
+  "t": "2026-12-16T11:20:00.000Z",
+  "v": -97
  },
  "golf": {
   "meetpunt": "stavenisse.keeten",
   "meetpuntNaam": "Stavenisse, keeten",
   "km": 3.5,
-  "t": "2026-12-16T10:40:00.000Z",
-  "v": 25,
+  "t": "2026-12-16T11:40:00.000Z",
+  "v": 22,
   "min24": 5,
   "max24": 33,
   "periode": 2.3
@@ -5068,8 +5068,8 @@
   "meetpunt": "stavenisse",
   "meetpuntNaam": "Stavenisse",
   "km": 2.8,
-  "t": "2026-12-16T10:40:00.000Z",
-  "snelheid": 12.3,
-  "richting": 196
+  "t": "2026-12-16T11:40:00.000Z",
+  "snelheid": 8,
+  "richting": 199
  }
 }
