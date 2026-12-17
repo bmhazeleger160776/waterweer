@@ -1,7 +1,7 @@
 {
  "slug": "maasvlakte",
  "voorbeeld": false,
- "bijgewerkt": "2026-12-17T09:53:09.356Z",
+ "bijgewerkt": "2026-12-17T10:48:28.341Z",
  "fouten": [],
  "getij": {
   "meetpunt": "maasvlakte.amaliahaven",
@@ -4948,32 +4948,32 @@
   "meetpunt": "hoekvanholland",
   "meetpuntNaam": "Hoek van Holland",
   "eenheid": "°C",
-  "t": "2026-12-17T09:30:00.000Z",
-  "v": 8.7
+  "t": "2026-12-17T10:20:00.000Z",
+  "v": 8.8
  },
  "waterstand": {
   "meetpunt": "maasvlakte.amaliahaven",
   "meetpuntNaam": "Maasvlakte Amaliahaven",
   "eenheid": "cm NAP",
-  "t": "2026-12-17T09:30:00.000Z",
-  "v": 34
+  "t": "2026-12-17T10:20:00.000Z",
+  "v": -11
  },
  "golf": {
   "meetpunt": "maasgeul.2",
   "meetpuntNaam": "Maasgeul 2",
   "km": 3.8,
-  "t": "2026-12-17T09:30:00.000Z",
-  "v": 83,
+  "t": "2026-12-17T10:30:00.000Z",
+  "v": 85,
   "min24": 59,
   "max24": 128,
-  "periode": 4
+  "periode": 4.2
  },
  "wind": {
   "meetpunt": "hoekvanholland.lagelicht",
   "meetpuntNaam": "Hoek van Holland, lage licht",
   "km": 5.4,
-  "t": "2026-12-17T09:40:00.000Z",
-  "snelheid": 2.9,
-  "richting": 224
+  "t": "2026-12-17T10:30:00.000Z",
+  "snelheid": 4,
+  "richting": 213
  }
 }
