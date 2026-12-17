@@ -1,14 +1,14 @@
 {
  "slug": "arnhem",
  "voorbeeld": false,
- "bijgewerkt": "2026-12-17T14:53:59.000Z",
+ "bijgewerkt": "2026-12-17T15:44:46.240Z",
  "fouten": [],
  "waterstand": {
   "meetpunt": "arnhem.nederrijn",
   "meetpuntNaam": "Arnhem, Nederrijn",
   "eenheid": "cm NAP",
-  "t": "2026-12-17T14:30:00.000Z",
-  "v": 842,
+  "t": "2026-12-17T15:20:00.000Z",
+  "v": 841,
   "reeks": [
    {
     "t": "2026-12-10T15:00:00.000Z",
@@ -680,6 +680,10 @@
    },
    {
     "t": "2026-12-17T14:00:00.000Z",
+    "v": 842
+   },
+   {
+    "t": "2026-12-17T15:00:00.000Z",
     "v": 843
    }
   ]
