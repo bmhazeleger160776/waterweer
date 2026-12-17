@@ -1,7 +1,7 @@
 {
  "slug": "brouwersdam",
  "voorbeeld": false,
- "bijgewerkt": "2026-12-16T23:39:50.936Z",
+ "bijgewerkt": "2026-12-17T01:01:01.120Z",
  "fouten": [
   "temperatuur: geen recente waarneming",
   "waterstand: laatste meting is oud (2026-12-08T08:50:00.000Z)"
@@ -4896,18 +4896,18 @@
   "meetpunt": "roggenplaat",
   "meetpuntNaam": "Roggenplaat",
   "km": 13.9,
-  "t": "2026-12-16T23:10:00.000Z",
-  "v": 42,
+  "t": "2026-12-17T00:40:00.000Z",
+  "v": 36,
   "min24": 5,
   "max24": 52,
-  "periode": 2.8
+  "periode": 2.6
  },
  "wind": {
   "meetpunt": "zierikzee.zeelandbrug",
   "meetpuntNaam": "Zierikzee Zeelandbrug",
   "km": 15.2,
-  "t": "2026-12-16T23:20:00.000Z",
-  "snelheid": 12.2,
-  "richting": 187
+  "t": "2026-12-17T00:40:00.000Z",
+  "snelheid": 10.2,
+  "richting": 194
  }
 }
