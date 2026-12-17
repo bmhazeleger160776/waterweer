@@ -1,7 +1,7 @@
 {
  "slug": "stavenisse",
  "voorbeeld": false,
- "bijgewerkt": "2026-12-17T17:40:52.041Z",
+ "bijgewerkt": "2026-12-17T18:49:18.869Z",
  "fouten": [],
  "getij": {
   "meetpunt": "stavenisse",
@@ -5060,7 +5060,7 @@
   "meetpunt": "stavenisse",
   "meetpuntNaam": "Stavenisse",
   "eenheid": "cm NAP",
-  "t": "2026-12-17T17:10:00.000Z",
-  "v": 5
+  "t": "2026-12-17T18:20:00.000Z",
+  "v": 84
  }
 }
