@@ -1,7 +1,7 @@
 {
  "slug": "terschelling",
  "voorbeeld": false,
- "bijgewerkt": "2026-12-17T00:59:56.903Z",
+ "bijgewerkt": "2026-12-17T01:56:10.506Z",
  "fouten": [],
  "getij": {
   "meetpunt": "terschelling.west",
@@ -4891,25 +4891,25 @@
   "meetpunt": "terschelling.west",
   "meetpuntNaam": "Terschelling, west",
   "eenheid": "cm NAP",
-  "t": "2026-12-17T00:30:00.000Z",
-  "v": 122
+  "t": "2026-12-17T01:30:00.000Z",
+  "v": 114
  },
  "golf": {
   "meetpunt": "stortemelk.west",
   "meetpuntNaam": "Stortemelk, west",
   "km": 15.5,
-  "t": "2026-12-17T00:40:00.000Z",
-  "v": 136,
+  "t": "2026-12-17T01:30:00.000Z",
+  "v": 121,
   "min24": 100,
   "max24": 99999,
-  "periode": 4.1
+  "periode": 4.4
  },
  "wind": {
   "meetpunt": "terschelling.hoorn",
   "meetpuntNaam": "Terschelling, Hoorn",
   "km": 9,
-  "t": "2026-12-17T00:30:00.000Z",
-  "snelheid": 9.3,
-  "richting": 211
+  "t": "2026-12-17T01:30:00.000Z",
+  "snelheid": 8.9,
+  "richting": 226
  }
 }
