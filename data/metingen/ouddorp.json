@@ -1,7 +1,7 @@
 {
  "slug": "ouddorp",
  "voorbeeld": false,
- "bijgewerkt": "2026-12-17T03:45:03.865Z",
+ "bijgewerkt": "2026-12-17T04:51:24.565Z",
  "fouten": [],
  "getij": {
   "meetpunt": "haringvliet.10",
@@ -5020,32 +5020,32 @@
   "meetpunt": "stellendam.buiten",
   "meetpuntNaam": "Stellendam, buiten",
   "eenheid": "°C",
-  "t": "2026-12-17T03:20:00.000Z",
-  "v": 7.3
+  "t": "2026-12-17T04:30:00.000Z",
+  "v": 7.4
  },
  "waterstand": {
   "meetpunt": "haringvliet.10",
   "meetpuntNaam": "Haringvliet, punt 10",
   "eenheid": "cm NAP",
-  "t": "2026-12-17T03:20:00.000Z",
-  "v": -3
+  "t": "2026-12-17T04:30:00.000Z",
+  "v": 43
  },
  "golf": {
   "meetpunt": "maasgeul.2",
   "meetpuntNaam": "Maasgeul 2",
   "km": 19.8,
-  "t": "2026-12-17T03:30:00.000Z",
-  "v": 108,
-  "min24": 62,
+  "t": "2026-12-17T04:30:00.000Z",
+  "v": 94,
+  "min24": 65,
   "max24": 128,
-  "periode": 4.8
+  "periode": 4.4
  },
  "wind": {
   "meetpunt": "stellendam.haringvlietsluizen.schuif1",
   "meetpuntNaam": "Stellendam, Haringvlietsluizen, schuif 1",
   "km": 10,
-  "t": "2026-12-17T03:30:00.000Z",
-  "snelheid": 5.6,
-  "richting": 218
+  "t": "2026-12-17T04:40:00.000Z",
+  "snelheid": 5,
+  "richting": 278
  }
 }
