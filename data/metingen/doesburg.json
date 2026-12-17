@@ -1,13 +1,13 @@
 {
  "slug": "doesburg",
  "voorbeeld": false,
- "bijgewerkt": "2026-12-17T04:51:39.992Z",
+ "bijgewerkt": "2026-12-17T05:48:15.000Z",
  "fouten": [],
  "waterstand": {
   "meetpunt": "doesburg.ijssel",
   "meetpuntNaam": "Doesburg, IJssel",
   "eenheid": "cm NAP",
-  "t": "2026-12-17T04:30:00.000Z",
+  "t": "2026-12-17T05:20:00.000Z",
   "v": 604,
   "reeks": [
    {
@@ -680,6 +680,10 @@
    },
    {
     "t": "2026-12-17T04:00:00.000Z",
+    "v": 604
+   },
+   {
+    "t": "2026-12-17T05:00:00.000Z",
     "v": 604
    }
   ],
