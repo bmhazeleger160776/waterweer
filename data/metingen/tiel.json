@@ -1,13 +1,13 @@
 {
  "slug": "tiel",
  "voorbeeld": false,
- "bijgewerkt": "2026-12-17T02:50:55.314Z",
+ "bijgewerkt": "2026-12-17T03:45:12.253Z",
  "fouten": [],
  "waterstand": {
   "meetpunt": "tiel.sluis.waal",
   "meetpuntNaam": "Tiel Sluis, Waal",
   "eenheid": "cm NAP",
-  "t": "2026-12-17T02:20:00.000Z",
+  "t": "2026-12-17T03:20:00.000Z",
   "v": 447,
   "reeks": [
    {
@@ -680,7 +680,11 @@
    },
    {
     "t": "2026-12-17T02:00:00.000Z",
-    "v": 449
+    "v": 448
+   },
+   {
+    "t": "2026-12-17T03:00:00.000Z",
+    "v": 448
    }
   ],
   "verwachting": [

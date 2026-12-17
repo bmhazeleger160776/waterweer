@@ -1,14 +1,14 @@
 {
  "slug": "wijhe",
  "voorbeeld": false,
- "bijgewerkt": "2026-12-17T02:51:00.132Z",
+ "bijgewerkt": "2026-12-17T03:45:18.132Z",
  "fouten": [],
  "waterstand": {
   "meetpunt": "wijhe",
   "meetpuntNaam": "Wijhe",
   "eenheid": "cm NAP",
-  "t": "2026-12-17T02:20:00.000Z",
-  "v": 124,
+  "t": "2026-12-17T03:20:00.000Z",
+  "v": 125,
   "reeks": [
    {
     "t": "2026-12-10T03:00:00.000Z",
@@ -681,6 +681,10 @@
    {
     "t": "2026-12-17T02:00:00.000Z",
     "v": 124
+   },
+   {
+    "t": "2026-12-17T03:00:00.000Z",
+    "v": 125
    }
   ],
   "verwachting": [

@@ -1,14 +1,14 @@
 {
  "slug": "nijmegen",
  "voorbeeld": false,
- "bijgewerkt": "2026-12-17T02:50:54.728Z",
+ "bijgewerkt": "2026-12-17T03:45:11.510Z",
  "fouten": [],
  "waterstand": {
   "meetpunt": "nijmegen.waal",
   "meetpuntNaam": "Nijmegen, Waal",
   "eenheid": "cm NAP",
-  "t": "2026-12-17T02:20:00.000Z",
-  "v": 710,
+  "t": "2026-12-17T03:20:00.000Z",
+  "v": 706,
   "reeks": [
    {
     "t": "2026-12-10T03:00:00.000Z",
@@ -680,7 +680,11 @@
    },
    {
     "t": "2026-12-17T02:00:00.000Z",
-    "v": 710
+    "v": 712
+   },
+   {
+    "t": "2026-12-17T03:00:00.000Z",
+    "v": 708
    }
   ],
   "verwachting": [

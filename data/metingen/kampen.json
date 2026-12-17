@@ -1,13 +1,13 @@
 {
  "slug": "kampen",
  "voorbeeld": false,
- "bijgewerkt": "2026-12-17T02:51:00.733Z",
+ "bijgewerkt": "2026-12-17T03:45:18.864Z",
  "fouten": [],
  "waterstand": {
   "meetpunt": "kampen.ijssel",
   "meetpuntNaam": "Kampen, IJssel",
   "eenheid": "cm NAP",
-  "t": "2026-12-17T02:20:00.000Z",
+  "t": "2026-12-17T03:20:00.000Z",
   "v": -25,
   "reeks": [
    {
@@ -681,6 +681,10 @@
    {
     "t": "2026-12-17T02:00:00.000Z",
     "v": -26
+   },
+   {
+    "t": "2026-12-17T03:00:00.000Z",
+    "v": -25
    }
   ],
   "verwachting": [
