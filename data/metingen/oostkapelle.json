@@ -1,7 +1,7 @@
 {
  "slug": "oostkapelle",
  "voorbeeld": false,
- "bijgewerkt": "2026-12-17T21:43:44.546Z",
+ "bijgewerkt": "2026-12-17T22:41:00.571Z",
  "fouten": [],
  "getij": {
   "meetpunt": "oosterschelde.11",
@@ -5032,32 +5032,32 @@
   "meetpunt": "vlaktevanderaan",
   "meetpuntNaam": "Vlakte van de Raan",
   "eenheid": "°C",
-  "t": "2026-12-17T21:20:00.000Z",
-  "v": 7.5
+  "t": "2026-12-17T22:10:00.000Z",
+  "v": 7.4
  },
  "waterstand": {
   "meetpunt": "westkapelle",
   "meetpuntNaam": "Westkapelle",
   "eenheid": "cm NAP",
-  "t": "2026-12-17T21:20:00.000Z",
-  "v": 26
+  "t": "2026-12-17T22:10:00.000Z",
+  "v": -25
  },
  "golf": {
   "meetpunt": "oosterschelde.11",
   "meetpuntNaam": "Oosterschelde, 11",
   "km": 8.5,
-  "t": "2026-12-17T21:30:00.000Z",
+  "t": "2026-12-17T22:10:00.000Z",
   "v": 30,
-  "min24": 30,
+  "min24": 28,
   "max24": 98,
-  "periode": 3.3
+  "periode": 3.7
  },
  "wind": {
   "meetpunt": "oosterschelde.4",
   "meetpuntNaam": "Oosterschelde, 4",
   "km": 14.1,
-  "t": "2026-12-17T21:30:00.000Z",
-  "snelheid": 5.9,
-  "richting": 138
+  "t": "2026-12-17T22:20:00.000Z",
+  "snelheid": 5.6,
+  "richting": 139
  }
 }
