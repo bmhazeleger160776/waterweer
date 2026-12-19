@@ -1,7 +1,7 @@
 {
  "slug": "bergen-aan-zee",
  "voorbeeld": false,
- "bijgewerkt": "2026-12-18T21:07:54.963Z",
+ "bijgewerkt": "2026-12-19T00:31:00.271Z",
  "fouten": [
   "golf: geen recente meting"
  ],
@@ -4825,22 +4825,22 @@
   "meetpunt": "velsen.velserkom",
   "meetpuntNaam": "Velserkom",
   "eenheid": "°C",
-  "t": "2026-12-18T20:40:00.000Z",
+  "t": "2026-12-19T00:00:00.000Z",
   "v": 8.4
  },
  "waterstand": {
   "meetpunt": "ijmuiden.buitenhaven",
   "meetpuntNaam": "IJmuiden, buitenhaven",
   "eenheid": "cm NAP",
-  "t": "2026-12-18T20:40:00.000Z",
-  "v": 87
+  "t": "2026-12-19T00:00:00.000Z",
+  "v": 65
  },
  "wind": {
   "meetpunt": "hollandsekust.noord.alpha",
   "meetpuntNaam": "Hollandse Kust Noord Alpha",
   "km": 22.9,
-  "t": "2026-12-18T20:50:00.000Z",
-  "snelheid": 11.4,
-  "richting": 181
+  "t": "2026-12-19T00:10:00.000Z",
+  "snelheid": 15,
+  "richting": 202
  }
 }
