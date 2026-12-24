@@ -78,6 +78,11 @@ const jsonLd = [{
   <p>De complete getijtabellen van {jaar} voor {rijen.length} plaatsen langs de Nederlandse kust, de Oosterschelde, de Westerschelde en de Waddenzee. Per plaats vind je alle tijden van hoog- en laagwater, voor elke dag van het jaar, berekend door Rijkswaterstaat. Elke tabel kun je printen of opslaan als pdf.</p>
   {alleJaren.length > 1 && <nav class="chips jaren" aria-label="Kies een jaar">{alleJaren.map((j) => j === jaar ? <span class="actief">{j}</span> : <a href={`/getijtabel/${j}`}>{j}</a>)}</nav>}
 
+  <aside class="vandaag">
+    <p><strong>Alleen vandaag of deze week nodig?</strong> Per plaats staan de getijden van vandaag en de komende 7 dagen klaar, met de actuele waterstand en watertemperatuur. Elk uur bijgewerkt.</p>
+    <p><a class="knop" href="/getijden/" data-umami-event="getijtabel-naar-vandaag">Getijden vandaag per plaats</a></p>
+  </aside>
+
   {regios.map((r) => (
     <section>
       <h2>Getijtabel {jaar} {r.naam === "Wadden" ? "Waddengebied" : r.naam}</h2>
@@ -86,7 +91,7 @@ const jsonLd = [{
           <thead><tr><th>Plaats</th><th>Hoogste hoogwater</th><th>Laagste laagwater</th></tr></thead>
           <tbody>{r.rijen.map((x) => (
             <tr>
-              <td><a href={`/getijden/${x.l.slug}/${jaar}`}>{x.l.naam} {jaar}</a></td>
+              <td><a href={`/getijden/${x.l.slug}/${jaar}`}>{x.l.naam} {jaar}</a> <a class="nu" href={`/getijden/${x.l.slug}`} title={`Getijden ${x.l.naam} vandaag`}>vandaag</a></td>
               <td>{x.hoog ? <>{cm(x.hoog[1])} <span class="muted">· {fmtKort.format(new Date(x.hoog[0]))}</span></> : "–"}</td>
               <td>{x.laag ? <>{cm(x.laag[1])} <span class="muted">· {fmtKort.format(new Date(x.laag[0]))}</span></> : "–"}</td>
             </tr>
@@ -115,10 +120,14 @@ const jsonLd = [{
     </table>
   </div>
 
-  <h2>Getijden vandaag</h2>
-  <p>Wil je alleen weten wanneer het vandaag of de komende dagen eb en vloed is? Bekijk dan de <a href="/getijden/">getijden per plaats</a>, elk uur bijgewerkt met de actuele waterstand en watertemperatuur.</p>
 </Base>
 <style>
+  .vandaag { background: var(--accent-soft); border: 1px solid #c6e0f0; border-radius: var(--radius); padding: 12px 16px; margin: 14px 0; }
+  .vandaag p { margin: 0 0 8px; }
+  .vandaag p:last-child { margin: 0; }
+  .knop { display: inline-flex; align-items: center; min-height: 44px; padding: 10px 16px; border-radius: 10px; background: var(--accent); color: #fff; text-decoration: none; font-weight: 600; }
+  .knop:hover { background: var(--accent-dark); color: #fff; }
+  .nu { margin-left: 8px; font-weight: 400; font-size: .85rem; }
   .jaren { margin: 8px 0 4px; }
   .jaren .actief { display: inline-block; padding: 8px 14px; border-radius: 999px; background: var(--accent); color: #fff; font-weight: 600; }
   td:first-child { font-weight: 600; white-space: nowrap; }

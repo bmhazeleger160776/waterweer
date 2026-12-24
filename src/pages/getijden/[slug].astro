@@ -4,6 +4,7 @@ import path from "node:path";
 import Base from "../../layouts/Base.astro";
 import GetijGrafiek from "../../components/GetijGrafiek.astro";
 import { jarenVoor } from "../../lib/jaar.js";
+import { plaatsCijfers } from "../../lib/getijstats.js";
 import { beaufort, richting, richtingKort, golfMeter, golfOordeel } from "../../lib/weer.js";
 import { tijd, dag, dagKort, datumKey, meter, graden, metTijd } from "../../lib/format.js";
 
@@ -67,7 +68,19 @@ const getijVerschil = (() => {
   return Math.round(Math.max(...hw.map((e) => e.v)) - Math.min(...lw.map((e) => e.v)));
 })();
 
-const titel = data.waterstand ? `Getijden ${loc.naam} – eb en vloed, waterstand en watertemperatuur` : `Getijden ${loc.naam} vandaag – eb en vloed en watertemperatuur`;
+// Cijfers die per plaats verschillen: getijverschil, springtij, hoogste hoogwater, buurplaatsen
+const cijfers = plaatsCijfers(loc, alle, nu, volgendHW);
+const F_DM = new Intl.DateTimeFormat("nl-NL", { timeZone: "Europe/Amsterdam", day: "numeric", month: "long" });
+const mtr = (cm) => `${(cm / 100).toFixed(1).replace(".", ",")} meter`;
+const minTekst = (m) => Math.abs(m) <= 3 ? "vrijwel tegelijk" : `${Math.abs(m)} minuten ${m > 0 ? "later" : "eerder"}`;
+const getijKm = loc.rws.getij?.km ?? 0;
+
+// Strand: rond laagwater ligt het meeste strand droog. Vandaag als er nog een laagwater komt, anders morgen.
+const isStrand = loc.type === "kust";
+const lwKomend = ext.filter((e) => e.soort === "LW" && e.t >= nu);
+const lwTijden = lwKomend.slice(0, 2).map((e) => `${datumKey(e.t) === vandaagKey ? "vandaag" : dagKort(e.t)} om ${tijd(e.t)}`).join(" en ");
+
+const titel = `Getijden ${loc.naam}: eb en vloed, hoogwater en laagwater vandaag`;
 const omschrijving = volgendHW
   ? `Eb en vloed ${loc.naam}: hoogwater ${dagKort(volgendHW.t)} om ${tijd(volgendHW.t)}${volgendLW ? `, laagwater om ${tijd(volgendLW.t)}` : ""}. Getijtabel voor 7 dagen, actuele waterstand, watertemperatuur${data.golf ? ", golfhoogte en wind" : ""}, elk uur bijgewerkt.`
   : `Getijden, eb en vloed en watertemperatuur in ${loc.naam}, elk uur bijgewerkt met data van Rijkswaterstaat.`;
@@ -84,6 +97,14 @@ const faq = [
   getijVerschil && {
     v: `Hoe groot is het verschil tussen eb en vloed in ${loc.naam}?`,
     a: `Vandaag is het verschil tussen het hoogste hoogwater en het laagste laagwater ongeveer ${(getijVerschil / 100).toFixed(1).replace(".", ",")} meter. Bij springtij is dat groter, bij doodtij kleiner.`,
+  },
+  cijfers.spring && cijfers.dood && {
+    v: `Wanneer is het springtij in ${loc.naam}?`,
+    a: `Het eerstvolgende springtij in ${loc.naam} is rond ${dag(cijfers.spring.t)}; dan is het verschil tussen eb en vloed het grootst. Het eerstvolgende doodtij, met het kleinste verschil, is rond ${dag(cijfers.dood.t)}.`,
+  },
+  isStrand && lwTijden && {
+    v: `Wanneer is het strand van ${loc.naam} het breedst?`,
+    a: `Rond laagwater. In ${loc.naam} is het ${lwTijden} laagwater. Van ongeveer twee uur ervoor tot twee uur erna ligt het meeste strand droog.`,
   },
   data.waterstand && {
     v: `Wat is de waterstand in ${loc.naam} nu?`,
@@ -121,7 +142,7 @@ const naamVan = (slug) => alle.find((l) => l.slug === slug)?.naam ?? slug;
     <p class="melding">Dit is <strong>voorbeelddata</strong> (gesimuleerd getij). Draai <code>npm run fetch-data</code> voor echte data van Rijkswaterstaat.</p>
   )}
 
-  <h1>Getijden {loc.naam}</h1>
+  <h1>Getijden {loc.naam}: eb en vloed vandaag</h1>
   <p class="lead">
     {eerste[0] && <>Eerstvolgend {eerste[0].soort === "HW" ? "hoogwater" : "laagwater"}: <strong>{tijd(eerste[0].t)}</strong>{datumKey(eerste[0].t) !== vandaagKey && <> ({dagKort(eerste[0].t)})</>}. </>}
     {eerste[1] && <>Daarna {eerste[1].soort === "HW" ? "hoogwater" : "laagwater"} om <strong>{tijd(eerste[1].t)}</strong>{datumKey(eerste[1].t) !== vandaagKey && <> ({dagKort(eerste[1].t)})</>}. </>}
@@ -186,6 +207,26 @@ const naamVan = (slug) => alle.find((l) => l.slug === slug)?.naam ?? slug;
       ))}
       <a class="allejaren" href={`/getijtabel/${jaartabellen.at(-1)}`}>Alle getijtabellen {jaartabellen.at(-1)} →</a>
     </div>
+  )}
+
+  {isStrand && lwTijden && (
+    <>
+      <h2>Wanneer is het strand van {loc.naam} het breedst?</h2>
+      <p>Rond laagwater ligt het meeste strand droog. In {loc.naam} is het <strong>{lwTijden}</strong> laagwater. Van ongeveer twee uur ervoor tot twee uur erna heb je de meeste ruimte om te wandelen, te vliegeren of schelpen te zoeken.{volgendHW && <> Rond hoogwater ({dagKort(volgendHW.t)} {tijd(volgendHW.t)}) is het strand het smalst.</>}</p>
+    </>
+  )}
+
+  {cijfers.verschil && (
+    <>
+      <h2>Eb en vloed in {loc.naam} in cijfers</h2>
+      <ul class="cijfers">
+        <li>Het gemiddelde verschil tussen hoog- en laagwater is <strong>{mtr(cijfers.verschil.cm)}</strong>.{cijfers.bereik && cijfers.bereik.groot.l.slug !== loc.slug && cijfers.bereik.klein.l.slug !== loc.slug && <> Ter vergelijking: in <a href={`/getijden/${cijfers.bereik.groot.l.slug}`}>{cijfers.bereik.groot.l.naam}</a> is dat {mtr(cijfers.bereik.groot.v.cm)}, in <a href={`/getijden/${cijfers.bereik.klein.l.slug}`}>{cijfers.bereik.klein.l.naam}</a> {mtr(cijfers.bereik.klein.v.cm)}.</>}</li>
+        {cijfers.spring && cijfers.dood && <li>Eerstvolgend springtij: <strong>{dagKort(cijfers.spring.t)}</strong>. Eerstvolgend doodtij: <strong>{dagKort(cijfers.dood.t)}</strong>. <a href="/uitleg/springtij-en-doodtij">Wat is het verschil?</a></li>}
+        {cijfers.hoogste && <li>Het hoogste voorspelde hoogwater van {cijfers.jaar} is <strong>{meter(cijfers.hoogste[1])}</strong>, op {F_DM.format(new Date(cijfers.hoogste[0]))}.</li>}
+        {cijfers.buren.length > 0 && <li>Hoogwater in de buurt: {cijfers.buren.map((b, i) => <>{i > 0 && ", "}<a href={`/getijden/${b.slug}`}>{b.naam}</a> {minTekst(b.min)}</>)}{cijfers.buren.some((b) => Math.abs(b.min) > 3) ? ` dan in ${loc.naam}` : ""}.</li>}
+        {getijKm >= 3 && <li>De getijden komen van meetpunt {loc.rws.getij.naam}, {String(getijKm).replace(".", ",")} km verderop. Ter plekke kan het hoogwater daardoor wat eerder of later vallen.</li>}
+      </ul>
+    </>
   )}
 
   {data.waterstand && (
@@ -296,6 +337,8 @@ const naamVan = (slug) => alle.find((l) => l.slug === slug)?.naam ?? slug;
   tbody tr:nth-child(1) td { background: var(--accent-soft); }
   tr:last-child td { border-bottom: 0; }
   .klein { font-size: .85rem; }
+  .cijfers { padding-left: 20px; margin: 8px 0 0; }
+  .cijfers li { margin-bottom: 6px; }
   .jaarblok { display: flex; flex-direction: column; gap: 8px; margin-top: 14px; }
   .jaarkaart { display: flex; align-items: center; gap: 12px; padding: 14px 16px; background: var(--accent-soft); border: 1px solid #c6e0f0; border-radius: var(--radius); text-decoration: none; color: var(--ink); }
   .jaarkaart:hover { border-color: var(--accent); color: var(--ink); }

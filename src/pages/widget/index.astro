@@ -27,8 +27,10 @@ const opties = locaties.map((l) => ({ slug: l.slug, naam: l.naam }));
     const sel = document.getElementById("plaats"), code = document.getElementById("code"), vb = document.getElementById("voorbeeld");
     const maak = () => {
       const o = opties.find((x) => x.slug === sel.value);
-      vb.src = `/widget/${o.slug}`;
-      code.value = `<iframe src="https://waterweer.nl/widget/${o.slug}" width="300" height="200" style="border:0" title="Getijden ${o.naam}" loading="lazy"></iframe>\n<p style="font:12px sans-serif;margin:4px 0"><a href="https://waterweer.nl/getijden/${o.slug}">Getijden ${o.naam}</a> via waterweer.nl</p>`;
+      // Adressen met + opbouwen: Google leest anders de sjabloontekst als een echte link en meldt een 404
+      const basis = "https://waterweer.nl";
+      vb.src = "/widget/" + o.slug;
+      code.value = '<iframe src="' + basis + "/widget/" + o.slug + '" width="300" height="200" style="border:0" title="Getijden ' + o.naam + '" loading="lazy"></iframe>\n<p style="font:12px sans-serif;margin:4px 0"><a href="' + basis + "/getijden/" + o.slug + '">Getijden ' + o.naam + "</a> via waterweer.nl</p>";
     };
     sel.addEventListener("change", maak);
     document.getElementById("kopieer").addEventListener("click", async () => {

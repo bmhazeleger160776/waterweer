@@ -1,3 +1,10 @@
 User-agent: *
 Allow: /
+
+# Agendabestanden (.ics) zijn geen pagina's: Google hoeft ze niet te crawlen.
+# Alleen voor Googlebot, zodat agenda-apps ze gewoon blijven ophalen.
+User-agent: Googlebot
+Allow: /
+Disallow: /agenda/
+
 Sitemap: https://waterweer.nl/sitemap.xml

@@ -3,7 +3,7 @@ import fs from "node:fs";
 import path from "node:path";
 import Base from "../../../layouts/Base.astro";
 import { jarenVoor, leesJaar } from "../../../lib/jaar.js";
-import { tijd, datumKey } from "../../../lib/format.js";
+import { tijd, datumKey, dagKort } from "../../../lib/format.js";
 
 export function getStaticPaths() {
   const root = process.cwd();
@@ -33,6 +33,13 @@ for (const [t, v, s] of data.ext) {
   if (!d || d.key !== key) m.dagen.push((d = { key, label: fmtDag.format(new Date(t)), H: [], L: [] }));
   d[s].push({ t, v });
 }
+// Blok "vandaag": de eerstvolgende hoog- en laagwaters uit de actuele data, met doorverwijzing
+const actueel = JSON.parse(fs.readFileSync(path.join(process.cwd(), `data/metingen/${loc.slug}.json`), "utf8"));
+const nuIso = actueel.bijgewerkt, vandaagKey = datumKey(nuIso);
+const wanneer = (e) => `${datumKey(e.t) === vandaagKey ? "" : `${dagKort(e.t)} `}om ${tijd(e.t)}`;
+const komendHW = (actueel.getij?.extremen ?? []).find((e) => e.soort === "HW" && e.t >= nuIso);
+const komendLW = (actueel.getij?.extremen ?? []).find((e) => e.soort === "LW" && e.t >= nuIso);
+const agendaUrl = `waterweer.nl/agenda/${loc.slug}.ics`;
 const alleHW = data.ext.filter((e) => e[2] === "H" && datumKey(e[0]).startsWith(jaar));
 const hoogste = alleHW.reduce((a, b) => (b[1] > a[1] ? b : a), alleHW[0]);
 const titel = `Getijtabel ${loc.naam} ${jaar} – hoog- en laagwater per dag`;
@@ -51,7 +58,15 @@ const jsonLd = [{
   <nav class="kruimel muted geen-print"><a href="/">Home</a> › <a href="/getijden/">Getijden</a> › <a href={`/getijden/${loc.slug}`}>{loc.naam}</a> › {jaar}</nav>
   <h1>Getijtabel {loc.naam} {jaar}</h1>
   <p>Alle hoog- en laagwaters van {jaar} voor {loc.naam}, berekend door Rijkswaterstaat (meetpunt {loc.rws.getij.naam}). Tijden in Nederlandse tijd, hoogtes in centimeters ten opzichte van NAP.{hoogste && <> Het hoogste astronomische hoogwater van het jaar valt op {new Intl.DateTimeFormat("nl-NL", { timeZone: "Europe/Amsterdam", day: "numeric", month: "long" }).format(new Date(hoogste[0]))} ({cm(hoogste[1])} cm).</>}</p>
-  <p class="geen-print acties"><a href={`/getijden/${loc.slug}`}>← Getijden {loc.naam} vandaag</a> · <button type="button" onclick="window.print()" data-umami-event="jaartabel-printen" data-umami-event-plaats={loc.slug}>Printen of opslaan als pdf</button></p>
+  <aside class="vandaag geen-print">
+    <p><strong>Nu in {loc.naam}</strong>{komendHW && <>: hoogwater {wanneer(komendHW)}</>}{komendLW && <>, laagwater {wanneer(komendLW)}</>}.</p>
+    <p class="knoppen">
+      <a class="knop" href={`/getijden/${loc.slug}`} data-umami-event="jaartabel-naar-vandaag" data-umami-event-plaats={loc.slug}>Getijden vandaag en de komende 7 dagen</a>
+      <a class="knop licht" href={`https://calendar.google.com/calendar/render?cid=${encodeURIComponent(`webcal://${agendaUrl}`)}`} data-umami-event="agenda-toevoegen" data-umami-event-agenda="google" data-umami-event-plaats={loc.slug}>Zet in Google Agenda</a>
+      <a class="knop licht" href={`webcal://${agendaUrl}`} data-umami-event="agenda-toevoegen" data-umami-event-agenda="ical" data-umami-event-plaats={loc.slug}>iPhone, Mac of Outlook</a>
+    </p>
+  </aside>
+  <p class="geen-print acties"><button type="button" onclick="window.print()" data-umami-event="jaartabel-printen" data-umami-event-plaats={loc.slug}>Printen of opslaan als pdf</button></p>
   <nav class="maandnav geen-print">{maanden.map((m) => <a href={`#m${m.key}`}>{KORT[Number(m.key) - 1]}</a>)}</nav>
 
   {maanden.map((m) => (
@@ -75,6 +90,12 @@ const jsonLd = [{
 </Base>
 
 <style>
+  .vandaag { background: var(--accent-soft); border: 1px solid #c6e0f0; border-radius: var(--radius); padding: 12px 16px; margin: 14px 0; }
+  .vandaag p { margin: 0 0 8px; }
+  .vandaag .knoppen { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; }
+  .knop { display: inline-flex; align-items: center; min-height: 44px; padding: 10px 16px; border-radius: 10px; background: var(--accent); color: #fff; text-decoration: none; font-weight: 600; }
+  .knop:hover { background: var(--accent-dark); color: #fff; }
+  .knop.licht { background: #fff; color: var(--accent); border: 1px solid #b9d7ea; }
   .acties button { font: inherit; color: var(--accent); background: none; border: 0; padding: 0; text-decoration: underline; cursor: pointer; }
   .maandnav { display: flex; flex-wrap: wrap; gap: 6px; margin: 12px 0 4px; position: sticky; top: 0; background: var(--bg); padding: 8px 0; z-index: 1; }
   .maandnav a { padding: 4px 10px; border: 1px solid var(--line); border-radius: 999px; background: var(--card); text-decoration: none; font-size: .9rem; }
