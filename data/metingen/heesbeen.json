@@ -1,13 +1,13 @@
 {
  "slug": "heesbeen",
  "voorbeeld": false,
- "bijgewerkt": "2026-12-24T13:55:08.330Z",
+ "bijgewerkt": "2026-12-24T14:20:12.427Z",
  "fouten": [],
  "waterstand": {
   "meetpunt": "waalwijk",
   "meetpuntNaam": "Waalwijk",
   "eenheid": "cm NAP",
-  "t": "2026-12-24T12:50:00.000Z",
+  "t": "2026-12-24T13:30:00.000Z",
   "v": 172,
   "reeks": [
    {
@@ -680,7 +680,7 @@
    },
    {
     "t": "2026-12-24T13:00:00.000Z",
-    "v": 172
+    "v": 171
    }
   ]
  }
