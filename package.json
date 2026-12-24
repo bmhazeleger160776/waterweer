@@ -6,7 +6,7 @@
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
-    "fetch-data": "node scripts/fetch-rws.mjs && node scripts/fetch-jaar.mjs",
+    "fetch-data": "node scripts/fetch-rws.mjs && node scripts/fetch-jaar.mjs && node scripts/interpoleer.mjs",
     "sample-data": "node scripts/make-sample.mjs",
     "fetch-jaar": "node scripts/fetch-jaar.mjs"
   },

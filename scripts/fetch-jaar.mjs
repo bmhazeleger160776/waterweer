@@ -108,7 +108,8 @@ const DEADLINE = Date.now() + 6 * 60e3;
 // Altijd het lopende jaar (nodig voor de agenda's); vanaf oktober ook het volgende jaar.
 const nu = new Date();
 const jaren = process.argv[2] ? [Number(process.argv[2])] : nu.getUTCMonth() >= 9 ? [nu.getUTCFullYear() + 1, nu.getUTCFullYear()] : [nu.getUTCFullYear()];
-const codes = [...new Set(LOCATIES.map((l) => l.rws?.getij?.code).filter(Boolean))];
+// Berekende plaatsen (met "bron") hebben geen eigen RWS-meetpunt: hun jaartabel maakt interpoleer.mjs
+const codes = [...new Set(LOCATIES.filter((l) => !l.rws?.getij?.bron).map((l) => l.rws?.getij?.code).filter(Boolean))];
 try {
   for (const jaar of jaren) {
     for (const code of codes) {

@@ -74,6 +74,7 @@ const F_DM = new Intl.DateTimeFormat("nl-NL", { timeZone: "Europe/Amsterdam", da
 const mtr = (cm) => `${(cm / 100).toFixed(1).replace(".", ",")} meter`;
 const minTekst = (m) => Math.abs(m) <= 3 ? "vrijwel tegelijk" : `${Math.abs(m)} minuten ${m > 0 ? "later" : "eerder"}`;
 const getijKm = loc.rws.getij?.km ?? 0;
+const bron = loc.rws.getij?.bron; // plaats tussen twee meetpunten: getij berekend, zie scripts/interpoleer.mjs
 
 // Strand: rond laagwater ligt het meeste strand droog. Vandaag als er nog een laagwater komt, anders morgen.
 const isStrand = loc.type === "kust";
@@ -148,7 +149,7 @@ const naamVan = (slug) => alle.find((l) => l.slug === slug)?.naam ?? slug;
     {eerste[1] && <>Daarna {eerste[1].soort === "HW" ? "hoogwater" : "laagwater"} om <strong>{tijd(eerste[1].t)}</strong>{datumKey(eerste[1].t) !== vandaagKey && <> ({dagKort(eerste[1].t)})</>}. </>}
     {temp && <>Watertemperatuur: <strong>{graden(temp.v)}</strong>.</>}
   </p>
-  <p class="muted bijgewerkt">Bijgewerkt {dag(nu)} om {tijd(nu)} · bron: Rijkswaterstaat, meetpunt {loc.rws.getij?.naam ?? data.getij?.meetpunt}</p>
+  <p class="muted bijgewerkt">Bijgewerkt {dag(nu)} om {tijd(nu)} · bron: Rijkswaterstaat, {bron ? <>berekend uit de meetpunten {bron.a.naam} en {bron.b.naam}</> : <>meetpunt {loc.rws.getij?.naam ?? data.getij?.meetpunt}</>}</p>
 
   <section class="hero" aria-label={`Getij ${loc.naam} nu`}>
     {eerste[0] && (
@@ -224,6 +225,7 @@ const naamVan = (slug) => alle.find((l) => l.slug === slug)?.naam ?? slug;
         {cijfers.spring && cijfers.dood && <li>Eerstvolgend springtij: <strong>{dagKort(cijfers.spring.t)}</strong>. Eerstvolgend doodtij: <strong>{dagKort(cijfers.dood.t)}</strong>. <a href="/uitleg/springtij-en-doodtij">Wat is het verschil?</a></li>}
         {cijfers.hoogste && <li>Het hoogste voorspelde hoogwater van {cijfers.jaar} is <strong>{meter(cijfers.hoogste[1])}</strong>, op {F_DM.format(new Date(cijfers.hoogste[0]))}.</li>}
         {cijfers.buren.length > 0 && <li>Hoogwater in de buurt: {cijfers.buren.map((b, i) => <>{i > 0 && ", "}<a href={`/getijden/${b.slug}`}>{b.naam}</a> {minTekst(b.min)}</>)}{cijfers.buren.some((b) => Math.abs(b.min) > 3) ? ` dan in ${loc.naam}` : ""}.</li>}
+        {bron && <li>Bij {loc.naam} staat geen getijmeetpunt. De tijden zijn berekend uit de voorspellingen van Rijkswaterstaat voor {bron.a.naam} ({String(bron.a.km).replace(".", ",")} km) en {bron.b.naam} ({String(bron.b.km).replace(".", ",")} km), gewogen naar afstand. Reken op een marge van ongeveer een kwartier. <a href="/over">Hoe werkt dat?</a></li>}
         {getijKm >= 3 && <li>De getijden komen van meetpunt {loc.rws.getij.naam}, {String(getijKm).replace(".", ",")} km verderop. Ter plekke kan het hoogwater daardoor wat eerder of later vallen.</li>}
       </ul>
     </>

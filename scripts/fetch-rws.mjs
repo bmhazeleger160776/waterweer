@@ -245,7 +245,8 @@ async function locatie(loc) {
   const data = { ...vorig, slug: loc.slug, voorbeeld: false, bijgewerkt: new Date().toISOString(), fouten: [] };
   for (const thema of ["getij", "temperatuur", "waterstand"]) if (!loc.rws[thema]) delete data[thema];
 
-  if (loc.rws.getij) {
+  // Plaatsen tussen twee meetpunten: het getij komt uit scripts/interpoleer.mjs, niet rechtstreeks van RWS
+  if (loc.rws.getij && !loc.rws.getij.bron) {
     try {
       data.getij = { meetpunt: rwsCode(loc.rws.getij), eenheid: "cm NAP", ...(await getij(rwsCode(loc.rws.getij))) };
     } catch (e) { data.fouten.push(`getij: ${e.message}`); }

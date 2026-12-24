@@ -57,7 +57,7 @@ const jsonLd = [{
 <Base title={titel} description={omschrijving} canonical={`/getijden/${loc.slug}/${jaar}`} jsonLd={jsonLd}>
   <nav class="kruimel muted geen-print"><a href="/">Home</a> › <a href="/getijden/">Getijden</a> › <a href={`/getijden/${loc.slug}`}>{loc.naam}</a> › {jaar}</nav>
   <h1>Getijtabel {loc.naam} {jaar}</h1>
-  <p>Alle hoog- en laagwaters van {jaar} voor {loc.naam}, berekend door Rijkswaterstaat (meetpunt {loc.rws.getij.naam}). Tijden in Nederlandse tijd, hoogtes in centimeters ten opzichte van NAP.{hoogste && <> Het hoogste astronomische hoogwater van het jaar valt op {new Intl.DateTimeFormat("nl-NL", { timeZone: "Europe/Amsterdam", day: "numeric", month: "long" }).format(new Date(hoogste[0]))} ({cm(hoogste[1])} cm).</>}</p>
+  <p>Alle hoog- en laagwaters van {jaar} voor {loc.naam}, {loc.rws.getij.bron ? <>berekend uit de voorspellingen van Rijkswaterstaat voor {loc.rws.getij.bron.a.naam} en {loc.rws.getij.bron.b.naam}</> : <>berekend door Rijkswaterstaat (meetpunt {loc.rws.getij.naam})</>}. Tijden in Nederlandse tijd, hoogtes in centimeters ten opzichte van NAP.{hoogste && <> Het hoogste astronomische hoogwater van het jaar valt op {new Intl.DateTimeFormat("nl-NL", { timeZone: "Europe/Amsterdam", day: "numeric", month: "long" }).format(new Date(hoogste[0]))} ({cm(hoogste[1])} cm).</>}</p>
   <aside class="vandaag geen-print">
     <p><strong>Nu in {loc.naam}</strong>{komendHW && <>: hoogwater {wanneer(komendHW)}</>}{komendLW && <>, laagwater {wanneer(komendLW)}</>}.</p>
     <p class="knoppen">

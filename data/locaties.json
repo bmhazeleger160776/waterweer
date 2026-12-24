@@ -135,9 +135,22 @@
     "lon": 4.395,
     "rws": {
       "getij": {
-        "code": "scheveningen",
-        "naam": "Scheveningen",
-        "km": 14.7
+        "code": "tussen.katwijk",
+        "naam": "berekend uit Scheveningen en IJmuiden",
+        "km": 0,
+        "bron": {
+          "a": {
+            "code": "scheveningen",
+            "naam": "Scheveningen",
+            "km": 14.6
+          },
+          "b": {
+            "code": "ijmuiden.buitenhaven",
+            "naam": "IJmuiden",
+            "km": 30.9
+          },
+          "gewicht": 0.32
+        }
       },
       "temperatuur": {
         "code": "hollandsekust.zuid.alpha",
@@ -157,7 +170,7 @@
       "zandvoort"
     ],
     "regioSlug": "zuid-holland",
-    "intro": "Katwijk ligt waar de Oude Rijn via de uitwateringssluizen in zee stroomt. De getijden komen van meetpunt Scheveningen, iets zuidelijker aan dezelfde kust. Kom je voor een strandwandeling, dan is rond laagwater het strand het breedst."
+    "intro": "Katwijk ligt waar de Oude Rijn via de uitwateringssluizen in zee stroomt. De getijden zijn berekend uit de voorspellingen voor Scheveningen en IJmuiden. Kom je voor een strandwandeling, dan is rond laagwater het strand het breedst."
   },
   {
     "slug": "noordwijk",
@@ -168,9 +181,22 @@
     "lon": 4.425,
     "rws": {
       "getij": {
-        "code": "scheveningen",
-        "naam": "Scheveningen",
-        "km": 19.2
+        "code": "tussen.noordwijk",
+        "naam": "berekend uit Scheveningen en IJmuiden",
+        "km": 0,
+        "bron": {
+          "a": {
+            "code": "scheveningen",
+            "naam": "Scheveningen",
+            "km": 19.2
+          },
+          "b": {
+            "code": "ijmuiden.buitenhaven",
+            "naam": "IJmuiden",
+            "km": 26.3
+          },
+          "gewicht": 0.42
+        }
       },
       "temperatuur": {
         "code": "hollandsekust.zuid.alpha",
@@ -190,7 +216,7 @@
       "kijkduin"
     ],
     "regioSlug": "zuid-holland",
-    "intro": "Noordwijk heeft een lang, breed zandstrand met een boulevard vol strandpaviljoens. De getijden voor Noordwijk komen van meetpunt Scheveningen, iets zuidelijker aan dezelfde kust, dus de tijden liggen dicht bij elkaar."
+    "intro": "Noordwijk heeft een lang, breed zandstrand met een boulevard vol strandpaviljoens. Er staat hier geen getijmeetpunt: de tijden zijn berekend uit de voorspellingen voor Scheveningen en IJmuiden."
   },
   {
     "slug": "terschelling",
@@ -229,9 +255,22 @@
     "lon": 4.625,
     "rws": {
       "getij": {
-        "code": "ijmuiden.buitenhaven",
-        "naam": "IJmuiden, buitenhaven",
-        "km": 18.1
+        "code": "tussen.egmond-aan-zee",
+        "naam": "berekend uit IJmuiden en Texel Noordzee",
+        "km": 0,
+        "bron": {
+          "a": {
+            "code": "ijmuiden.buitenhaven",
+            "naam": "IJmuiden",
+            "km": 18.1
+          },
+          "b": {
+            "code": "texel.noordzee",
+            "naam": "Texel Noordzee",
+            "km": 56.1
+          },
+          "gewicht": 0.24
+        }
       },
       "temperatuur": {
         "code": "velsen.velserkom",
@@ -251,7 +290,7 @@
       "petten"
     ],
     "regioSlug": "noord-holland",
-    "intro": "Egmond aan Zee is een badplaats met een vuurtoren direct aan de boulevard. De getijden komen van het meetpunt IJmuiden, zuidelijker aan dezelfde kust, dus de tijden liggen dicht bij elkaar."
+    "intro": "Egmond aan Zee is een badplaats met een vuurtoren direct aan de boulevard. Er staat hier geen getijmeetpunt: de tijden zijn berekend uit de voorspellingen voor IJmuiden en Texel."
   },
   {
     "slug": "rotterdam",
@@ -422,9 +461,22 @@
     "lon": 4.59,
     "rws": {
       "getij": {
-        "code": "ijmuiden.buitenhaven",
-        "naam": "IJmuiden, buitenhaven",
-        "km": 4.1
+        "code": "tussen.wijk-aan-zee",
+        "naam": "berekend uit IJmuiden en Texel Noordzee",
+        "km": 0,
+        "bron": {
+          "a": {
+            "code": "ijmuiden.buitenhaven",
+            "naam": "IJmuiden",
+            "km": 4.1
+          },
+          "b": {
+            "code": "texel.noordzee",
+            "naam": "Texel Noordzee",
+            "km": 70.4
+          },
+          "gewicht": 0.05
+        }
       },
       "temperatuur": {
         "code": "velsen.velserkom",
@@ -444,7 +496,7 @@
       "egmond-aan-zee"
     ],
     "regioSlug": "noord-holland",
-    "intro": "Wijk aan Zee ligt net ten noorden van de pieren van IJmuiden, tussen de duinen. Het brede strand is populair bij surfers en kitesurfers. De getijden en watertemperatuur komen van de meetpunten bij IJmuiden."
+    "intro": "Wijk aan Zee ligt net ten noorden van de pieren van IJmuiden, tussen de duinen. Het brede strand is populair bij surfers en kitesurfers. De getijden zijn vrijwel gelijk aan die van IJmuiden; de watertemperatuur komt van het meetpunt daar."
   },
   {
     "slug": "ijmuiden",
@@ -803,9 +855,22 @@
     "lon": 4.525,
     "rws": {
       "getij": {
-        "code": "ijgeul.1",
-        "naam": "IJGeul, 1",
-        "km": 9.9
+        "code": "tussen.zandvoort",
+        "naam": "berekend uit Scheveningen en IJmuiden",
+        "km": 0,
+        "bron": {
+          "a": {
+            "code": "scheveningen",
+            "naam": "Scheveningen",
+            "km": 35.5
+          },
+          "b": {
+            "code": "ijmuiden.buitenhaven",
+            "naam": "IJmuiden",
+            "km": 10
+          },
+          "gewicht": 0.78
+        }
       },
       "temperatuur": {
         "code": "ijmuiden.buitenhaven",
@@ -825,7 +890,7 @@
       "castricum-aan-zee"
     ],
     "regioSlug": "noord-holland",
-    "intro": "Zandvoort is het strand van Amsterdam en Haarlem, met een breed zandstrand en duinen erachter. De getijden komen van het meetpunt IJgeul voor de kust bij IJmuiden. Het getijverschil langs de Noord-Hollandse kust is gematigd, maar bij laagwater heb je duidelijk meer strand."
+    "intro": "Zandvoort is het strand van Amsterdam en Haarlem, met een breed zandstrand en duinen erachter. De getijden zijn berekend uit de voorspellingen voor IJmuiden en Scheveningen. Het getijverschil langs de Noord-Hollandse kust is gematigd, maar bij laagwater heb je duidelijk meer strand."
   },
   {
     "slug": "zierikzee",
@@ -1128,9 +1193,22 @@
     "lon": 4.61,
     "rws": {
       "getij": {
-        "code": "ijmuiden.buitenhaven",
-        "naam": "IJmuiden, buitenhaven",
-        "km": 10.9
+        "code": "tussen.castricum-aan-zee",
+        "naam": "berekend uit IJmuiden en Texel Noordzee",
+        "km": 0,
+        "bron": {
+          "a": {
+            "code": "ijmuiden.buitenhaven",
+            "naam": "IJmuiden",
+            "km": 10.9
+          },
+          "b": {
+            "code": "texel.noordzee",
+            "naam": "Texel Noordzee",
+            "km": 63.4
+          },
+          "gewicht": 0.15
+        }
       },
       "temperatuur": {
         "code": "velsen.velserkom",
@@ -1150,7 +1228,7 @@
       "bergen-aan-zee"
     ],
     "regioSlug": "noord-holland",
-    "intro": "Castricum aan Zee is een kleine badplaats midden in het Noord-Hollands Duinreservaat. De getijden komen van meetpunt IJmuiden, zuidelijker aan dezelfde kust, dus de tijden liggen dicht bij elkaar."
+    "intro": "Castricum aan Zee is een kleine badplaats midden in het Noord-Hollands Duinreservaat. Er staat hier geen getijmeetpunt: de tijden zijn berekend uit de voorspellingen voor IJmuiden en Texel."
   },
   {
     "slug": "dordrecht",
@@ -1255,9 +1333,22 @@
     "lon": 4.695,
     "rws": {
       "getij": {
-        "code": "denhelder.marsdiep",
-        "naam": "Den Helder, Marsdiep",
-        "km": 14.2
+        "code": "tussen.callantsoog",
+        "naam": "berekend uit IJmuiden en Texel Noordzee",
+        "km": 0,
+        "bron": {
+          "a": {
+            "code": "ijmuiden.buitenhaven",
+            "naam": "IJmuiden",
+            "km": 43
+          },
+          "b": {
+            "code": "texel.noordzee",
+            "naam": "Texel Noordzee",
+            "km": 31.3
+          },
+          "gewicht": 0.58
+        }
       },
       "temperatuur": {
         "code": "denhelder.marsdiep",
@@ -1277,7 +1368,7 @@
       "bergen-aan-zee"
     ],
     "regioSlug": "noord-holland",
-    "intro": "Callantsoog is een badplaats aan de kop van Noord-Holland, naast natuurgebied het Zwanenwater. Het getijverschil is hier klein vergeleken met Zeeland. De getijden komen van meetpunt Den Helder in het Marsdiep."
+    "intro": "Callantsoog is een badplaats aan de kop van Noord-Holland, naast natuurgebied het Zwanenwater. Het getijverschil is hier klein vergeleken met Zeeland. De tijden zijn berekend uit de voorspellingen voor IJmuiden en Texel. Dit stuk kust is het lastigst te voorspellen, dus reken hier op wat meer speling."
   },
   {
     "slug": "neeltje-jans",
@@ -1802,9 +1893,9 @@
     "lon": 3.612,
     "rws": {
       "getij": {
-        "code": "oosterschelde.roompotsluis.binnen",
-        "naam": "Oosterschelde Roompotsluis binnen",
-        "km": 6.1
+        "code": "oosterschelde.roompotsluis.buiten",
+        "naam": "Roompotsluis buiten",
+        "km": 5.7
       },
       "temperatuur": {
         "code": "vlaktevanderaan",
@@ -1812,9 +1903,9 @@
         "km": 27.4
       },
       "waterstand": {
-        "code": "oosterschelde.roompotsluis.binnen",
-        "naam": "Oosterschelde Roompotsluis binnen",
-        "km": 6.1
+        "code": "oosterschelde.roompotsluis.buiten",
+        "naam": "Roompotsluis buiten",
+        "km": 5.7
       }
     },
     "intro": "Vrouwenpolder ligt op de noordpunt van Walcheren, tussen de Noordzee en het Veerse Meer. Het brede strand loopt door tot aan de Veerse Gatdam. Aan de Noordzeekant is er gewoon eb en vloed; het Veerse Meer heeft een vast peil en dus geen getij.",
@@ -2518,9 +2609,22 @@
     "lon": 4.628,
     "rws": {
       "getij": {
-        "code": "ijmuiden.buitenhaven",
-        "naam": "IJmuiden, buitenhaven",
-        "km": 22.5
+        "code": "tussen.bergen-aan-zee",
+        "naam": "berekend uit IJmuiden en Texel Noordzee",
+        "km": 0,
+        "bron": {
+          "a": {
+            "code": "ijmuiden.buitenhaven",
+            "naam": "IJmuiden",
+            "km": 22.5
+          },
+          "b": {
+            "code": "texel.noordzee",
+            "naam": "Texel Noordzee",
+            "km": 51.7
+          },
+          "gewicht": 0.3
+        }
       },
       "waterstand": {
         "code": "ijmuiden.buitenhaven",
@@ -2533,7 +2637,7 @@
         "km": 21.4
       }
     },
-    "intro": "Bergen aan Zee is een kleine badplaats aan de Noord-Hollandse kust, tussen Egmond en Schoorl, midden in de duinen. Er staat hier geen getijmeetpunt: de tijden komen van IJmuiden, ruim 20 kilometer zuidelijker. In Bergen aan Zee valt hoogwater daardoor meestal wat later dan de tabel aangeeft.",
+    "intro": "Bergen aan Zee is een kleine badplaats aan de Noord-Hollandse kust, tussen Egmond en Schoorl, midden in de duinen. Er staat hier geen getijmeetpunt: de tijden zijn berekend uit de voorspellingen voor IJmuiden en Texel.",
     "dichtbij": [
       "egmond-aan-zee",
       "castricum-aan-zee",
@@ -2551,9 +2655,22 @@
     "lon": 4.66,
     "rws": {
       "getij": {
-        "code": "denhelder.marsdiep",
-        "naam": "Den Helder, Marsdiep",
-        "km": 22.7
+        "code": "tussen.petten",
+        "naam": "berekend uit IJmuiden en Texel Noordzee",
+        "km": 0,
+        "bron": {
+          "a": {
+            "code": "ijmuiden.buitenhaven",
+            "naam": "IJmuiden",
+            "km": 34.5
+          },
+          "b": {
+            "code": "texel.noordzee",
+            "naam": "Texel Noordzee",
+            "km": 39.6
+          },
+          "gewicht": 0.47
+        }
       },
       "waterstand": {
         "code": "denhelder.marsdiep",
@@ -2566,7 +2683,7 @@
         "km": 22.7
       }
     },
-    "intro": "Petten ligt achter de Hondsbossche Duinen, waar vroeger de bekende zeewering lag. In 2015 is voor de dijk een breed strand met nieuwe duinen aangelegd. De getijden komen van Den Helder; omdat dat zo'n 20 kilometer noordelijker ligt, kunnen de tijden in Petten wat afwijken.",
+    "intro": "Petten ligt achter de Hondsbossche Duinen, waar vroeger de bekende zeewering lag. In 2015 is voor de dijk een breed strand met nieuwe duinen aangelegd. Bij Petten staat geen getijmeetpunt meer: de tijden zijn berekend uit de voorspellingen voor IJmuiden en Texel.",
     "dichtbij": [
       "callantsoog",
       "bergen-aan-zee",
@@ -2584,9 +2701,22 @@
     "lon": 4.712,
     "rws": {
       "getij": {
-        "code": "denhelder.marsdiep",
-        "naam": "Den Helder, Marsdiep",
-        "km": 8
+        "code": "tussen.julianadorp",
+        "naam": "berekend uit IJmuiden en Texel Noordzee",
+        "km": 0,
+        "bron": {
+          "a": {
+            "code": "ijmuiden.buitenhaven",
+            "naam": "IJmuiden",
+            "km": 49.2
+          },
+          "b": {
+            "code": "texel.noordzee",
+            "naam": "Texel Noordzee",
+            "km": 25.1
+          },
+          "gewicht": 0.66
+        }
       },
       "temperatuur": {
         "code": "denhelder.marsdiep",
@@ -2599,7 +2729,7 @@
         "km": 8
       }
     },
-    "intro": "Julianadorp aan Zee ligt tussen Den Helder en Callantsoog, met een breed strand en veel vakantieparken achter de duinen. De getijden komen van Den Helder, waar het Marsdiep de Noordzee met de Waddenzee verbindt.",
+    "intro": "Julianadorp aan Zee ligt tussen Den Helder en Callantsoog, met een breed strand en veel vakantieparken achter de duinen. De tijden zijn berekend uit de voorspellingen voor IJmuiden en Texel. Dit stuk kust is het lastigst te voorspellen, dus reken hier op wat meer speling.",
     "dichtbij": [
       "callantsoog",
       "den-helder",
