@@ -2,7 +2,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import Base from "../../../layouts/Base.astro";
-import { jarenVoor, leesJaar } from "../../../lib/jaar.js";
+import { jarenVoor, oudeJarenVoor, leesJaar } from "../../../lib/jaar.js";
 import { tijd, datumKey, dagKort } from "../../../lib/format.js";
 
 export function getStaticPaths() {
@@ -10,10 +10,19 @@ export function getStaticPaths() {
   const locaties = JSON.parse(fs.readFileSync(path.join(root, "data/locaties.json"), "utf8"));
   return locaties
     .filter((l) => l.rws?.getij && fs.existsSync(path.join(root, `data/metingen/${l.slug}.json`)))
-    .flatMap((loc) => jarenVoor(loc.rws.getij.code).map((jaar) => ({ params: { slug: loc.slug, jaar }, props: { loc } })));
+    .flatMap((loc) => {
+      const jaren = jarenVoor(loc.rws.getij.code);
+      // Voorbije jaren verwijzen door naar de nieuwste jaartabel, of anders naar de plaatspagina
+      const doorNaar = jaren.length ? `/getijden/${loc.slug}/${jaren.at(-1)}` : `/getijden/${loc.slug}`;
+      return [
+        ...jaren.map((jaar) => ({ params: { slug: loc.slug, jaar }, props: { loc } })),
+        ...oudeJarenVoor(loc.rws.getij.code).map((jaar) => ({ params: { slug: loc.slug, jaar }, props: { loc, doorNaar } })),
+      ];
+    });
 }
 
-const { loc } = Astro.props;
+const { loc, doorNaar } = Astro.props;
+if (doorNaar) return Astro.redirect(doorNaar, 301);
 const { jaar } = Astro.params;
 const data = leesJaar(loc.rws.getij.code, jaar);
 const fmtMaand = new Intl.DateTimeFormat("nl-NL", { timeZone: "Europe/Amsterdam", month: "long" });

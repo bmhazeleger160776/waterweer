@@ -3,7 +3,7 @@ import fs from "node:fs";
 import path from "node:path";
 import Base from "../../layouts/Base.astro";
 import { REGIOS } from "../../lib/regios.js";
-import { jarenVoor, leesJaar, hubJaren } from "../../lib/jaar.js";
+import { jarenVoor, leesJaar, hubJaren, oudeHubJaren } from "../../lib/jaar.js";
 import { datumKey } from "../../lib/format.js";
 
 function plaatsenMetJaar() {
@@ -14,9 +14,13 @@ function plaatsenMetJaar() {
 }
 
 export function getStaticPaths() {
-  return hubJaren().map((jaar) => ({ params: { jaar } }));
+  const jaren = hubJaren();
+  // Voorbije jaren verwijzen door naar de nieuwste landelijke getijtabel
+  const doorNaar = jaren.length ? `/getijtabel/${jaren.at(-1)}` : "/getijden/";
+  return [...jaren.map((jaar) => ({ params: { jaar } })), ...oudeHubJaren().map((jaar) => ({ params: { jaar }, props: { doorNaar } }))];
 }
 
+if (Astro.props.doorNaar) return Astro.redirect(Astro.props.doorNaar, 301);
 const { jaar } = Astro.params;
 const alleJaren = hubJaren();
 const fmtDatum = new Intl.DateTimeFormat("nl-NL", { timeZone: "Europe/Amsterdam", day: "numeric", month: "long" });

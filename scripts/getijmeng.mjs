@@ -37,7 +37,16 @@ export function extremen(ts, vs) {
     const t = Math.round((ts[l] + ts[r]) / 2 / 60e3) * 60e3;
     uit.push({ t0: ts[i], t, v: Math.round(soort === "H" ? Math.max(...vs.slice(l, r + 1)) : Math.min(...vs.slice(l, r + 1))), soort });
   }
-  return uit.map(({ t, v, soort }) => ({ t, v, soort }));
+  // Bij een dubbel hoogwater (twee toppen vlak na elkaar, zoals rond Den Helder) telt alleen de
+  // hoogste top, bij een dubbel laagwater het diepste dal: hoog- en laagwater wisselen elkaar altijd af.
+  const om = [];
+  for (const e of uit) {
+    const vorig = om.at(-1);
+    if (vorig && vorig.soort === e.soort) {
+      if (e.soort === "H" ? e.v > vorig.v : e.v < vorig.v) om[om.length - 1] = e;
+    } else om.push(e);
+  }
+  return om.map(({ t, v, soort }) => ({ t, v, soort }));
 }
 
 // Gewicht van meetpunt b voor een plaats: afstand tot a gedeeld door de som van beide afstanden.
