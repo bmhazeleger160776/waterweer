@@ -1,7 +1,7 @@
 {
  "slug": "holwerd",
  "voorbeeld": false,
- "bijgewerkt": "2026-12-26T18:02:56.315Z",
+ "bijgewerkt": "2026-12-26T21:44:24.816Z",
  "fouten": [],
  "getij": {
   "meetpunt": "holwerd.veersteiger",
@@ -5008,31 +5008,31 @@
   "meetpunt": "holwerd.vaargeul",
   "meetpuntNaam": "Holwerd vaargeul",
   "eenheid": "°C",
-  "t": "2026-12-26T17:40:00.000Z",
-  "v": 8.5
+  "t": "2026-12-26T21:20:00.000Z",
+  "v": 8.3
  },
  "waterstand": {
   "meetpunt": "holwerd.vaargeul",
   "meetpuntNaam": "Holwerd vaargeul",
   "eenheid": "cm NAP",
-  "t": "2026-12-26T17:40:00.000Z",
-  "v": -117
+  "t": "2026-12-26T21:20:00.000Z",
+  "v": 100
  },
  "golf": {
   "meetpunt": "holwerd.vaargeul",
   "meetpuntNaam": "Holwerd vaargeul",
   "km": 0.2,
-  "t": "2026-12-26T17:50:00.000Z",
-  "v": 2,
+  "t": "2026-12-26T21:30:00.000Z",
+  "v": 31,
   "min24": 1,
-  "max24": 9
+  "max24": 31
  },
  "wind": {
   "meetpunt": "ameland.nes",
   "meetpuntNaam": "Ameland, Nes",
   "km": 8.6,
-  "t": "2026-12-26T17:50:00.000Z",
-  "snelheid": 16.3,
-  "richting": 179
+  "t": "2026-12-26T21:30:00.000Z",
+  "snelheid": 15.4,
+  "richting": 270
  }
 }
