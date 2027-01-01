@@ -1,13 +1,13 @@
 {
  "slug": "grave",
  "voorbeeld": false,
- "bijgewerkt": "2027-01-01T17:57:33.805Z",
+ "bijgewerkt": "2027-01-01T18:33:00.966Z",
  "fouten": [],
  "waterstand": {
   "meetpunt": "grave.boven",
   "meetpuntNaam": "Grave, boven",
   "eenheid": "cm NAP",
-  "t": "2027-01-01T17:30:00.000Z",
+  "t": "2027-01-01T18:10:00.000Z",
   "v": 760,
   "reeks": [
    {
@@ -680,7 +680,11 @@
    },
    {
     "t": "2027-01-01T17:00:00.000Z",
-    "v": 761
+    "v": 760
+   },
+   {
+    "t": "2027-01-01T18:00:00.000Z",
+    "v": 760
    }
   ],
   "verwachting": [

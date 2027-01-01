@@ -1,14 +1,14 @@
 {
  "slug": "borgharen",
  "voorbeeld": false,
- "bijgewerkt": "2027-01-01T17:57:31.596Z",
+ "bijgewerkt": "2027-01-01T18:32:57.781Z",
  "fouten": [],
  "waterstand": {
   "meetpunt": "maastricht.borgharen.maas.beneden",
   "meetpuntNaam": "Borgharen Dorp",
   "eenheid": "cm NAP",
-  "t": "2027-01-01T17:30:00.000Z",
-  "v": 4276,
+  "t": "2027-01-01T18:10:00.000Z",
+  "v": 4269,
   "reeks": [
    {
     "t": "2026-12-25T18:00:00.000Z",
@@ -680,7 +680,11 @@
    },
    {
     "t": "2027-01-01T17:00:00.000Z",
-    "v": 4274
+    "v": 4272
+   },
+   {
+    "t": "2027-01-01T18:00:00.000Z",
+    "v": 4268
    }
   ]
  }
