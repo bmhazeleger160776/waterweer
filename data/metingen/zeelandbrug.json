@@ -1,7 +1,7 @@
 {
  "slug": "zeelandbrug",
  "voorbeeld": false,
- "bijgewerkt": "2027-01-01T18:33:13.606Z",
+ "bijgewerkt": "2027-01-01T18:44:36.581Z",
  "fouten": [],
  "getij": {
   "meetpunt": "stavenisse",
@@ -5020,32 +5020,32 @@
   "meetpunt": "oosterschelde.4",
   "meetpuntNaam": "Oosterschelde, 4",
   "eenheid": "°C",
-  "t": "2027-01-01T18:10:00.000Z",
+  "t": "2027-01-01T18:20:00.000Z",
   "v": 7.4
  },
  "waterstand": {
   "meetpunt": "stavenisse",
   "meetpuntNaam": "Stavenisse",
   "eenheid": "cm NAP",
-  "t": "2027-01-01T18:10:00.000Z",
-  "v": 30
+  "t": "2027-01-01T18:20:00.000Z",
+  "v": 43
  },
  "golf": {
   "meetpunt": "stavenisse.keeten",
   "meetpuntNaam": "Stavenisse, keeten",
   "km": 7.7,
-  "t": "2027-01-01T18:10:00.000Z",
+  "t": "2027-01-01T18:30:00.000Z",
   "v": 9,
   "min24": 9,
   "max24": 78,
-  "periode": 2.5
+  "periode": 2.6
  },
  "wind": {
   "meetpunt": "zierikzee.zeelandbrug",
   "meetpuntNaam": "Zierikzee Zeelandbrug",
   "km": 0.3,
-  "t": "2027-01-01T18:20:00.000Z",
-  "snelheid": 9,
-  "richting": 349
+  "t": "2027-01-01T18:30:00.000Z",
+  "snelheid": 7.3,
+  "richting": 344
  }
 }

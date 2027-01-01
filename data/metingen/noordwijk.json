@@ -1,7 +1,7 @@
 {
  "slug": "noordwijk",
  "voorbeeld": false,
- "bijgewerkt": "2027-01-01T18:32:09.813Z",
+ "bijgewerkt": "2027-01-01T18:43:44.932Z",
  "fouten": [],
  "getij": {
   "meetpunt": "tussen.noordwijk",
@@ -4956,21 +4956,21 @@
   "meetpunt": "hollandsekust.zuid.alpha",
   "meetpuntNaam": "Hollandse Kust Zuid platform Alpha",
   "eenheid": "°C",
-  "t": "2027-01-01T18:10:00.000Z",
-  "v": 8.6
+  "t": "2027-01-01T18:20:00.000Z",
+  "v": 8.7
  },
  "waterstand": {
   "meetpunt": "hollandsekust.zuid.alpha",
   "meetpuntNaam": "Hollandse Kust Zuid platform Alpha",
   "eenheid": "cm NAP",
-  "t": "2027-01-01T18:10:00.000Z",
-  "v": 12
+  "t": "2027-01-01T18:20:00.000Z",
+  "v": 22
  },
  "golf": {
   "meetpunt": "hollandsekust.zuid.alpha",
   "meetpuntNaam": "Hollandse Kust Zuid platform Alpha",
   "km": 15.6,
-  "t": "2027-01-01T18:20:00.000Z",
+  "t": "2027-01-01T18:30:00.000Z",
   "v": 112,
   "min24": 99,
   "max24": 313,
@@ -4980,8 +4980,8 @@
   "meetpunt": "hollandsekust.zuid.alpha.1",
   "meetpuntNaam": "Hollandse Kust Zuid platform Alpha 1",
   "km": 15.6,
-  "t": "2027-01-01T18:20:00.000Z",
-  "snelheid": 11.6,
-  "richting": 17
+  "t": "2027-01-01T18:30:00.000Z",
+  "snelheid": 11.4,
+  "richting": 10
  }
 }

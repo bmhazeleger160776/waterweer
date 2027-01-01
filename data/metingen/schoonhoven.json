@@ -1,14 +1,14 @@
 {
  "slug": "schoonhoven",
  "voorbeeld": false,
- "bijgewerkt": "2027-01-01T18:32:51.784Z",
+ "bijgewerkt": "2027-01-01T18:44:19.372Z",
  "fouten": [],
  "waterstand": {
   "meetpunt": "schoonhoven",
   "meetpuntNaam": "Schoonhoven",
   "eenheid": "cm NAP",
-  "t": "2027-01-01T18:10:00.000Z",
-  "v": 3,
+  "t": "2027-01-01T18:20:00.000Z",
+  "v": 5,
   "reeks": [
    {
     "t": "2026-12-25T18:00:00.000Z",
@@ -684,7 +684,7 @@
    },
    {
     "t": "2027-01-01T18:00:00.000Z",
-    "v": 5
+    "v": 7
    }
   ],
   "verwachting": [
@@ -886,7 +886,7 @@
    },
    {
     "t": "2027-01-03T18:00:00.000Z",
-    "v": 49
+    "v": 48
    }
   ]
  }
