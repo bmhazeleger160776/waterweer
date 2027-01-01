@@ -49,9 +49,10 @@ const jsonLd = [{ "@context": "https://schema.org", "@type": "BreadcrumbList", i
       <section class="hero" data-lijst="1" aria-label="Eerstvolgende kentering">
         {ken.slice(0, 5).map((k, i) => (
           <div data-tot={k.einde} hidden={i > 0}>
-            <p class="hl">Kentering {kort(k.t)}</p>
+            <p class="hl">{k.draait ? "Kentering" : "Minste stroming"} {kort(k.t)}</p>
             <p class="hg">{tijd(k.t)}</p>
             <p>{k.van && k.minuten <= 240 ? <>Rustig van <strong>{tijd(k.van)}</strong> tot <strong>{tijd(k.tot)}</strong> ({duur(k.minuten)})</> : k.van ? "De stroming blijft hier lang zwak" : <>De stroming komt in de verwachting niet onder {GRENS} cm/s</>}</p>
+            {!k.draait && <p class="hs">De stroming zakt weg, maar draait niet om</p>}
             {verschil(k) && <p class="hs">{verschil(k)}</p>}
           </div>
         ))}
@@ -66,7 +67,7 @@ const jsonLd = [{ "@context": "https://schema.org", "@type": "BreadcrumbList", i
       <div class="tabelwrap"><table>
         <thead><tr><th>Kentering</th><th>Rustige periode</th><th class="breed">Ten opzichte van het getij</th></tr></thead>
         <tbody data-lijst="99">
-          {ken.map((k) => <tr data-tot={k.einde}><td><strong>{tijd(k.t)}</strong> <span class="muted">{dagKort(k.t)}</span></td><td>{periode(k)}{k.van && k.minuten <= 240 && <span class="muted dd">{duur(k.minuten)}</span>}</td><td class="breed">{verschil(k) ?? "–"}</td></tr>)}
+          {ken.map((k) => <tr data-tot={k.einde}><td><strong>{tijd(k.t)}</strong> <span class="muted">{dagKort(k.t)}</span>{!k.draait && <span class="muted dd">draait niet om</span>}</td><td>{periode(k)}{k.van && k.minuten <= 240 && <span class="muted dd">{duur(k.minuten)}</span>}</td><td class="breed">{verschil(k) ?? "–"}</td></tr>)}
         </tbody>
       </table></div>
       <p class="muted klein">Berekend per 10 minuten. Het getij is de astronomische voorspelling voor <a href={`/getijden/${p.plaats}`}>{p.meting.slug ? p.plaats.split("-").map((w) => w[0].toUpperCase() + w.slice(1)).join(" ") : "de dichtstbijzijnde plaats"}</a>.</p>

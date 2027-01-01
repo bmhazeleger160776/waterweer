@@ -18,7 +18,9 @@ export const GEBIEDEN = [
 const hoek = (a, b) => Math.abs(((a - b + 540) % 360) - 180);
 
 // Kentering = laagste stroomsnelheid binnen een uur, waarbij de stroomrichting omdraait.
-// Zonder richting telt alleen een minimum waarbij het water bijna stilstaat.
+// Op sommige plekken draait het water langzaam rond: daarom vergelijken we de richting een half uur,
+// een uur en anderhalf uur ervoor en erna. Valt de stroming tussen twee sterke periodes bijna stil
+// zonder om te draaien (bijv. Roompot), dan tonen we dat moment ook, met draait: false.
 export function kenteringen({ start, v, r }) {
   const t0 = Date.parse(start), iso = (i) => new Date(t0 + i * STAP).toISOString();
   const uit = [];
@@ -28,9 +30,11 @@ export function kenteringen({ start, v, r }) {
     for (let k = Math.max(0, i - 6); k <= Math.min(v.length - 1, i + 6); k++)
       if (v[k] !== null && (v[k] < v[i] || (v[k] === v[i] && k < i))) { laagste = false; break; }
     if (!laagste) continue;
-    const voor = r?.[i - 3] ?? null, na = r?.[i + 3] ?? null;
-    if (voor !== null && na !== null ? hoek(voor, na) < 100 : v[i] > 12) continue;
-    const k = { t: iso(i), v: v[i], van: null, tot: null, einde: iso(i) };
+    const paren = [3, 6, 9].map((n) => [r?.[i - n] ?? null, r?.[i + n] ?? null]).filter(([a, b]) => a !== null && b !== null);
+    const sterk = (a, b) => v.slice(Math.max(0, a), b).some((x) => x !== null && x > GRENS);
+    const draait = paren.length ? paren.some(([a, b]) => hoek(a, b) >= 100) : null; // null: richting onbekend
+    if (!draait && !(v[i] <= 12 && (draait === null || (sterk(i - 18, i) && sterk(i + 1, i + 19))))) continue;
+    const k = { draait: draait !== false, t: iso(i), v: v[i], van: null, tot: null, einde: iso(i) };
     if (v[i] <= GRENS) {
       let a = i, b = i;
       while (a > 0 && v[a - 1] !== null && v[a - 1] <= GRENS) a--;
@@ -41,7 +45,8 @@ export function kenteringen({ start, v, r }) {
     }
     uit.push(k);
   }
-  return uit;
+  // Zonder omdraaien alleen tonen als dezelfde rustige periode nog geen kentering heeft
+  return uit.filter((k, i) => k.draait || !uit.some((o, j) => j !== i && o.van === k.van && (o.draait || o.v < k.v || (o.v === k.v && j < i))));
 }
 
 // "HW" of "LW" als er binnen 2,5 uur een hoog- of laagwater bij hoort
