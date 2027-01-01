@@ -2,6 +2,8 @@
 import Base from "../../layouts/Base.astro";
 import DuikVers from "../../components/DuikVers.astro";
 import StroomGrafiek from "../../components/StroomGrafiek.astro";
+import StroomCijfers from "../../components/StroomCijfers.astro";
+import DuikPlanner from "../../components/DuikPlanner.astro";
 import { duikplekken, GEBIEDEN, GRENS, duur } from "../../lib/kentering.js";
 import { beaufort, richting, golfMeter } from "../../lib/weer.js";
 import { tijd, dagKort, datumKey, meter, graden, metTijd } from "../../lib/format.js";
@@ -59,8 +61,12 @@ const jsonLd = [{ "@context": "https://schema.org", "@type": "BreadcrumbList", i
       </section>
       <p class="let"><strong>Modelverwachting, geen meting.</strong> Controleer de stroming altijd zelf aan de waterkant. Rustig betekent: {GRENS} cm/s of minder, de bovengrens die de <a href="https://onderwatersport.org/voor-duikers/getijdentabel-en-check-de-stek/">NOB</a> adviseert.</p>
 
+      <h2 id="planner">Duikplanner {p.naam}</h2>
+      <DuikPlanner plekken={[p]} />
+
       <h2>Stroming komende 24 uur</h2>
       <StroomGrafiek stroming={p.stroming} kenteringen={ken} nu={nu} naam={p.naam} />
+      <StroomCijfers stroming={p.stroming} nu={nu} naam={p.naam} />
       {altijdRustig && <p>Op deze plek blijft de stroming in de hele verwachting onder {GRENS} cm/s. De kentering is hier minder bepalend dan op andere plekken.</p>}
 
       <h2>Alle kenteringen tot {metTijd(p.eind)}</h2>

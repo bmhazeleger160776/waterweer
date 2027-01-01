@@ -1,0 +1,31 @@
+---
+import Base from "../../layouts/Base.astro";
+import DuikVers from "../../components/DuikVers.astro";
+import DuikPlanner from "../../components/DuikPlanner.astro";
+import { duikplekken, GRENS } from "../../lib/kentering.js";
+import { metTijd } from "../../lib/format.js";
+const plekken = duikplekken();
+const met = plekken.filter((p) => p.stroming);
+const opgehaald = met.map((p) => p.opgehaald).sort()[0] ?? null;
+const eind = met.map((p) => p.eind).sort()[0] ?? null;
+const jsonLd = [{ "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [
+  { "@type": "ListItem", position: 1, name: "Home", item: `${Astro.site}` },
+  { "@type": "ListItem", position: 2, name: "Duiken", item: `${Astro.site}duiken/` },
+  { "@type": "ListItem", position: 3, name: "Duikplanner", item: `${Astro.site}duiken/planner` },
+] }];
+---
+<Base title="Duikplanner Oosterschelde: wanneer kun je te water?" description={`Vul in hoe lang je wilt duiken en zie per duikplek in de Oosterschelde tussen welke tijden je te water kunt. Op basis van de stromingsverwachting voor ${plekken.length} duikplekken.`} canonical="/duiken/planner" jsonLd={jsonLd}>
+  <nav class="kruimel muted"><a href="/">Home</a> › <a href="/duiken/">Duiken</a> › Duikplanner</nav>
+  <h1>Duikplanner Oosterschelde</h1>
+  <p>Vul in hoe lang je wilt duiken. Je ziet per duikplek tussen welke tijden je te water kunt, zodat de stroming tijdens je hele duik rustig blijft.</p>
+  {opgehaald && <p class="muted klein" data-tijden>Opgehaald {metTijd(opgehaald)} · verwachting tot {metTijd(eind)} · bron: stromingsmodel van Rijkswaterstaat</p>}
+  <p class="let"><strong>Dit is een modelverwachting, geen meting.</strong> Controleer de stroming altijd zelf aan de waterkant en volg de regels van je duikvereniging of duikcentrum.</p>
+  <DuikVers opgehaald={opgehaald} />
+  {met.length ? <DuikPlanner plekken={plekken} /> : <p class="let">De stromingsverwachting is nu niet beschikbaar. Kijk op <a href="https://duikspotter.nl/getijden-kaart/">de getijdenkaart van de NOB</a>.</p>}
+  <h2>Hoe rekent de planner?</h2>
+  <p>De planner zoekt periodes waarin de verwachte stroming lang genoeg op {GRENS} cm per seconde of minder blijft. Dat is de bovengrens die de <a href="https://onderwatersport.org/voor-duikers/getijdentabel-en-check-de-stek/">Nederlandse Onderwatersport Bond</a> adviseert. De laatste tijd om te water te gaan is het einde van zo'n periode, min je duiktijd. De rustigste start is het moment waarbij de sterkste stroming tijdens je duik het laagst is.</p>
+  <p>De planner kijkt alleen naar stroming. Wind, golven, zicht, daglicht en je eigen ervaring weeg je zelf mee. <a href="/duiken/">Bekijk alle duikplekken</a>.</p>
+</Base>
+<style>
+  .let { background: var(--accent-soft); border-radius: 12px; padding: 12px 16px; }
+</style>

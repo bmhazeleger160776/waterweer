@@ -34,6 +34,8 @@ const jsonLd = [
 
   {metData.length === 0 && <p class="let">De stromingsverwachting is nu niet beschikbaar. Kijk op <a href="https://duikspotter.nl/getijden-kaart/">de getijdenkaart van de NOB</a>.</p>}
 
+  <a class="planlink" href="/duiken/planner"><strong>Duikplanner</strong><span>Vul in hoe lang je wilt duiken en zie wanneer je te water kunt →</span></a>
+
   <DuikZoek plekken={plekken} />
 
   <div id="alleplekken">
@@ -73,6 +75,9 @@ const jsonLd = [
 </Base>
 <style>
   [hidden] { display: none !important; }
+  .planlink { display: flex; flex-direction: column; padding: 14px 16px; margin: 16px 0; background: var(--accent); color: #fff; border-radius: var(--radius); text-decoration: none; }
+  .planlink:hover { background: var(--accent-dark); color: #fff; }
+  .planlink strong { font-family: var(--kop); font-size: 1.15rem; }
   .let { background: var(--accent-soft); border-radius: 12px; padding: 12px 16px; }
   :global(.plekken) { list-style: none; margin: 0; padding: 0; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
   :global(.plekken) li + li { border-top: 1px solid var(--line); }

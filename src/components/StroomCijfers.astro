@@ -1,0 +1,30 @@
+---
+// Alle stroomcijfers van een duikplek per 10 minuten, als uitklapbare tabel
+import { GRENS } from "../lib/kentering.js";
+import { richting } from "../lib/weer.js";
+import { tijd, dagKort, datumKey } from "../lib/format.js";
+const { stroming, nu, naam } = Astro.props;
+const s0 = Date.parse(stroming.start);
+const rijen = stroming.v.map((v, i) => ({ t: new Date(s0 + i * 600e3).toISOString(), v, r: stroming.r?.[i] ?? null })).filter((x) => x.v !== null && Date.parse(x.t) > nu - 600e3);
+const knoop = (v) => (v * 0.0194384).toFixed(1).replace(".", ",");
+---
+<details class="cijfers">
+  <summary>Stroomcijfers van {naam} per 10 minuten</summary>
+  <p class="muted klein">Groen is {GRENS} cm/s of minder. De richting is waar het water naartoe stroomt. Het model geeft per duikplek één waarde; op de bodem of achter een obstakel kan de stroming anders zijn.</p>
+  <div class="rol" tabindex="0" role="region" aria-label={`Stroomcijfers ${naam}`}><table>
+    <thead><tr><th>Tijd</th><th>cm/s</th><th>Knopen</th><th>Richting</th></tr></thead>
+    <tbody>{rijen.map((x, i) => <>
+      {(i === 0 || datumKey(x.t) !== datumKey(rijen[i - 1].t)) && <tr class="dagrij"><th colspan="4" scope="colgroup">{dagKort(x.t)}</th></tr>}
+      <tr class:list={[{ ok: x.v <= GRENS }]}><td>{tijd(x.t)}</td><td><b>{x.v}</b></td><td>{knoop(x.v)}</td><td>{x.r === null ? "–" : richting(x.r)}</td></tr>
+    </>)}</tbody>
+  </table></div>
+</details>
+<style>
+  .cijfers { margin-top: 12px; }
+  .rol { max-height: 420px; overflow: auto; border: 1px solid var(--line); border-radius: 12px; }
+  table { border: 0; border-radius: 0; }
+  td, th { padding: 6px 14px; }
+  thead th { position: sticky; top: 0; z-index: 1; }
+  .dagrij th { background: var(--accent-soft); color: var(--accent-dark); }
+  .ok td { background: #eef8f1; }
+</style>

@@ -1,0 +1,127 @@
+---
+// Duikplanner. Met één duikplek (op de duikplekpagina) of met alle duikplekken (op /duiken/planner).
+import { GEBIEDEN, GRENS, MAX_OUD } from "../lib/kentering.js";
+import { datumKey, dagKort, metTijd } from "../lib/format.js";
+const { plekken } = Astro.props;
+const enkel = plekken.length === 1;
+const nu = Date.now();
+const uurNL = new Intl.DateTimeFormat("en-GB", { timeZone: "Europe/Amsterdam", hour: "2-digit", minute: "2-digit", hourCycle: "h23" });
+const met = plekken.filter((p) => p.stroming);
+const eind = Math.max(0, ...met.map((p) => Date.parse(p.eind)));
+// Begin van elke dag in Nederlandse tijd
+const dagen = [];
+for (let t = Math.floor((nu - 26 * 3600e3) / 3600e3) * 3600e3; t < eind; t += 3600e3) {
+  if (uurNL.format(t) === "00:00" && t > nu - 24 * 3600e3) dagen.push({ t, naam: datumKey(t) === datumKey(nu) ? "Vandaag" : dagKort(t) });
+}
+const data = {
+  enkel, dagen: dagen.map((d) => d.t), maxOud: MAX_OUD,
+  plekken: met.map((p) => ({ s: p.slug, n: p.naam, g: p.gebied, o: Date.parse(p.opgehaald), t0: Date.parse(p.stroming.start), v: p.stroming.v })),
+};
+---
+<div class="planner" data-tijden>
+  <form id="dp" hidden>
+    <div class="veld">
+      <label for="dpmin">Hoe lang wil je duiken?</label>
+      <div class="min"><button type="button" data-d="-5" aria-label="5 minuten korter">−</button><input id="dpmin" type="number" inputmode="numeric" min="10" max="180" step="5" value="45" /><button type="button" data-d="5" aria-label="5 minuten langer">+</button><span>minuten</span></div>
+    </div>
+    {!enkel && (
+      <div class="veld"><label for="dpwaar">Waar?</label>
+        <select id="dpwaar">
+          <option value="">Alle duikplekken</option>
+          {GEBIEDEN.map((g) => <option value={`g:${g.id}`}>{g.naam}</option>)}
+          {GEBIEDEN.map((g) => <optgroup label={g.naam}>{met.filter((p) => p.gebied === g.id).sort((a, b) => a.naam.localeCompare(b.naam, "nl")).map((p) => <option value={p.slug}>{p.naam}</option>)}</optgroup>)}
+        </select></div>
+    )}
+    <div class="veld"><label for="dpdag">Welke dag?</label>
+      <select id="dpdag">{enkel && <option value="">Alle dagen</option>}{dagen.map((d, i) => <option value={i}>{d.naam}</option>)}</select></div>
+    <div class="veld"><label for="dpdeel">Dagdeel</label>
+      <select id="dpdeel"><option value="0-24">Hele dag</option><option value="8-18" selected={!enkel}>Overdag (8 tot 18 uur)</option><option value="18-23">Avond (18 tot 23 uur)</option></select></div>
+    <div class="veld"><label for="dpgrens">Maximale stroming</label>
+      <select id="dpgrens"><option value={GRENS}>{GRENS} cm/s (NOB-advies)</option><option value="10">10 cm/s (rustiger)</option></select></div>
+  </form>
+  <p id="dpkop" class="kop" aria-live="polite"></p>
+  <ul id="dpuit" class:list={["uit", { enkel }]}></ul>
+  <p class="muted klein">{eind > 0 && <>De verwachting loopt tot {metTijd(new Date(eind).toISOString())}. </>}Reken de hele tijd in het water mee, ook de afdaling en de veiligheidsstop. De planner gaat uit van een modelverwachting per 10 minuten. Neem zelf extra marge en ga niet te water als de stroming ter plekke sterker is dan verwacht.</p>
+  <noscript><p>Voor de duikplanner heb je JavaScript nodig. De rustige periodes staan ook bij elke duikplek.</p></noscript>
+</div>
+<script type="application/json" id="dpdata" set:html={JSON.stringify(data)} />
+<script>
+  import { vensters } from "../lib/duikplan.js";
+  const el = (id) => document.getElementById(id);
+  const D = JSON.parse(el("dpdata").textContent);
+  const min = el("dpmin"), waar = el("dpwaar"), dag = el("dpdag"), deel = el("dpdeel"), grens = el("dpgrens"), uit = el("dpuit"), kop = el("dpkop");
+  const TZ = "Europe/Amsterdam";
+  const fT = new Intl.DateTimeFormat("nl-NL", { timeZone: TZ, hour: "2-digit", minute: "2-digit" });
+  const fD = new Intl.DateTimeFormat("nl-NL", { timeZone: TZ, weekday: "short", day: "numeric", month: "short" });
+  const maak = (tag, klas, tekst) => { const e = document.createElement(tag); if (klas) e.className = klas; if (tekst) e.textContent = tekst; return e; };
+  const blok = (w, m, metDag) => {
+    const d = maak("div", "venster"), p = maak("p", "tijd");
+    if (metDag) p.append(maak("span", "dag", fD.format(w.eerste)));
+    const b = maak("strong", "", w.eerste === w.laatste ? fT.format(w.eerste) : `${fT.format(w.eerste)} en ${fT.format(w.laatste)}`);
+    p.append(w.eerste === w.laatste ? "Te water om " : "Te water tussen ", b);
+    d.append(p, maak("p", "detail", `Rustigst: start om ${fT.format(w.best)}, boven om ${fT.format(w.best + m * 60e3)}. Verwachte stroming dan hooguit ${w.max} cm/s.`));
+    return d;
+  };
+  const reken = () => {
+    const m = Number(min.value), nu = Date.now();
+    uit.replaceChildren();
+    if (!Number.isFinite(m) || m < 10 || m > 180) { kop.textContent = "Vul een duiktijd in van 10 tot 180 minuten."; return null; }
+    const [u0, u1] = deel.value.split("-").map(Number), keuze = waar?.value ?? "";
+    const dagen = dag.value === "" ? D.dagen : [D.dagen[Number(dag.value)]];
+    const plekken = D.plekken.filter((p) => nu - p.o < D.maxOud && (!keuze || p.s === keuze || keuze === `g:${p.g}`));
+    const res = plekken.map((p) => ({ p, w: dagen.flatMap((d) => vensters(p, m, Number(grens.value), Math.max(nu, d + u0 * 36e5), d + u1 * 36e5 - 1)) })).filter((r) => r.w.length);
+    res.sort((a, b) => a.w[0].eerste - b.w[0].eerste || a.p.n.localeCompare(b.p.n, "nl"));
+    const metDag = dag.value === "";
+    if (D.enkel) res[0]?.w.forEach((w) => { const li = maak("li"); li.append(blok(w, m, metDag)); uit.append(li); });
+    else for (const r of res) {
+      const li = maak("li"), a = maak("a", "naam", r.p.n);
+      a.href = `/duiken/${r.p.s}?min=${m}#planner`;
+      li.append(a, ...r.w.map((w) => blok(w, m, metDag))); uit.append(li);
+    }
+    uit.hidden = !res.length;
+    kop.textContent = !res.length ? `Geen periode gevonden waarin de stroming ${m} minuten lang ${grens.value} cm/s of minder blijft. Probeer een kortere duik, een andere dag of een ander dagdeel.`
+      : D.enkel ? `Zo blijft de stroming tijdens je hele duik van ${m} minuten op ${grens.value} cm/s of minder:`
+      : `${res.length} van ${plekken.length} ${plekken.length === 1 ? "duikplek" : "duikplekken"} geschikt voor een duik van ${m} minuten:`;
+    return res.length;
+  };
+  const wijzig = () => {
+    const n = reken();
+    const u = new URL(location.href); u.searchParams.set("min", min.value); history.replaceState(null, "", u);
+    return n;
+  };
+  let timer;
+  const meet = () => { clearTimeout(timer); timer = setTimeout(() => window.umami?.track("duikplanner", { minuten: Number(min.value), pagina: D.enkel ? "duikplek" : "planner" }), 2500); };
+  const start = Number(new URLSearchParams(location.search).get("min"));
+  if (start >= 10 && start <= 180) min.value = String(start);
+  el("dp").hidden = false;
+  el("dp").addEventListener("submit", (e) => e.preventDefault());
+  el("dp").addEventListener("input", () => { wijzig(); meet(); });
+  el("dp").querySelectorAll("[data-d]").forEach((b) => b.addEventListener("click", () => {
+    min.value = String(Math.min(180, Math.max(10, (Number(min.value) || 45) + Number(b.dataset.d)))); wijzig(); meet();
+  }));
+  // Staat er vandaag overdag niets meer open, begin dan bij morgen
+  if (!D.enkel && !reken() && dag.options.length > 1) dag.value = "1";
+  reken();
+  setInterval(reken, 5 * 60e3);
+</script>
+<style is:global>
+  .planner [hidden] { display: none !important; }
+  .planner form { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 14px 16px; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px; }
+  .planner label { display: block; font-weight: 600; font-size: .92rem; margin-bottom: 6px; }
+  .planner select, .planner input { width: 100%; min-height: 48px; padding: 0 12px; font: inherit; color: var(--ink); background: #fff; border: 1px solid #9db4c2; border-radius: 12px; }
+  .planner select:focus, .planner input:focus { outline: 3px solid var(--sun); }
+  .planner .min { display: flex; align-items: center; gap: 6px; }
+  .planner .min input { width: 64px; text-align: center; font-weight: 700; padding: 0 4px; appearance: textfield; -moz-appearance: textfield; }
+  .planner .min input::-webkit-inner-spin-button { display: none; }
+  .planner .min button { width: 44px; min-height: 48px; font: inherit; font-size: 1.3rem; line-height: 1; border: 1px solid #b9d7ea; border-radius: 12px; background: var(--accent-soft); color: var(--accent-dark); cursor: pointer; }
+  .planner .kop { font-weight: 600; margin: 18px 0 10px; }
+  .planner .uit { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+  .planner .uit:not(.enkel) { grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); }
+  .planner .uit li { background: var(--card); border: 1px solid var(--line); border-left: 4px solid #2b8a57; border-radius: 12px; padding: 12px 16px; }
+  .planner .naam { font-weight: 700; }
+  .planner .venster p { margin: 0; }
+  .planner .venster + .venster { border-top: 1px solid var(--line); margin-top: 10px; padding-top: 10px; }
+  .planner .tijd strong { font-size: 1.15rem; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .planner .dag { display: inline-block; min-width: 84px; color: var(--muted); }
+  .planner .detail { color: var(--muted); font-size: .88rem; margin-top: 2px !important; }
+</style>
