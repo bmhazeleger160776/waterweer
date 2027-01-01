@@ -611,9 +611,9 @@
         "km": 1.8
       },
       "temperatuur": {
-        "code": "rilland.bathsespuikanaal.inloop",
-        "naam": "Rilland, Bathse Spuikanaal, inloop",
-        "km": 1.1
+        "code": "marollegat",
+        "naam": "Marollegat",
+        "km": 1.8
       },
       "waterstand": {
         "code": "marollegat",
@@ -906,9 +906,9 @@
         "km": 8.1
       },
       "temperatuur": {
-        "code": "bommenede",
-        "naam": "Bommenede",
-        "km": 10.8
+        "code": "oosterschelde.4",
+        "naam": "Oosterschelde, 4",
+        "km": 15.5
       },
       "waterstand": {
         "code": "stavenisse",
@@ -1997,9 +1997,9 @@
         "km": 4.9
       },
       "temperatuur": {
-        "code": "kamperland.schotsman",
-        "naam": "Kamperland, Schotsman",
-        "km": 4
+        "code": "oosterschelde.4",
+        "naam": "Oosterschelde, 4",
+        "km": 8.9
       },
       "waterstand": {
         "code": "oosterschelde.roompotsluis.binnen",
@@ -2101,9 +2101,9 @@
         "km": 3.5
       },
       "temperatuur": {
-        "code": "bommenede",
-        "naam": "Bommenede",
-        "km": 11.8
+        "code": "sintphilipsland.slaak.zuid",
+        "naam": "Sint Philipsland Slaak zuid",
+        "km": 4.2
       }
     },
     "intro": "Bruinisse ligt in het oosten van Schouwen-Duiveland, tussen de Oosterschelde en het Grevelingenmeer. Het dorp is bekend om de watersport en de mosselcultuur. Het getij komt van het meetpunt bij de Krammersluizen, vlak bij het dorp.",
@@ -2120,26 +2120,26 @@
     "type": "oosterschelde",
     "regio": "Zeeland",
     "regioSlug": "zeeland",
-    "lat": 51.605,
-    "lon": 3.965,
+    "lat": 51.629,
+    "lon": 3.914,
     "rws": {
       "getij": {
         "code": "stavenisse",
         "naam": "Stavenisse",
-        "km": 2.8
+        "km": 7.1
       },
       "waterstand": {
         "code": "stavenisse",
         "naam": "Stavenisse",
-        "km": 2.8
+        "km": 7.1
       },
       "temperatuur": {
-        "code": "bommenede",
-        "naam": "Bommenede",
-        "km": 14.9
+        "code": "oosterschelde.4",
+        "naam": "Oosterschelde, 4",
+        "km": 15.5
       }
     },
-    "intro": "De Zeelandbrug verbindt Schouwen-Duiveland met Noord-Beveland en is met ruim 5 kilometer de langste brug van Nederland. Onder de brug stroomt het water bij elk getij met kracht door. Duikers en vissers letten daarom op de kentering: het korte moment rond hoog- en laagwater waarop de stroming stilvalt.",
+    "intro": "De Zeelandbrug verbindt Schouwen-Duiveland met Noord-Beveland en is met ruim 5 kilometer de langste brug van Nederland. Onder de brug stroomt het water bij elk getij met kracht door. Duikers en vissers letten daarom op de kentering: het korte moment waarop de stroming omdraait en bijna stilvalt. Dat valt niet precies samen met hoog- of laagwater.",
     "dichtbij": [
       "stavenisse",
       "zierikzee",

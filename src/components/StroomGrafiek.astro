@@ -1,0 +1,46 @@
+---
+// Stroomsnelheid voor de komende 24 uur, met de grens van 20 cm/s en de kenteringen.
+import { tijd } from "../lib/format.js";
+import { GRENS } from "../lib/kentering.js";
+const { stroming, kenteringen, nu, naam } = Astro.props;
+const UUR = new Intl.DateTimeFormat("nl-NL", { timeZone: "Europe/Amsterdam", hour: "numeric" });
+const s0 = Date.parse(stroming.start);
+const t0 = nu - 2 * 3600e3, t1 = nu + 24 * 3600e3;
+const punten = stroming.v.map((v, i) => ({ t: s0 + i * 600e3, v })).filter((p) => p.v !== null && p.t >= t0 && p.t <= t1);
+const W = 520, H = 250, L = 38, R = 10, T = 26, B = 30;
+const vmax = Math.max(40, Math.ceil((Math.max(...punten.map((p) => p.v)) + 5) / 20) * 20);
+const X = (t) => L + ((t - t0) / (t1 - t0)) * (W - L - R);
+const Y = (v) => T + (1 - v / vmax) * (H - T - B);
+const lijn = punten.map((p, i) => `${i ? "L" : "M"}${X(p.t).toFixed(1)} ${Y(p.v).toFixed(1)}`).join(" ");
+const ticks = []; for (let v = 0; v <= vmax; v += vmax > 80 ? 40 : 20) ticks.push(v);
+const uren = [];
+for (let t = Math.ceil(t0 / 3600e3) * 3600e3; t < t1; t += 3600e3) { const u = Number(UUR.format(t).replace(/\D/g, "")); if (u % 4 === 0) uren.push({ t, u }); }
+const ken = kenteringen.filter((k) => { const t = Date.parse(k.t); return t > t0 + 1800e3 && t < t1 - 1800e3; });
+---
+<figure class="stroom">
+  <svg viewBox={`0 0 ${W} ${H}`} role="img" aria-label={`Verwachte stroomsnelheid bij ${naam} voor de komende 24 uur. Kenteringen: ${ken.map((k) => tijd(k.t)).join(", ")}.`}>
+    <rect x={L} width={W - L - R} y={Y(GRENS)} height={Y(0) - Y(GRENS)} class="rustig" />
+    {ticks.map((v) => <g><line x1={L} x2={W - R} y1={Y(v)} y2={Y(v)} class="grid" /><text x={L - 6} y={Y(v) + 4} text-anchor="end" class="as">{v}</text></g>)}
+    {uren.map((h) => <text x={X(h.t)} y={H - B + 18} text-anchor="middle" class="as">{h.u}:00</text>)}
+    <line x1={L} x2={W - R} y1={Y(GRENS)} y2={Y(GRENS)} class="grens" />
+    <path d={lijn} class="lijn" />
+    <line x1={X(nu)} x2={X(nu)} y1={T - 8} y2={H - B} class="nu" data-nulijn data-t0={t0} data-t1={t1} data-l={L} data-b={W - L - R} />
+    {ken.map((k) => <g><line x1={X(Date.parse(k.t))} x2={X(Date.parse(k.t))} y1={T - 4} y2={Y(k.v)} class="klijn" /><circle cx={X(Date.parse(k.t))} cy={Y(k.v)} r="4.5" class="punt" /><text x={X(Date.parse(k.t))} y={T - 9} text-anchor="middle" class="label">{tijd(k.t)}</text></g>)}
+  </svg>
+  <figcaption class="muted">Verwachte stroomsnelheid in cm/s, komende 24 uur. In de groene strook is de stroming {GRENS} cm/s of minder. De punten zijn de kenteringen.</figcaption>
+</figure>
+<style>
+  .stroom { margin: 0; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 12px; }
+  svg { width: 100%; height: auto; display: block; }
+  .rustig { fill: #dff3e6; }
+  .grid { stroke: var(--line); }
+  .grens { stroke: #2b8a57; stroke-dasharray: 5 4; }
+  .lijn { fill: none; stroke: var(--accent); stroke-width: 2.5; stroke-linejoin: round; }
+  .klijn { stroke: #9db4c2; stroke-dasharray: 2 3; }
+  .nu { stroke: var(--ink); stroke-width: 1.5; }
+  .punt { fill: #1f7a49; stroke: #fff; stroke-width: 1.5; }
+  .as { fill: var(--muted); font-size: 12px; }
+  .label { fill: var(--ink); font-size: 13px; font-weight: 600; }
+  @media (max-width: 560px) { .as { font-size: 16px; } .label { font-size: 18px; } }
+  figcaption { font-size: .85rem; margin-top: 6px; }
+</style>

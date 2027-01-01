@@ -2567,84 +2567,69 @@
       {
         "code": "keeten",
         "naam": "Keeten",
-        "km": 0.2
-      },
-      {
-        "code": "stavenisse.keeten",
-        "naam": "Stavenisse, keeten",
-        "km": 3.5
+        "km": 4.3
       },
       {
         "code": "roggenplaat",
         "naam": "Roggenplaat",
-        "km": 11.5
+        "km": 7.5
       },
       {
-        "code": "hansweert.2",
-        "naam": "Hansweert, punt 02",
-        "km": 17.7
-      },
-      {
-        "code": "hansweert",
-        "naam": "Hansweert",
-        "km": 17.9
-      },
-      {
-        "code": "oosterscheldekering.schaar",
-        "naam": "Oosterscheldekering buiten, Schaar",
-        "km": 18.1
+        "code": "stavenisse.keeten",
+        "naam": "Stavenisse, keeten",
+        "km": 7.7
       },
       {
         "code": "oosterscheldekering.hammen",
         "naam": "Oosterscheldekering buiten, Hammen",
-        "km": 18.2
+        "km": 14
+      },
+      {
+        "code": "oosterscheldekering.schaar",
+        "naam": "Oosterscheldekering buiten, Schaar",
+        "km": 14.1
       },
       {
         "code": "oosterschelde.4",
         "naam": "Oosterschelde, 4",
-        "km": 19.6
-      }
-    ],
-    "wind": [
-      {
-        "code": "stavenisse",
-        "naam": "Stavenisse",
-        "km": 2.8
+        "km": 15.5
       },
       {
-        "code": "zierikzee.zeelandbrug",
-        "naam": "Zierikzee Zeelandbrug",
-        "km": 4.2
-      },
-      {
-        "code": "kats.zandkreeksluis.buiten",
-        "naam": "Kats Zandkreeksluis buiten",
-        "km": 10
-      },
-      {
-        "code": "wilhelminadorp",
-        "naam": "Wilhelminadorp",
-        "km": 10.4
-      },
-      {
-        "code": "bruinisse.grevelingensluis",
-        "naam": "Bruinisse Grevelingensluis",
-        "km": 11.3
+        "code": "hansweert.2",
+        "naam": "Hansweert, punt 02",
+        "km": 21.1
       },
       {
         "code": "hansweert",
         "naam": "Hansweert",
-        "km": 17.9
+        "km": 21.2
+      }
+    ],
+    "wind": [
+      {
+        "code": "zierikzee.zeelandbrug",
+        "naam": "Zierikzee Zeelandbrug",
+        "km": 0.3
       },
       {
-        "code": "tholen.bergsediepsluis",
-        "naam": "Tholen Bergsediepsluis",
-        "km": 17.9
+        "code": "kats.zandkreeksluis.buiten",
+        "naam": "Kats Zandkreeksluis buiten",
+        "km": 10.2
+      },
+      {
+        "code": "wilhelminadorp",
+        "naam": "Wilhelminadorp",
+        "km": 11.7
+      },
+      {
+        "code": "bruinisse.grevelingensluis",
+        "naam": "Bruinisse Grevelingensluis",
+        "km": 13.2
       },
       {
         "code": "oosterschelde.4",
         "naam": "Oosterschelde, 4",
-        "km": 19.6
+        "km": 15.5
       }
     ]
   },

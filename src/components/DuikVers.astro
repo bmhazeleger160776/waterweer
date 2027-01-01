@@ -1,0 +1,34 @@
+---
+// Houdt de duikpagina's eerlijk als iemand ze later (of uit de cache) bekijkt:
+// voorbije kenteringen verdwijnen, en bij een te oude verwachting verdwijnen alle tijden.
+import { MAX_OUD } from "../lib/kentering.js";
+const { opgehaald } = Astro.props;
+---
+<p class="verouderd" id="verouderd" hidden><strong>Deze verwachting is verouderd.</strong> Daarom staan er nu geen tijden. Ververs de pagina of kijk op <a href="https://duikspotter.nl/getijden-kaart/">de getijdenkaart van de NOB</a>.</p>
+<script is:inline define:vars={{ opgehaald, MAX_OUD }}>
+  (() => {
+    const werkBij = () => {
+      const nu = Date.now();
+      if (opgehaald && nu - Date.parse(opgehaald) > MAX_OUD) {
+        document.querySelectorAll("[data-tijden]").forEach((e) => (e.hidden = true));
+        document.getElementById("verouderd").hidden = false;
+        return;
+      }
+      document.querySelectorAll("[data-lijst]").forEach((lijst) => {
+        let n = 0;
+        const max = Number(lijst.dataset.lijst) || 99;
+        lijst.querySelectorAll("[data-tot]").forEach((e) => { e.hidden = Date.parse(e.dataset.tot) <= nu || ++n > max; });
+      });
+      const lijn = document.querySelector("[data-nulijn]");
+      if (lijn) {
+        const d = lijn.dataset, x = +d.l + ((nu - d.t0) / (d.t1 - d.t0)) * d.b;
+        if (nu <= d.t1) { lijn.setAttribute("x1", x); lijn.setAttribute("x2", x); }
+      }
+    };
+    const start = () => { werkBij(); setInterval(werkBij, 60e3); document.addEventListener("visibilitychange", werkBij); };
+    document.readyState === "loading" ? document.addEventListener("DOMContentLoaded", start) : start();
+  })();
+</script>
+<style>
+  .verouderd { background: var(--warn-soft); color: var(--warn); border: 1px solid #f0d49c; border-radius: var(--radius); padding: 14px 16px; }
+</style>

@@ -6,6 +6,7 @@ import GetijGrafiek from "../../components/GetijGrafiek.astro";
 import { jarenVoor } from "../../lib/jaar.js";
 import { plaatsCijfers } from "../../lib/getijstats.js";
 import { beaufort, richting, richtingKort, golfMeter, golfOordeel } from "../../lib/weer.js";
+import { duikplekken } from "../../lib/kentering.js";
 import { tijd, dag, dagKort, datumKey, meter, graden, metTijd } from "../../lib/format.js";
 
 export function getStaticPaths() {
@@ -134,6 +135,7 @@ const jsonLd = [
 ];
 const jaartabellen = jarenVoor(loc.rws.getij.code);
 const agendaUrl = `waterweer.nl/agenda/${loc.slug}.ics`;
+const duiken = duikplekken().filter((p) => p.plaats === loc.slug);
 const naamVan = (slug) => alle.find((l) => l.slug === slug)?.naam ?? slug;
 ---
 <Base title={titel} description={omschrijving} canonical={`/getijden/${loc.slug}`} jsonLd={jsonLd}>
@@ -241,6 +243,14 @@ const naamVan = (slug) => alle.find((l) => l.slug === slug)?.naam ?? slug;
   )}
 
   {loc.intro && <><h2>Over het water bij {loc.naam}</h2><p>{loc.intro}</p></>}
+
+  {duiken.length > 0 && (
+    <>
+      <h2>Duiken bij {loc.naam}: kentering en stroming</h2>
+      <p>De kentering valt niet precies samen met hoog- of laagwater. Bekijk per duikplek wanneer de stroming omdraait en hoe lang het rustig blijft.</p>
+      <ul class="buren">{duiken.map((p) => <li><a href={`/duiken/${p.slug}`}>{p.naam}</a></li>)}</ul>
+    </>
+  )}
 
   {temp && (
     <>

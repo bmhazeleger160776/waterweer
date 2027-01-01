@@ -1,0 +1,108 @@
+---
+import Base from "../../layouts/Base.astro";
+import DuikVers from "../../components/DuikVers.astro";
+import StroomGrafiek from "../../components/StroomGrafiek.astro";
+import { duikplekken, GEBIEDEN, GRENS, duur } from "../../lib/kentering.js";
+import { beaufort, richting, golfMeter } from "../../lib/weer.js";
+import { tijd, dagKort, datumKey, meter, graden, metTijd } from "../../lib/format.js";
+
+export function getStaticPaths() {
+  return duikplekken().map((p) => ({ params: { slug: p.slug }, props: { p } }));
+}
+const { p } = Astro.props;
+const nu = Date.now();
+const vandaag = datumKey(nu);
+const kort = (t) => (datumKey(t) === vandaag ? "vandaag" : dagKort(t));
+const gebied = GEBIEDEN.find((g) => g.id === p.gebied);
+const buren = duikplekken().filter((x) => x.id !== p.id)
+  .map((x) => ({ ...x, d: Math.hypot((x.lat - p.lat) * 111, (x.lon - p.lon) * 69) })).sort((a, b) => a.d - b.d).slice(0, 5);
+const ken = p.kenteringen;
+const vers = (m, uren = 6) => m && nu - Date.parse(m.t) < uren * 3600e3;
+const { golf, wind } = p.meting, temp = p.temperatuur;
+const ext = (p.meting.getij?.extremen ?? []).filter((e) => Date.parse(e.t) > nu);
+const hw = ext.find((e) => e.soort === "HW"), lw = ext.find((e) => e.soort === "LW");
+const verschil = (k) => {
+  if (!k.getij) return null;
+  const m = Math.round((Date.parse(k.t) - Date.parse(k.getij.t)) / 60e3), n = k.getij.soort === "HW" ? "hoogwater" : "laagwater";
+  return Math.abs(m) < 10 ? `rond ${n} (${tijd(k.getij.t)})` : `${duur(Math.abs(m))} ${m < 0 ? "voor" : "na"} ${n} (${tijd(k.getij.t)})`;
+};
+const periode = (k) => !k.van ? `kort: in de verwachting niet onder ${GRENS} cm/s`
+  : k.minuten > 240 ? "stroming blijft lang zwak"
+  : `${k.open ? "ongeveer " : ""}${tijd(k.van)} – ${tijd(k.tot)}`;
+const altijdRustig = p.stroming && p.max <= GRENS;
+const jsonLd = [{ "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [
+  { "@type": "ListItem", position: 1, name: "Home", item: `${Astro.site}` },
+  { "@type": "ListItem", position: 2, name: "Duiken", item: `${Astro.site}duiken/` },
+  { "@type": "ListItem", position: 3, name: p.naam, item: `${Astro.site}duiken/${p.slug}` },
+] }];
+---
+<Base title={`Kentering ${p.naam}: stroming voor duikers vandaag en morgen`} description={`Wanneer is de kentering bij duikplek ${p.naam}? Verwachte stroming, rustige periodes, wind, golven en watertemperatuur voor duikers, met data van Rijkswaterstaat.`} canonical={`/duiken/${p.slug}`} jsonLd={jsonLd}>
+  <nav class="kruimel muted"><a href="/">Home</a> › <a href="/duiken/">Duiken</a> › {p.naam}</nav>
+  <h1>Kentering {p.naam}</h1>
+  <p class="muted klein">Duikplek{p.nr ? ` ${p.nr}` : ""} · {gebied.naam}{p.stroming && <span data-tijden> · opgehaald {metTijd(p.opgehaald)}</span>}</p>
+  <DuikVers opgehaald={p.stroming ? p.opgehaald : null} />
+
+  {!p.stroming && <p class="let">De stromingsverwachting voor {p.naam} is nu niet beschikbaar. Kijk op <a href="https://duikspotter.nl/getijden-kaart/">de getijdenkaart van de NOB</a>.</p>}
+
+  {p.stroming && (
+    <div data-tijden>
+      <section class="hero" data-lijst="1" aria-label="Eerstvolgende kentering">
+        {ken.slice(0, 5).map((k, i) => (
+          <div data-tot={k.einde} hidden={i > 0}>
+            <p class="hl">Kentering {kort(k.t)}</p>
+            <p class="hg">{tijd(k.t)}</p>
+            <p>{k.van && k.minuten <= 240 ? <>Rustig van <strong>{tijd(k.van)}</strong> tot <strong>{tijd(k.tot)}</strong> ({duur(k.minuten)})</> : k.van ? "De stroming blijft hier lang zwak" : <>De stroming komt in de verwachting niet onder {GRENS} cm/s</>}</p>
+            {verschil(k) && <p class="hs">{verschil(k)}</p>}
+          </div>
+        ))}
+      </section>
+      <p class="let"><strong>Modelverwachting, geen meting.</strong> Controleer de stroming altijd zelf aan de waterkant. Rustig betekent: {GRENS} cm/s of minder, de bovengrens die de <a href="https://onderwatersport.org/voor-duikers/getijdentabel-en-check-de-stek/">NOB</a> adviseert.</p>
+
+      <h2>Stroming komende 24 uur</h2>
+      <StroomGrafiek stroming={p.stroming} kenteringen={ken} nu={nu} naam={p.naam} />
+      {altijdRustig && <p>Op deze plek blijft de stroming in de hele verwachting onder {GRENS} cm/s. De kentering is hier minder bepalend dan op andere plekken.</p>}
+
+      <h2>Alle kenteringen tot {metTijd(p.eind)}</h2>
+      <div class="tabelwrap"><table>
+        <thead><tr><th>Kentering</th><th>Rustige periode</th><th class="breed">Ten opzichte van het getij</th></tr></thead>
+        <tbody data-lijst="99">
+          {ken.map((k) => <tr data-tot={k.einde}><td><strong>{tijd(k.t)}</strong> <span class="muted">{dagKort(k.t)}</span></td><td>{periode(k)}{k.van && k.minuten <= 240 && <span class="muted dd">{duur(k.minuten)}</span>}</td><td class="breed">{verschil(k) ?? "–"}</td></tr>)}
+        </tbody>
+      </table></div>
+      <p class="muted klein">Berekend per 10 minuten. Het getij is de astronomische voorspelling voor <a href={`/getijden/${p.plaats}`}>{p.meting.slug ? p.plaats.split("-").map((w) => w[0].toUpperCase() + w.slice(1)).join(" ") : "de dichtstbijzijnde plaats"}</a>.</p>
+    </div>
+  )}
+
+  <h2>Weer en water in de buurt</h2>
+  <dl class="weer">
+    {vers(wind) && <div><dt>Wind</dt><dd>{beaufort(wind.snelheid)} Bft{typeof wind.richting === "number" && <small> uit het {richting(wind.richting)}en</small>}</dd><p>{tijd(wind.t)}, {wind.meetpuntNaam}</p></div>}
+    {vers(golf) && <div><dt>Golfhoogte</dt><dd>{golfMeter(golf.v)}</dd><p>{tijd(golf.t)}, {golf.meetpuntNaam}</p></div>}
+    {vers(temp, 24) && <div><dt>Watertemperatuur</dt><dd>{graden(temp.v)}</dd><p>{metTijd(temp.t)}, {temp.meetpuntNaam}</p></div>}
+    {(hw || lw) && <div><dt>Getij</dt><dd class="getij">{[hw && ["Hoogwater", hw], lw && ["Laagwater", lw]].filter(Boolean).sort((a, b) => a[1].t.localeCompare(b[1].t)).map(([n, e]) => <span>{n} {tijd(e.t)}</span>)}</dd><p><a href={`/getijden/${p.plaats}`}>Hele getijtabel</a></p></div>}
+  </dl>
+  <p class="muted klein">Metingen van Rijkswaterstaat bij het genoemde meetpunt, niet op de duikplek zelf. Over het zicht onder water is geen actuele data beschikbaar.</p>
+
+  <h2>Duikplekken in de buurt</h2>
+  <ul class="chips">{buren.map((b) => <li><a href={`/duiken/${b.slug}`}>{b.naam}</a></li>)}<li><a href="/duiken/">Alle duikplekken</a></li></ul>
+  <p class="klein muted">Meer weten? Lees <a href="/uitleg/kentering">wat de kentering is</a> en waarom die niet samenvalt met hoog- of laagwater.</p>
+</Base>
+<style>
+  [hidden] { display: none !important; }
+  .let { background: var(--accent-soft); border-radius: 12px; padding: 12px 16px; }
+  .hero { background: var(--accent); color: #fff; border-radius: 20px; padding: 20px; }
+  .hero p { margin: 0; }
+  .hl, .hs { color: var(--on-accent); }
+  .hero .hg { font-family: var(--kop); font-weight: 700; font-size: clamp(2.8rem, 12vw, 3.6rem); line-height: 1; margin: 6px 0 10px; font-variant-numeric: tabular-nums; }
+  .hero .hs { font-size: .9rem; margin-top: 4px; }
+  td strong { font-size: 1.05rem; }
+  .dd { display: block; font-size: .85rem; }
+  @media (max-width: 560px) { .breed { display: none; } }
+  .weer { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; margin: 0; }
+  .weer div { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 14px 16px; }
+  .weer dt { color: var(--muted); font-size: .85rem; }
+  .weer dd { margin: 4px 0; font-size: 1.35rem; font-weight: 700; line-height: 1.25; }
+  .weer dd small { font-size: .85rem; font-weight: 500; }
+  .weer .getij { font-size: 1rem; font-weight: 600; }
+  .weer .getij span { display: block; }
+  .weer p { margin: 0; font-size: .82rem; color: var(--muted); }
+</style>

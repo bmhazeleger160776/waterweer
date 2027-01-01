@@ -1,0 +1,83 @@
+---
+import Base from "../../layouts/Base.astro";
+import DuikVers from "../../components/DuikVers.astro";
+import { duikplekken, GEBIEDEN, GRENS, duur } from "../../lib/kentering.js";
+import { tijd, dagKort, datumKey, metTijd } from "../../lib/format.js";
+const nu = Date.now();
+const plekken = duikplekken();
+const vandaag = datumKey(nu);
+const metData = plekken.filter((p) => p.stroming);
+const opgehaald = metData.map((p) => p.opgehaald).sort()[0] ?? null;
+const eind = metData.map((p) => p.eind).sort()[0] ?? null;
+const faq = [
+  { v: "Wat is de kentering bij duiken?", a: "De kentering is het moment waarop de getijstroom omdraait. Rond dat moment staat er bijna geen stroming. In de Oosterschelde plannen duikers hun duik daaromheen." },
+  { v: "Is de kentering hetzelfde als hoog- of laagwater?", a: "Nee. De kentering kan op een duikplek ruim een uur eerder of later vallen dan het hoog- of laagwater in de getijtabel. Gebruik daarom de stroming per plek en niet alleen een getijtabel." },
+  { v: "Hoeveel stroming is te veel om te duiken?", a: `De Nederlandse Onderwatersport Bond adviseert ${GRENS} cm per seconde als bovengrens voor je duik. Rond 30 cm per seconde ligt volgens de bond het maximum voor een fitte duiker.` },
+  { v: "Hoe ver vooruit kun je de kentering zien?", a: "Ongeveer twee dagen. De verwachting houdt rekening met het weer en wordt daarom regelmatig opnieuw berekend. Kijk altijd nog een keer vlak voor vertrek." },
+];
+const jsonLd = [
+  { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [
+    { "@type": "ListItem", position: 1, name: "Home", item: `${Astro.site}` },
+    { "@type": "ListItem", position: 2, name: "Duiken", item: `${Astro.site}duiken/` },
+  ] },
+  { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: faq.map((f) => ({ "@type": "Question", name: f.v, acceptedAnswer: { "@type": "Answer", text: f.a } })) },
+];
+---
+<Base title="Kentering Oosterschelde: stroming per duikplek vandaag en morgen" description={`Wanneer is de kentering in de Oosterschelde? Verwachte stroming en rustige periodes voor ${plekken.length} duikplekken in Zeeland, waaronder Zeelandbrug, Burghsluis en Wemeldinge.`} canonical="/duiken/" jsonLd={jsonLd}>
+  <nav class="kruimel muted"><a href="/">Home</a> › Duiken</nav>
+  <h1>Kentering per duikplek in de Oosterschelde</h1>
+  <p>Zie per duikplek wanneer de stroming omdraait en hoe lang het daaromheen rustig blijft. Rustig betekent hier: een verwachte stroming van {GRENS} cm per seconde of minder.</p>
+  {opgehaald && <p class="muted klein" data-tijden>Opgehaald {metTijd(opgehaald)} · verwachting tot {metTijd(eind)} · bron: stromingsmodel van Rijkswaterstaat</p>}
+  <p class="let"><strong>Dit is een modelverwachting, geen meting.</strong> Wind en luchtdruk kunnen de kentering verschuiven. Controleer de stroming altijd zelf aan de waterkant en volg de regels van je duikvereniging of duikcentrum.</p>
+  <DuikVers opgehaald={opgehaald} />
+
+  {metData.length === 0 && <p class="let">De stromingsverwachting is nu niet beschikbaar. Kijk op <a href="https://duikspotter.nl/getijden-kaart/">de getijdenkaart van de NOB</a>.</p>}
+
+  {GEBIEDEN.map((g) => {
+    const lijst = plekken.filter((p) => p.gebied === g.id).sort((a, b) => a.naam.localeCompare(b.naam, "nl"));
+    return (
+      <>
+        <h2 id={g.id}>{g.naam}</h2>
+        <ul class="plekken">
+          {lijst.map((p) => (
+            <li><a href={`/duiken/${p.slug}`}>
+              <strong>{p.naam}</strong>
+              {p.stroming ? (
+                <span class="tijden" data-tijden data-lijst="2">
+                  {p.kenteringen.slice(0, 5).map((k, i) => (
+                    <span class="k" data-tot={k.einde} hidden={i > 1}>
+                      <b>{tijd(k.t)}</b>{datumKey(k.t) !== vandaag && <small> {dagKort(k.t).split(" ")[0]}</small>}
+                      <small class="d">{k.van ? (k.minuten > 240 ? "lang rustig" : `${duur(k.minuten)} rustig`) : "kort"}</small>
+                    </span>
+                  ))}
+                </span>
+              ) : <span class="muted klein">Nu geen verwachting</span>}
+            </a></li>
+          ))}
+        </ul>
+      </>
+    );
+  })}
+
+  <h2>Zo lees je de tijden</h2>
+  <p>De grote tijd is de kentering: het moment waarop de stroming het zwakst is en daarna de andere kant op gaat. Daarachter staat hoe lang de stroming rond dat moment rustig blijft. Op de pagina van een duikplek zie je begin en eind van die periode, de stroomgrafiek, wind, golven en watertemperatuur.</p>
+  <p>De tijden zijn berekend per 10 minuten, dus reken niet op de minuut. Meer achtergrond lees je in de <a href="/uitleg/kentering">uitleg over de kentering</a> en in de <a href="https://onderwatersport.org/voor-duikers/getijdentabel-en-check-de-stek/">getijdenplanning van de Nederlandse Onderwatersport Bond</a>.</p>
+
+  <h2>Veelgestelde vragen</h2>
+  {faq.map((f) => <details><summary>{f.v}</summary><p>{f.a}</p></details>)}
+</Base>
+<style>
+  [hidden] { display: none !important; }
+  .let { background: var(--accent-soft); border-radius: 12px; padding: 12px 16px; }
+  .plekken { list-style: none; margin: 0; padding: 0; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
+  .plekken li + li { border-top: 1px solid var(--line); }
+  .plekken a { display: flex; align-items: center; justify-content: space-between; gap: 6px 16px; padding: 12px 16px; text-decoration: none; color: var(--ink); }
+  .plekken a:hover { background: var(--accent-soft); }
+  .plekken strong { font-weight: 600; }
+  .tijden { display: flex; gap: 16px; font-variant-numeric: tabular-nums; }
+  .k { width: 128px; }
+  .k b { font-size: 1.1rem; }
+  .k small { color: var(--muted); font-size: .82rem; }
+  .k .d { display: block; }
+  @media (max-width: 560px) { .plekken a { flex-direction: column; align-items: flex-start; } .k { width: 136px; } }
+</style>
