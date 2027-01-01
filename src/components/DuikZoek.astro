@@ -1,0 +1,86 @@
+---
+// Zoekveld op /duiken: zoekt op naam of nummer van een duikplek, en op plaats (dichtstbijzijnde duikplekken).
+import fs from "node:fs";
+import path from "node:path";
+const { plekken } = Astro.props;
+const zeeland = JSON.parse(fs.readFileSync(path.join(process.cwd(), "data/locaties.json"), "utf8"))
+  .filter((l) => l.regioSlug === "zeeland" && l.rws?.getij).map((l) => [l.naam, l.lat, l.lon]);
+// Plaatsen zonder eigen getijdenpagina waar duikers wel op zoeken (ligging bij benadering)
+const extra = [
+  ["Goes", 51.504, 3.888], ["Kats", 51.57, 3.893], ["Kattendijke", 51.524, 3.958], ["Kapelle", 51.487, 3.957],
+  ["Kortgene", 51.557, 3.801], ["Wissenkerke", 51.585, 3.748], ["Middelburg", 51.498, 3.61], ["Scherpenisse", 51.546, 4.105],
+  ["Gorishoek", 51.527, 4.08], ["Sint-Maartensdijk", 51.548, 4.077], ["Serooskerke (Schouwen)", 51.7, 3.81], ["Brouwershaven", 51.727, 3.911],
+];
+const plaatsen = [...zeeland, ...extra.filter((e) => !zeeland.some((z) => z[0] === e[0]))].sort((a, b) => a[0].localeCompare(b[0], "nl"));
+const punten = plekken.map((p) => ({ s: p.slug, n: p.naam, nr: p.nr, lat: p.lat, lon: p.lon }));
+const opties = [...new Set([...plaatsen.map((p) => p[0]), ...plekken.map((p) => p.naam)])].sort((a, b) => a.localeCompare(b, "nl"));
+---
+<form class="dz" id="dz" role="search" hidden>
+  <label for="dzq">Zoek op plaats of duikplek</label>
+  <div class="rij">
+    <input id="dzq" name="q" type="search" list="dzl" placeholder="Bijv. Zierikzee of Zeelandbrug" autocomplete="off" />
+    <button type="button" id="dzwis" hidden>Wissen</button>
+  </div>
+  <datalist id="dzl">{opties.map((o) => <option value={o} />)}</datalist>
+</form>
+<section id="dzuit" hidden>
+  <h2 id="dzkop" aria-live="polite"></h2>
+  <ul class="plekken" id="dzlijst"></ul>
+  <p class="muted klein" id="dzuitleg"></p>
+</section>
+<script is:inline define:vars={{ plaatsen, punten }}>
+  document.addEventListener("DOMContentLoaded", () => {
+    const el = (id) => document.getElementById(id);
+    const veld = el("dzq"), uit = el("dzuit"), lijst = el("dzlijst"), alles = el("alleplekken");
+    const norm = (s) => s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f’'`]/g, "").replace(/[^a-z0-9/]+/g, " ").replace(/\bst\b/g, "sint").trim();
+    const km = (p, [, lat, lon]) => Math.hypot((p.lat - lat) * 111.2, (p.lon - lon) * 69.1);
+    const zoek = () => {
+      const q = norm(veld.value);
+      el("dzwis").hidden = !veld.value;
+      uit.hidden = !q; alles.hidden = !!q;
+      if (!q) return 0;
+      const opNaam = punten.filter((p) => norm(p.n).includes(q) || (p.nr && p.nr.toLowerCase().split("/").includes(q)));
+      const kandidaten = q.length < 3 ? [] : plaatsen.filter((x) => norm(x[0]).startsWith(q));
+      const plaats = plaatsen.find((x) => norm(x[0]) === q) || (kandidaten.length === 1 ? kandidaten[0] : null);
+      let res = opNaam.map((p) => ({ p }));
+      if (plaats) {
+        const dichtbij = punten.map((p) => ({ p, d: km(p, plaats) })).sort((a, b) => a.d - b.d);
+        res = dichtbij.filter((r, i) => i < 8 || opNaam.includes(r.p));
+      }
+      lijst.replaceChildren(...res.map(({ p, d }) => {
+        const li = alles.querySelector(`a[href="/duiken/${p.s}"]`).closest("li").cloneNode(true);
+        if (d !== undefined) {
+          const s = document.createElement("span");
+          s.className = "muted klein"; s.textContent = d < 1 ? "minder dan 1 km" : `${Math.round(d)} km`;
+          li.querySelector(".naam").append(s);
+        }
+        return li;
+      }));
+      lijst.hidden = !res.length;
+      el("dzkop").textContent = plaats ? `Duikplekken bij ${plaats[0]}` : res.length ? `${res.length} ${res.length === 1 ? "duikplek" : "duikplekken"} gevonden` : "Geen duikplek gevonden";
+      el("dzuitleg").textContent = plaats ? "Gesorteerd op afstand, hemelsbreed en bij benadering." : res.length ? "" : "Controleer de spelling of zoek op een plaats in de buurt van de Oosterschelde.";
+      return res.length;
+    };
+    veld.addEventListener("input", () => {
+      zoek();
+      const u = new URL(location.href);
+      veld.value.trim() ? u.searchParams.set("q", veld.value.trim()) : u.searchParams.delete("q");
+      history.replaceState(null, "", u);
+    });
+    veld.addEventListener("change", () => { const q = veld.value.trim(); if (q) window.umami?.track("duiken-zoeken", { zoekterm: q.toLowerCase().slice(0, 50), gevonden: zoek() ? "ja" : "nee" }); });
+    el("dzwis").addEventListener("click", () => { veld.value = ""; veld.dispatchEvent(new Event("input")); veld.focus(); });
+    el("dz").addEventListener("submit", (e) => { e.preventDefault(); veld.blur(); });
+    el("dz").hidden = false;
+    veld.value = new URLSearchParams(location.search).get("q") || "";
+    zoek();
+  });
+</script>
+<style>
+  .dz { margin: 20px 0 0; }
+  .dz label { display: block; font-weight: 600; margin-bottom: 6px; }
+  .rij { display: flex; gap: 8px; max-width: 520px; }
+  .rij input { flex: 1; min-width: 0; min-height: 48px; padding: 0 14px; font: inherit; color: var(--ink); background: var(--card); border: 1px solid #9db4c2; border-radius: 12px; }
+  .rij input:focus { outline: 3px solid var(--sun); border-color: var(--accent); }
+  .rij button { min-height: 48px; padding: 0 16px; font: inherit; font-weight: 600; border: 1px solid #b9d7ea; border-radius: 12px; background: #fff; color: var(--accent); cursor: pointer; }
+  #dzuit h2 { margin-top: 28px; }
+</style>

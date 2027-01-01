@@ -1,6 +1,7 @@
 ---
 import Base from "../../layouts/Base.astro";
 import DuikVers from "../../components/DuikVers.astro";
+import DuikZoek from "../../components/DuikZoek.astro";
 import { duikplekken, GEBIEDEN, GRENS, duur } from "../../lib/kentering.js";
 import { tijd, dagKort, datumKey, metTijd } from "../../lib/format.js";
 const nu = Date.now();
@@ -33,6 +34,9 @@ const jsonLd = [
 
   {metData.length === 0 && <p class="let">De stromingsverwachting is nu niet beschikbaar. Kijk op <a href="https://duikspotter.nl/getijden-kaart/">de getijdenkaart van de NOB</a>.</p>}
 
+  <DuikZoek plekken={plekken} />
+
+  <div id="alleplekken">
   {GEBIEDEN.map((g) => {
     const lijst = plekken.filter((p) => p.gebied === g.id).sort((a, b) => a.naam.localeCompare(b.naam, "nl"));
     return (
@@ -41,7 +45,7 @@ const jsonLd = [
         <ul class="plekken">
           {lijst.map((p) => (
             <li><a href={`/duiken/${p.slug}`}>
-              <strong>{p.naam}</strong>
+              <span class="naam"><strong>{p.naam}</strong></span>
               {p.stroming ? (
                 <span class="tijden" data-tijden data-lijst="2">
                   {p.kenteringen.slice(0, 5).map((k, i) => (
@@ -58,6 +62,7 @@ const jsonLd = [
       </>
     );
   })}
+  </div>
 
   <h2>Zo lees je de tijden</h2>
   <p>De grote tijd is de kentering: het moment waarop de stroming het zwakst is en daarna meestal de andere kant op gaat. Op enkele plekken zakt de stroming weg zonder om te draaien; dat staat dan op de pagina van die duikplek. Daarachter staat hoe lang de stroming rond dat moment rustig blijft. Op de pagina van een duikplek zie je begin en eind van die periode, de stroomgrafiek, wind, golven en watertemperatuur.</p>
@@ -69,15 +74,16 @@ const jsonLd = [
 <style>
   [hidden] { display: none !important; }
   .let { background: var(--accent-soft); border-radius: 12px; padding: 12px 16px; }
-  .plekken { list-style: none; margin: 0; padding: 0; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
-  .plekken li + li { border-top: 1px solid var(--line); }
-  .plekken a { display: flex; align-items: center; justify-content: space-between; gap: 6px 16px; padding: 12px 16px; text-decoration: none; color: var(--ink); }
-  .plekken a:hover { background: var(--accent-soft); }
-  .plekken strong { font-weight: 600; }
+  :global(.plekken) { list-style: none; margin: 0; padding: 0; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
+  :global(.plekken) li + li { border-top: 1px solid var(--line); }
+  :global(.plekken) a { display: flex; align-items: center; justify-content: space-between; gap: 6px 16px; padding: 12px 16px; text-decoration: none; color: var(--ink); }
+  :global(.plekken) a:hover { background: var(--accent-soft); }
+  :global(.plekken) strong { font-weight: 600; }
+  .naam { display: flex; flex-direction: column; }
   .tijden { display: flex; gap: 16px; font-variant-numeric: tabular-nums; }
   .k { width: 128px; }
   .k b { font-size: 1.1rem; }
   .k small { color: var(--muted); font-size: .82rem; }
   .k .d { display: block; }
-  @media (max-width: 560px) { .plekken a { flex-direction: column; align-items: flex-start; } .k { width: 136px; } }
+  @media (max-width: 560px) { :global(.plekken) a { flex-direction: column; align-items: flex-start; } .k { width: 136px; } }
 </style>
