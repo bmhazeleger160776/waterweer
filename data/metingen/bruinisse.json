@@ -1,7 +1,7 @@
 {
  "slug": "bruinisse",
  "voorbeeld": false,
- "bijgewerkt": "2027-01-01T17:19:59.393Z",
+ "bijgewerkt": "2027-01-01T17:52:25.147Z",
  "fouten": [
   "waterstand: geen recente waarneming"
  ],
@@ -5023,11 +5023,11 @@
   ]
  },
  "temperatuur": {
-  "meetpunt": "bommenede",
-  "meetpuntNaam": "Bommenede",
+  "meetpunt": "sintphilipsland.slaak.zuid",
+  "meetpuntNaam": "Sint Philipsland Slaak zuid",
   "eenheid": "°C",
-  "t": "2027-01-01T16:50:00.000Z",
-  "v": 6.9
+  "t": "2027-01-01T17:30:00.000Z",
+  "v": 6.5
  },
  "waterstand": {
   "meetpunt": "bruinisse.krammersluis.oosterschelde.2",
@@ -5040,18 +5040,18 @@
   "meetpunt": "stavenisse.keeten",
   "meetpuntNaam": "Stavenisse, keeten",
   "km": 8.7,
-  "t": "2027-01-01T16:50:00.000Z",
-  "v": 17,
-  "min24": 13,
+  "t": "2027-01-01T17:40:00.000Z",
+  "v": 10,
+  "min24": 10,
   "max24": 78,
-  "periode": 2.4
+  "periode": 2.3
  },
  "wind": {
   "meetpunt": "bruinisse.grevelingensluis",
   "meetpuntNaam": "Bruinisse Grevelingensluis",
   "km": 0.6,
-  "t": "2027-01-01T17:00:00.000Z",
-  "snelheid": 8.3,
-  "richting": 29
+  "t": "2027-01-01T17:40:00.000Z",
+  "snelheid": 9.8,
+  "richting": 1
  }
 }

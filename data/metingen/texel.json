@@ -1,7 +1,7 @@
 {
  "slug": "texel",
  "voorbeeld": false,
- "bijgewerkt": "2027-01-01T17:18:54.834Z",
+ "bijgewerkt": "2027-01-01T17:51:40.969Z",
  "fouten": [],
  "getij": {
   "meetpunt": "texel.oudeschild",
@@ -5016,22 +5016,22 @@
   "meetpunt": "denhoorntexel.waddenzee.gatvandestier",
   "meetpuntNaam": "Den Hoorn Texel Waddenzee Gat van de Stier",
   "eenheid": "°C",
-  "t": "2027-01-01T16:50:00.000Z",
-  "v": 7.2
+  "t": "2027-01-01T17:30:00.000Z",
+  "v": 7
  },
  "waterstand": {
   "meetpunt": "texel.oudeschild",
   "meetpuntNaam": "Texel, Oudeschild",
   "eenheid": "cm NAP",
-  "t": "2027-01-01T16:50:00.000Z",
-  "v": -32
+  "t": "2027-01-01T17:30:00.000Z",
+  "v": -45
  },
  "golf": {
   "meetpunt": "denhoorntexel.waddenzee.gatvandestier",
   "meetpuntNaam": "Den Hoorn Texel Waddenzee Gat van de Stier",
   "km": 4.7,
-  "t": "2027-01-01T17:00:00.000Z",
-  "v": 38,
+  "t": "2027-01-01T17:40:00.000Z",
+  "v": 34,
   "min24": 24,
   "max24": 99,
   "periode": 2.3
@@ -5040,8 +5040,8 @@
   "meetpunt": "texel.hors",
   "meetpuntNaam": "Texelhors",
   "km": 10,
-  "t": "2027-01-01T16:50:00.000Z",
-  "snelheid": 5.9,
-  "richting": 53
+  "t": "2027-01-01T17:20:00.000Z",
+  "snelheid": 5.7,
+  "richting": 35
  }
 }

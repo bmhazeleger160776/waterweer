@@ -1,7 +1,7 @@
 {
  "slug": "katwijk",
  "voorbeeld": false,
- "bijgewerkt": "2027-01-01T17:18:56.092Z",
+ "bijgewerkt": "2027-01-01T17:51:41.790Z",
  "fouten": [],
  "getij": {
   "meetpunt": "tussen.katwijk",
@@ -4956,32 +4956,32 @@
   "meetpunt": "hollandsekust.zuid.alpha",
   "meetpuntNaam": "Hollandse Kust Zuid platform Alpha",
   "eenheid": "°C",
-  "t": "2027-01-01T16:50:00.000Z",
+  "t": "2027-01-01T17:30:00.000Z",
   "v": 8.7
  },
  "waterstand": {
   "meetpunt": "hollandsekust.zuid.alpha",
   "meetpuntNaam": "Hollandse Kust Zuid platform Alpha",
   "eenheid": "cm NAP",
-  "t": "2027-01-01T16:50:00.000Z",
-  "v": -34
+  "t": "2027-01-01T17:30:00.000Z",
+  "v": -17
  },
  "golf": {
   "meetpunt": "hollandsekust.zuid.alpha",
   "meetpuntNaam": "Hollandse Kust Zuid platform Alpha",
   "km": 13.9,
-  "t": "2027-01-01T16:50:00.000Z",
-  "v": 111,
+  "t": "2027-01-01T17:40:00.000Z",
+  "v": 122,
   "min24": 99,
   "max24": 313,
-  "periode": 3.5
+  "periode": 3.6
  },
  "wind": {
   "meetpunt": "hollandsekust.zuid.alpha.1",
   "meetpuntNaam": "Hollandse Kust Zuid platform Alpha 1",
   "km": 13.9,
-  "t": "2027-01-01T17:00:00.000Z",
-  "snelheid": 11.2,
-  "richting": 38
+  "t": "2027-01-01T17:40:00.000Z",
+  "snelheid": 12.1,
+  "richting": 29
  }
 }
